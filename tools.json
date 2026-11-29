@@ -705,7 +705,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/carbon-app/carbon",
-    "githubStars": 36152
+    "githubStars": 36153
   },
   {
     "slug": "carejobs-now-tools-healthcare-cover-letter-generator",
@@ -957,7 +957,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/compiler-explorer/compiler-explorer",
-    "githubStars": 19203
+    "githubStars": 19204
   },
   {
     "slug": "investor-gov-financial-tools-calculators-calculators-compound-interest-calculator",
@@ -1149,7 +1149,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/EFForg/cover-your-tracks",
-    "githubStars": 285
+    "githubStars": 288
   },
   {
     "slug": "craiyon-com",
@@ -1608,6 +1608,18 @@
     "githubStars": null
   },
   {
+    "slug": "estimateyourpour-com",
+    "name": "Estimate Your Pour",
+    "url": "https://estimateyourpour.com/",
+    "description": "Concrete calculator for slabs, footings, piers, and steps with interactive axonometric diagrams, bag estimates, and vehicle pickup trip planning.",
+    "coreTask": "Calculate concrete volume in cubic yards or cubic meters, estimate premix bag counts, and plan vehicle pickup trips from project dimensions.",
+    "category": "Productivity",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "everytool4u-com",
     "name": "EveryTool4U",
     "url": "https://everytool4u.com",
@@ -1749,7 +1761,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/twitter/twemoji",
-    "githubStars": 17828
+    "githubStars": 17827
   },
   {
     "slug": "fee-lantern-netlify-app-reconcile-etsy-deposits",
@@ -1905,7 +1917,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/thomaspark/flexboxfroggy",
-    "githubStars": 7384
+    "githubStars": 7383
   },
   {
     "slug": "flipaview-com",
@@ -2097,7 +2109,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/geogebra/geogebra",
-    "githubStars": 2406
+    "githubStars": 2404
   },
   {
     "slug": "geojson-io",
@@ -2109,7 +2121,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/mapbox/geojson.io",
-    "githubStars": 2284
+    "githubStars": 2285
   },
   {
     "slug": "geometry-formulas-com-geometry-calculator",
@@ -2721,7 +2733,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/jitsi/jitsi-meet",
-    "githubStars": 30299
+    "githubStars": 30318
   },
   {
     "slug": "jottools-com",
@@ -2745,7 +2757,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/AykutSarac/jsoncrack.com",
-    "githubStars": 44618
+    "githubStars": 44633
   },
   {
     "slug": "jsonformatter-org",
@@ -3153,7 +3165,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/markmap/markmap",
-    "githubStars": 13297
+    "githubStars": 13308
   },
   {
     "slug": "matchmytype-org",
@@ -3224,6 +3236,18 @@
     "category": "Productivity",
     "featured": false,
     "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "vocalheirloom-com-memory-extract-memory-extractor-html",
+    "name": "Memory Extractor (Vocal Heirloom)",
+    "url": "https://vocalheirloom.com/memory-extract/memory-extractor.html",
+    "description": "Browser-based video-to-MP3 memory extractor that lets you scrub a waveform timeline, capture audio clips from local MP4/MOV videos, and download them as a single MP3.",
+    "coreTask": "Load a local video file, capture selected audio moments along the waveform timeline, and export the saved clips as an MP3 file.",
+    "category": "Media",
+    "featured": false,
+    "badge": "explicit",
     "repoUrl": null,
     "githubStars": null
   },
@@ -3741,7 +3765,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/schlagmichdoch/pairdrop",
-    "githubStars": 11909
+    "githubStars": 11918
   },
   {
     "slug": "parsebloom-com",
@@ -4173,7 +4197,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/undergroundwires/privacy.sexy",
-    "githubStars": 6190
+    "githubStars": 6193
   },
   {
     "slug": "privacytests-org",
@@ -4401,7 +4425,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/rawgraphs/rawgraphs-app",
-    "githubStars": 9062
+    "githubStars": 9066
   },
   {
     "slug": "ray-so",
@@ -4941,7 +4965,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/NUKnightLab/sql-mysteries",
-    "githubStars": 2256
+    "githubStars": 2259
   },
   {
     "slug": "squoosh-app",
@@ -4953,7 +4977,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/GoogleChromeLabs/squoosh",
-    "githubStars": 26231
+    "githubStars": 26239
   },
   {
     "slug": "stackedit-io",
@@ -5109,7 +5133,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/svg/svgo",
-    "githubStars": 22842
+    "githubStars": 22845
   },
   {
     "slug": "www-sxuan-com-90507-html",
@@ -5205,7 +5229,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/googlecreativelab/teachablemachine-community",
-    "githubStars": 1752
+    "githubStars": 1753
   },
   {
     "slug": "telemetry-sh-sql-playground",
@@ -5253,7 +5277,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/tensorflow/playground",
-    "githubStars": 13118
+    "githubStars": 13125
   },
   {
     "slug": "teslawrapgenerator-com-tesla-wrap-3d-preview",
@@ -5517,7 +5541,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/tldraw/tldraw",
-    "githubStars": 51620
+    "githubStars": 51651
   },
   {
     "slug": "tmp-tf",
@@ -6129,7 +6153,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/jhaals/yopass",
-    "githubStars": 3252
+    "githubStars": 3258
   },
   {
     "slug": "z-ai",
