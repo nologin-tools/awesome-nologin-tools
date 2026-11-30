@@ -1,7 +1,7 @@
 # Awesome NoLogin Tools
 
 [![Awesome](https://img.shields.io/badge/Awesome-fc60a8?logo=awesomelists&logoColor=white)](https://github.com/nologin-tools/awesome-nologin-tools)
-[![Tools](https://img.shields.io/badge/Tools-517-4c1)](https://nologin.tools)
+[![Tools](https://img.shields.io/badge/Tools-526-4c1)](https://nologin.tools)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![Website](https://img.shields.io/badge/nologin.tools-Visit-blue)](https://nologin.tools)
 [![Submit a Tool](https://img.shields.io/badge/Submit_a_Tool-orange)](https://nologin.tools/submit)
@@ -45,6 +45,8 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Build structured motion prompts for AI video models_
 - **[Is This Song AI](https://isthissongai.app/)** — AI music detector that checks uploaded audio files or song links for Suno/Udio generation signals with 5 free daily reports, no login required.
   > _No-login task: Upload an audio track or enter a song title/link, run AI detection, and save the shareable PNG report._
+- **[LLM Price Calc](https://llmpricecalc.com/)** — Browser-based LLM API pricing calculator for modeling per-request and monthly token costs across prompt-length tiers, caching, and batch options.
+  > _No-login task: Enter input tokens, output tokens, cached reads, and monthly request volume to compute per-request and monthly API costs._
 - **[NameIdeaBox](https://www.nameideabox.com/)** — AI name generator that creates themed business, product, baby, and project name ideas from natural language prompts.
   > _No-login task: Generate themed name suggestions with phonetic pronunciation keys and one-click copy._
 - **[Perplexity](https://perplexity.ai)** — AI-powered search engine that provides accurate answers with cited sources. No sign-up required for basic search queries.
@@ -86,9 +88,9 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Generate CSS gradient code visually_
 - **[Cubic Bezier](https://cubic-bezier.com)** ([Source](https://github.com/LeaVerou/cubic-bezier) ⭐185) — Visual CSS cubic-bezier timing function editor. Drag control points to create custom easing curves and compare with presets.
   > _No-login task: Edit CSS bezier easing curves_
-- **[Diagrams.net](https://app.diagrams.net)** ([Source](https://github.com/jgraph/drawio) ⭐9625) — Create flowcharts, UML diagrams, network diagrams, and more. Formerly draw.io, the most powerful free online diagramming tool.
+- **[Diagrams.net](https://app.diagrams.net)** ([Source](https://github.com/jgraph/drawio) ⭐9657) — Create flowcharts, UML diagrams, network diagrams, and more. Formerly draw.io, the most powerful free online diagramming tool.
   > _No-login task: Create flowcharts and diagrams_
-- **[Excalidraw ★](https://excalidraw.com)** ([Source](https://github.com/excalidraw/excalidraw) ⭐136421) — Virtual whiteboard for sketching hand-drawn like diagrams. Supports real-time collaboration, export to PNG/SVG, and has a library of shapes and icons.
+- **[Excalidraw ★](https://excalidraw.com)** ([Source](https://github.com/excalidraw/excalidraw) ⭐136568) — Virtual whiteboard for sketching hand-drawn like diagrams. Supports real-time collaboration, export to PNG/SVG, and has a library of shapes and icons.
   > _No-login task: Create hand-drawn style diagrams and sketches collaboratively_
 - **[Favicon.io](https://favicon.io)** ([Source](https://github.com/twitter/twemoji) ⭐17827) — Generate favicons from text, images, or emojis. Download in multiple sizes and formats for your website.
   > _No-login task: Generate website favicons_
@@ -98,7 +100,7 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Design a multi-layer custom flag and export an unwatermarked PNG or SVG_
 - **[Fontique PNG Text Generator](https://fontique.art/tools/text-to-png)** — Browser-based transparent PNG text generator with 45+ curated fonts, custom aspect ratios, and instant unwatermarked image downloads.
   > _No-login task: Convert custom text into transparent background PNG graphics with adjustable typography._
-- **[FontJoy](https://fontjoy.com)** ([Source](https://github.com/Jack000/fontjoy) ⭐1445) — AI-powered font pairing generator using deep learning. Generate harmonious font combinations for headings, subheadings, and body text.
+- **[FontJoy](https://fontjoy.com)** ([Source](https://github.com/Jack000/fontjoy) ⭐1446) — AI-powered font pairing generator using deep learning. Generate harmonious font combinations for headings, subheadings, and body text.
   > _No-login task: Generate AI font pairings_
 - **[Get Waves](https://getwaves.io)** — Generate beautiful SVG wave shapes for section dividers. Customize layers, colors, and complexity with a simple UI.
   > _No-login task: Generate SVG wave dividers_
@@ -128,13 +130,13 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Convert a photo into a print-ready halftone pattern in the browser._
 - **[My Season Hue - Virtual Color Draping](https://myseasonhue.com/virtual-color-draping)** — Private, browser-based seasonal color analysis tool to compare 12 season palettes and drape swatches on your portrait locally.
   > _No-login task: Upload a portrait, preview across 12 seasonal color palettes, and download the high-resolution overview PNG._
-- **[Neumorphism.io](https://neumorphism.io)** ([Source](https://github.com/adamgiebl/neumorphism) ⭐6192) — Visual neumorphism CSS generator. Adjust size, radius, distance, intensity, and color to create soft UI shadow effects.
+- **[Neumorphism.io](https://neumorphism.io)** ([Source](https://github.com/adamgiebl/neumorphism) ⭐6196) — Visual neumorphism CSS generator. Adjust size, radius, distance, intensity, and color to create soft UI shadow effects.
   > _No-login task: Generate CSS neumorphism effects_
 - **[PhotoCraft Guide](https://photocraftguide.com/)** — Open-source in-browser raster graphics editor compiled to WebAssembly with multi-layer, mask, and native PSD file support.
   > _No-login task: Edit raster graphics and export multi-layer PSD files locally in the browser without an account._
 - **[PhotoCraft PSD & PSB Header Inspector](https://photocraft.sailtoworld.com/psd-inspector/)** — Browser-based PSD and PSB header inspector for extracting Photoshop dimensions, color modes, and bit depths without uploading files.
   > _No-login task: Drop a PSD or PSB file to inspect dimensions, channels, and color mode in memory, then download the structured JSON report._
-- **[Photopea](https://photopea.com)** ([Source](https://github.com/photopea/photopea) ⭐8544) — Advanced online image editor that supports PSD, XCF, Sketch, XD, and CDR formats. Works like Photoshop directly in your browser with layers, filters, and advanced editing tools.
+- **[Photopea](https://photopea.com)** ([Source](https://github.com/photopea/photopea) ⭐8541) — Advanced online image editor that supports PSD, XCF, Sketch, XD, and CDR formats. Works like Photoshop directly in your browser with layers, filters, and advanced editing tools.
   > _No-login task: Edit photos and design graphics in a Photoshop-like browser editor_
 - **[Pipe Cut Templates](https://pipecuttemplates.com/)** — Pipe and tube notching template generator computing unwrapped cut lines, printable 1:1 PDFs, and DXF profiles.
   > _No-login task: Enter cut tube diameter, mating tube diameter, and included angle to generate a 1:1 printable PDF or DXF pipe notching template._
@@ -213,7 +215,7 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Flip and transform text into upside-down Unicode characters locally in the browser._
 - **[Diagrflow](https://diagrflow.com/)** — Diagrflow is a focused tool for journal-ready PRISMA 2020 flow diagrams. Type systematic-review counts, preview the official identification, screening, eligibility, and included boxes, and export clean SVG or PNG with no watermark.
   > _No-login task: Type systematic-review counts, preview identification through included boxes, and export SVG or PNG_
-- **[Dillinger](https://dillinger.io)** ([Source](https://github.com/joemccann/dillinger) ⭐8300) — Cloud-enabled, mobile-ready, offline-storage compatible Markdown editor. Preview rendered Markdown in real-time as you type.
+- **[Dillinger](https://dillinger.io)** ([Source](https://github.com/joemccann/dillinger) ⭐8299) — Cloud-enabled, mobile-ready, offline-storage compatible Markdown editor. Preview rendered Markdown in real-time as you type.
   > _No-login task: Write and preview Markdown documents with live rendering_
 - **[Headline Capitalization](https://headlinecapitalization.com)** — A free tool that instantly capitalizes titles and headlines according to AP, APA, MLA, and Chicago style guides. Includes reference guides for book titles, essay titles, resumes, social media captions, and more. No account or login required.
   > _No-login task: Capitalize a title or headline instantly using AP, APA, MLA, or Chicago style rules, right in the browser_
@@ -223,7 +225,7 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Rewrite English text into natural phrasing_
 - **[Iskra AI Proofreader](https://aiexpert.fun/iskraai/en/tools/proofreader/)** — AI-powered proofreading tool that corrects spelling, punctuation, and grammar while preserving author tone without registration.
   > _No-login task: Proofread and correct grammar, spelling, and style in text with direct TXT export._
-- **[LanguageTool](https://languagetool.org)** ([Source](https://github.com/languagetool-org/languagetool) ⭐15314) — Multilingual grammar, style, and spell checker that supports over 30 languages. Detects errors that simple spell checkers cannot find.
+- **[LanguageTool](https://languagetool.org)** ([Source](https://github.com/languagetool-org/languagetool) ⭐15317) — Multilingual grammar, style, and spell checker that supports over 30 languages. Detects errors that simple spell checkers cannot find.
   > _No-login task: Check grammar, spelling, and style in 30+ languages_
 - **[Leet Speak Translator](https://leettranslator.com/)** — A client-side text converter that transforms plain English into 1337 leet speak and decodes leet representations back into standard text with customizable mapping modes.
   > _No-login task: Convert English text to leet speak or decode 1337 back to plain English in real time without creating an account._
@@ -237,7 +239,7 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Convert Markdown to a Word document without login._
 - **[Mojisuu](https://mojisuu.app/)** — Mojisuu counts Japanese characters, lines, paragraphs, manuscript pages and byte length in real time. Designed for Japanese writers and editors, supports full-width characters. No signup, works in your browser, keeps your text private on your device.
   > _No-login task: Count Japanese characters and manuscript pages in real time_
-- **[MonkeyType ★](https://monkeytype.com)** ([Source](https://github.com/monkeytypegame/monkeytype) ⭐21095) — Minimalist, customizable typing speed test. Track WPM, accuracy, and consistency with multiple test modes and themes.
+- **[MonkeyType ★](https://monkeytype.com)** ([Source](https://github.com/monkeytypegame/monkeytype) ⭐21110) — Minimalist, customizable typing speed test. Track WPM, accuracy, and consistency with multiple test modes and themes.
   > _No-login task: Test and improve typing speed_
 - **[Name Font Generator](https://namefontgenerator.com/)** — Free online Unicode font generator offering 60 copy-and-paste text styles, decorative symbol wrappers, and category filters.
   > _No-login task: Convert plain text into stylized Unicode fonts with symbol decorations for copying_
@@ -249,7 +251,7 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Publish and share Markdown quickly_
 - **[Rumi ke Jawi](https://rumikejawi.com/)** — Convert Latin Malay (Rumi) to Arabic-script Jawi online with DBP orthography and calligraphy image export.
   > _No-login task: Transliterate text between Rumi and Jawi scripts and download calligraphy images without an account._
-- **[StackEdit](https://stackedit.io)** ([Source](https://github.com/benweet/stackedit) ⭐23105) — Full-featured in-browser Markdown editor. Sync with Google Drive and GitHub, live preview, scroll sync, and offline support.
+- **[StackEdit](https://stackedit.io)** ([Source](https://github.com/benweet/stackedit) ⭐23109) — Full-featured in-browser Markdown editor. Sync with Google Drive and GitHub, live preview, scroll sync, and offline support.
   > _No-login task: Edit Markdown in the browser_
 - **[Strikethrough Text Generator](https://strikethroughgen.com/)** — Browser-based Unicode strikethrough and crossed-out text generator with live chat-bubble preview, clipboard copy, and .txt download.
   > _No-login task: Convert plain text into Unicode strikethrough variants and copy or download the styled output_
@@ -282,13 +284,13 @@ https://textkit.tech
   > _No-login task: Translate between binary code and ASCII/UTF-8 plain text with instant copy and text file download._
 - **[BiznTools JSON to CSV](https://bizntools.com/data/json-to-csv-converter)** — Convert JSON arrays and nested object hierarchies into flat CSV spreadsheets in your browser. Features live tabular preview, custom delimiters, and local file export without server uploads.
   > _No-login task: Convert JSON to CSV_
-- **[Bundlephobia](https://bundlephobia.com)** ([Source](https://github.com/pastelsky/bundlephobia) ⭐9630) — Find the cost of adding an npm package to your bundle. View size, download time, and composition of any package.
+- **[Bundlephobia](https://bundlephobia.com)** ([Source](https://github.com/pastelsky/bundlephobia) ⭐9631) — Find the cost of adding an npm package to your bundle. View size, download time, and composition of any package.
   > _No-login task: Analyze npm package bundle size_
 - **[BytePane](https://bytepane.com/)** — Free browser-based developer utilities for JSON formatting, Base64 encoding, regex testing, UUID generation, color conversion, and everyday coding tasks.
   > _No-login task: Format JSON, encode Base64, test regex, generate UUIDs, and use browser developer utilities._
 - **[Can I Email](https://caniemail.com)** ([Source](https://github.com/HTeuMeuLeu/caniemail) ⭐950) — Check HTML and CSS support across email clients. Like Can I Use, but for email — know what works in Gmail, Outlook, Apple Mail, and more.
   > _No-login task: Check email client HTML/CSS support_
-- **[Can I Use](https://caniuse.com)** ([Source](https://github.com/fyrd/caniuse) ⭐5884) — Up-to-date browser support tables for web technologies including HTML5, CSS3, SVG, and JavaScript APIs. Essential reference for web developers.
+- **[Can I Use](https://caniuse.com)** ([Source](https://github.com/fyrd/caniuse) ⭐5886) — Up-to-date browser support tables for web technologies including HTML5, CSS3, SVG, and JavaScript APIs. Essential reference for web developers.
   > _No-login task: Check browser compatibility for web technologies_
 - **[Carbon](https://carbon.now.sh)** ([Source](https://github.com/carbon-app/carbon) ⭐36153) — Create and share beautiful images of your source code. Choose from dozens of syntax themes, languages, and export to PNG or SVG.
   > _No-login task: Generate beautiful images of source code snippets_
@@ -310,15 +312,15 @@ https://textkit.tech
   > _No-login task: Test any game controller — buttons, sticks, triggers, rumble — and get a pass/fail stick-drift verdict, all in the browser._
 - **[Cookies Extractor](https://cookies-extractor.chekun.me/)** ([Source](https://github.com/chekun/cookies-extractor) ⭐1) — A simple yet powerful Chrome extension that helps you extract and export cookies from any website with just one click.
   > _No-login task: Extract Cookies_
-- **[Crontab Guru](https://crontab.guru)** ([Source](https://github.com/cronitorio/cronitor-cli) ⭐562) — Visual cron expression editor with human-readable explanations. Quickly build and validate cron schedules.
+- **[Crontab Guru](https://crontab.guru)** ([Source](https://github.com/cronitorio/cronitor-cli) ⭐561) — Visual cron expression editor with human-readable explanations. Quickly build and validate cron schedules.
   > _No-login task: Edit and understand cron expressions_
 - **[CSV SafeCheck](https://csv-safecheck.pages.dev/)** ([Source](https://github.com/ReconcileKit/csv-safecheck) ⭐0) — Check Shopify product CSVs before import. CSV SafeCheck flags missing required columns, invalid values, duplicate handles, option and SKU risks, and formula-like cells. Deterministic safe fixes and reports are generated locally in your browser, with no upload, account, tracker, or cookie.
   > _No-login task: Validate Shopify product CSVs, review import risks, and download local reports or deterministic safe fixes._
-- **[CyberChef ★](https://gchq.github.io/CyberChef/)** ([Source](https://github.com/gchq/CyberChef) ⭐36594) — The Cyber Swiss Army Knife — encode, decode, encrypt, compress, and analyze data with a drag-and-drop recipe builder.
+- **[CyberChef ★](https://gchq.github.io/CyberChef/)** ([Source](https://github.com/gchq/CyberChef) ⭐36624) — The Cyber Swiss Army Knife — encode, decode, encrypt, compress, and analyze data with a drag-and-drop recipe builder.
   > _No-login task: Encode, decode, and transform data_
 - **[Decode Base64](https://decode-base64.com/)** — Decode Base64 to text or encode text to Base64, including URL-safe input, directly in the browser without an account.
   > _No-login task: Encode or decode Base64 text instantly in your browser._
-- **[DevDocs](https://devdocs.io)** ([Source](https://github.com/freeCodeCamp/devdocs) ⭐39667) — Combines multiple API documentations in a fast, organized, and searchable interface. Covers JavaScript, HTML, CSS, Node.js, Ruby, Python, and hundreds more.
+- **[DevDocs](https://devdocs.io)** ([Source](https://github.com/freeCodeCamp/devdocs) ⭐39678) — Combines multiple API documentations in a fast, organized, and searchable interface. Covers JavaScript, HTML, CSS, Node.js, Ruby, Python, and hundreds more.
   > _No-login task: Search and browse developer documentation for hundreds of APIs_
 - **[Devtoolry 🛡️](https://devtoolry.com/)** — Free online suite of 284 developer, PDF, image, and SEO tools with 232 client-side utilities including JSON formatter, tree viewer, JWT/Base64 tools, and compilers without sign-up.
   > _No-login task: Format, validate, inspect, and convert JSON, Base64, JWT, PDF, and image inputs directly in the browser without creating an account._
@@ -326,7 +328,7 @@ https://textkit.tech
   > _No-login task: Compare two texts or code snippets with word-level highlighting, syntax-aware diffing for ~17 languages, and export as .diff_
 - **[dochost](https://dochost.io)** — Paste HTML or Markdown and get a clean hosted URL you can share immediately. No account, no build step, with a live Markdown preview as you type. Also publishable straight from the command line.
   > _No-login task: Paste HTML or Markdown, preview it live, and publish it to a shareable hosted URL without creating an account._
-- **[ExplainShell](https://explainshell.com)** ([Source](https://github.com/idank/explainshell) ⭐14361) — Parse and explain shell commands. Paste any command line to get a detailed breakdown of each argument and flag.
+- **[ExplainShell](https://explainshell.com)** ([Source](https://github.com/idank/explainshell) ⭐14364) — Parse and explain shell commands. Paste any command line to get a detailed breakdown of each argument and flag.
   > _No-login task: Explain shell command syntax_
 - **[FlatNest](https://glyahh.top/flatnest/)** — Online JSON flattener and unflattener that converts nested JSON objects to dot-notation keys or restores nested structures with configurable separators and .json export.
   > _No-login task: Flatten nested JSON into dot-notation keys or unflatten a flat map and download the JSON result_
@@ -359,7 +361,7 @@ Supported Categories:
   > _No-login task: Convert files between 500+ formats across images, PDFs, audio, video, and documents_
 - **[IgnLab](https://ignlab.net/)** — A free collection of 14 browser-based web tools for developers and designers: batch image converter & optimizer, CSS and SVG generators, QR code generator, data extractor, email template tester, agile boards and more. Every tool runs 100% client-side.
   > _No-login task: Convert and optimize images, generate CSS/SVG effects, create QR codes, extract data from text, and more - every tool's full functionality is usable with no account._
-- **[IT Tools](https://it-tools.tech)** ([Source](https://github.com/CorentinTh/it-tools) ⭐41382) — Collection of 70+ developer utilities: hash generators, encoders, converters, formatters, and more — all in one place.
+- **[IT Tools](https://it-tools.tech)** ([Source](https://github.com/CorentinTh/it-tools) ⭐41395) — Collection of 70+ developer utilities: hash generators, encoders, converters, formatters, and more — all in one place.
   > _No-login task: Access 70+ developer utilities_
 - **[JSON Formatter](https://jsonformatter.org)** — Online JSON formatter, validator, and viewer. Paste or upload JSON data to format, validate, minify, and convert between JSON and other formats.
   > _No-login task: Format, validate, and beautify JSON data_
@@ -383,7 +385,7 @@ Supported Categories:
   > _No-login task: Access 100+ developer utilities including formatters, encoders, converters, and generators_
 - **[NextReset](https://nextreset.ai/)** — Free, independent resource for developers using AI coding tools. Browse source-linked Codex reset history, official AI service incidents and client updates, and save a personal reset timer on your device without signing up. Public announcements are separate from individual account eligibility. Not affiliated with OpenAI or Anthropic.
   > _No-login task: Browse reset history and official AI incident reports, and save a personal reset timer locally without an account._
-- **[NitroIDE 🛡️](https://nitroide.com/)** ([Source](https://github.com/nitroideofficial/nitroide) ⭐27) — Zero-latency in-browser IDE powered by Monaco engine for HTML, CSS, and JS prototyping.
+- **[NitroIDE 🛡️](https://nitroide.com/)** ([Source](https://github.com/nitroideofficial/nitroide) ⭐23) — Zero-latency in-browser IDE powered by Monaco engine for HTML, CSS, and JS prototyping.
   > _No-login task: Edit HTML, CSS, and JavaScript with live preview and local workspace management in the browser._
 - **[npm trends](https://npmtrends.com)** — Compare npm package download trends over time. See package sizes, GitHub stars, and make informed dependency decisions.
   > _No-login task: Compare npm package download trends_
@@ -401,7 +403,7 @@ Supported Categories:
   > _No-login task: Search, filter, and compare n8n community nodes by npm downloads, 3- and 6-month retention, and forum issue reports without creating an account._
 - **[Regex101](https://regex101.com)** ([Source](https://github.com/firasdib/Regex101) ⭐3531) — Online regex tester and debugger for PHP, PCRE, Python, Golang, and JavaScript. Build, test, and debug regex patterns with real-time explanation and match highlighting.
   > _No-login task: Build, test, and debug regular expressions with real-time feedback_
-- **[Rust Playground](https://play.rust-lang.org)** ([Source](https://github.com/rust-lang/rust-playground) ⭐1441) — Official Rust online compiler and execution environment. Write, compile, and run Rust code directly in the browser.
+- **[Rust Playground](https://play.rust-lang.org)** ([Source](https://github.com/rust-lang/rust-playground) ⭐1444) — Official Rust online compiler and execution environment. Write, compile, and run Rust code directly in the browser.
   > _No-login task: Compile and run Rust code online_
 - **[Salitronic Gerber Analyzer](https://salitronic.com/gerber_analyzer)** — Free in-browser viewer for PCB fabrication files. Reads Gerber, ODB++ and IPC-2581, shows each layer and the assembled board, and runs a DRC, a layer diff and a pick-and-place view. Everything runs locally in your browser with no upload and no sign-up.
   > _No-login task: View Gerber, ODB++ and IPC-2581 files, run a DRC, diff two layers, and see a pick-and-place view, all in the browser with nothing to install and no upload._
@@ -423,7 +425,7 @@ Supported Categories:
   > _No-login task: Format, validate, sort keys, and export JSON or developer utility outputs directly in the browser_
 - **[TuskShift SQL Translator](https://tuskshift-schema-check.surge.sh/translate)** — In-browser MySQL-to-PostgreSQL SQL translator for raw queries and Laravel fragments, outputting converted Postgres SQL with per-change explanations.
   > _No-login task: Translate MySQL queries into PostgreSQL syntax with change-by-change notes in the browser_
-- **[TypeScript Playground](https://typescriptlang.org/play)** ([Source](https://github.com/microsoft/TypeScript) ⭐111925) — Write, compile, and run TypeScript code in the browser. Official Microsoft tool with full type checking and IntelliSense.
+- **[TypeScript Playground](https://typescriptlang.org/play)** ([Source](https://github.com/microsoft/TypeScript) ⭐111947) — Write, compile, and run TypeScript code in the browser. Official Microsoft tool with full type checking and IntelliSense.
   > _No-login task: Write and test TypeScript code online_
 - **[Visual Prompt Compiler](https://visualpromptcompiler.com/)** — Compile visual briefs locally into model-ready prompts and portable JSON for Seedream and Nano Banana, with explicit preserve/change rules, reference roles, warnings, and adapter differences. No account or image upload is required.
   > _No-login task: Compile a visual brief into structured prompts and portable JSON, set preserve/change boundaries and reference roles, review warnings, and copy model-specific instructions._
@@ -431,7 +433,7 @@ Supported Categories:
   > _No-login task: Configure electrical load, voltage, and conduit run to calculate voltage drop or find minimum wire size, then generate a PDF report._
 - **[WAVE](https://wave.webaim.org)** — Web accessibility evaluation tool by WebAIM. Enter any URL to get a detailed accessibility report with WCAG compliance checks.
   > _No-login task: Evaluate web accessibility_
-- **[Webhook.site](https://webhook.site)** ([Source](https://github.com/webhooksite/webhook.site) ⭐6819) — Instantly test and debug webhooks and HTTP requests. Get a unique URL to inspect incoming requests in real time.
+- **[Webhook.site](https://webhook.site)** ([Source](https://github.com/webhooksite/webhook.site) ⭐6820) — Instantly test and debug webhooks and HTTP requests. Get a unique URL to inspect incoming requests in real time.
   > _No-login task: Test and debug webhooks_
 - **[WebUtilsLab](https://webutilslab.com/tools/)** — Local-first browser tools for developers: JSON formatting, JWT decoding, URL query parsing, chmod/umask calculators, cron helpers, timestamps, hashes, UUIDs, and more. No login required; tool inputs are processed in the browser where possible.
   > _No-login task: Use browser-based developer tools such as JSON formatting, JWT decoding, URL query parsing, chmod/umask calculators, cron helpers, timestamp conversion, hash generation, and UUID generation without cr_
@@ -472,6 +474,8 @@ Supported Categories:
   > _No-login task: Customize start days, holidays, themes, and per-date notes, then export the calendar to SVG, PDF, or spreadsheet formats without sign-up._
 - **[Calorique](https://calorique.io/)** — Free health and fitness calculators for calories, BMR, BMI, body fat, macros, and nutrition planning, usable directly in the browser.
   > _No-login task: Calculate BMR, calories, BMI, body fat, and macros without logging in._
+- **[Candid Tools 🛡️](https://candidtools.com/)** — Suite of 170+ browser-based image, PDF, audio, and file utilities such as Image Compressor and EXIF stripping that process files locally without registration.
+  > _No-login task: Pick a file tool, drop in a local image, PDF, or audio file, adjust settings, and download the processed result._
 - **[Cloudflare Speed Test](https://speed.cloudflare.com)** — Comprehensive internet speed and latency test by Cloudflare. Measures download, upload, latency, jitter, and packet loss.
   > _No-login task: Test internet speed and latency_
 - **[ComprimirPDF](https://comprimirpdf.app/)** — Compress PDF files entirely in your browser. Reduce PDF size without installing software or uploading documents to any server, keeping your files private. Supports multiple compression levels, works on any device, delivers the compressed file instantly. Free, no registration, and your files never leave your device.
@@ -486,6 +490,8 @@ Supported Categories:
   > _No-login task: Generate and download Dragon Ball Legends activity and friend QR codes from 8-character friend codes._
 - **[Dealcove](https://focus2grow.app/dealcove/)** — A privacy-first CRM for small businesses that keeps leads, deals, follow-ups, notes, pipeline stages and sales KPIs in the browser. Import and export contacts by CSV, run focused sales sprints, and work without a cloud account.
   > _No-login task: Manage sales leads, deal pipelines, follow-up tasks, and customer contacts locally_
+- **[DuctCFM 🛡️](https://ductcfm.com/)** — ASHRAE equal-friction HVAC duct size calculator for round and Huebscher-equivalent rectangular ducts with material roughness comparison, multi-run schedules, and spec export.
+  > _No-login task: Enter airflow CFM, friction rate, and duct material to size round and rectangular ducts, build a run schedule, and copy the spec summary._
 - **[Enshrouded Save Editor 🛡️](https://enshroudedsaveeditor.com/)** — In-browser character save file editor for Enshrouded (.ksd files).
   > _No-login task: Upload an Enshrouded .ksd character save file to customize level, skills, and gear._
 - **[EntityMinder State Deadline Lookup](https://entityminder-smoke.web.app/em/lookup/)** — Look up the annual or biennial report deadline for an LLC or corporation in any US state: the official report name, the filing cadence, whether a separate franchise tax applies, and a direct link to that state's filing page. All 50 states plus DC. No account, no email, no paywall. Built by EntityMinder, which also sells a paid multi-entity deadline tracker; this lookup is the free part. Figures are compiled from official state sources — confirm on the linked state page before filing.
@@ -530,6 +536,8 @@ Supported Categories:
   > _No-login task: Upload a lateral cephalometric radiograph or load the demo tracing to plot anatomical landmarks and calculate diagnostic angles without account creation._
 - **[HikkoshiNote Fridge Fit Simulator](https://www.hikkoshinote.com/move-in/fridge-fit)** — Japanese browser-based moving clearance simulator for checking refrigerator and large-furniture delivery paths through hallways, turns, and doorways with visual diagrams and PNG/PDF export.
   > _No-login task: Simulate L-shaped corridor clearance for appliances and export a delivery check diagram_
+- **[iShortn QR Code Generator 🛡️](https://ishortn.ink/fd-nologin-qr)** — Free static QR code generator by iShortn that updates live as you type a URL and exports watermark-free PNG and SVG files without an account.
+  > _No-login task: Enter a URL to preview a static QR code live and download it as PNG or SVG._
 - **[JotTools](https://jottools.com)** — JotTools is a free suite of 130+ online tools (PDF, image, text, color, calculators, and developer utilities) that run entirely in your browser. No login, no signup, and nothing is uploaded to a server, all processing happens client-side on your device. Available in 6 languages.
   > _No-login task: Convert HEIC, SVG and images, compress and crop photos, merge and compress PDFs, generate QR codes, pick colors and build CSS gradients, format JSON, and use 130+ other tools, all with no account._
 - **[KeyboardAnalyzer](https://www.keyboardanalyzer.com/)** — Online keyboard testing utility to check key switches, rollover, latency, and layout mappings with exportable diagnostic reports.
@@ -546,6 +554,8 @@ Supported Categories:
   > _No-login task: Turn a phone photo into a clean, printable PDF — no upload, no sign-up._
 - **[Livnaro](https://livnaro.cc/)** — Multi-carton CBM and chargeable weight calculator for Sea LCL, Air, Express, and Road freight with container fill checks and CSV export.
   > _No-login task: Enter or paste carton dimensions and weights, compare Sea/Air/Express/Road chargeable weight, and export a CSV packing worksheet._
+- **[LTLFreightCalc 🛡️](https://ltlfreightcalc.com/)** — US LTL freight class and PCF density calculator supporting FCDC 18-tier and NMFTA Docket 2025-1 13-sub scales with an isometric trailer visualizer and BOL export.
+  > _No-login task: Enter pallet dimensions, weight, and quantity to compute PCF density, freight class, and trailer utilization, then copy or print the BOL summary._
 - **[Mailward](https://pst.aivismonitor.com/)** — Mailward opens Outlook PST and OST archives, Outlook for Mac OLM exports, MBOX mailboxes (including Gmail Takeout) and EML/MSG messages directly in the browser. The file is parsed locally in a Web Worker and never uploaded, and there is no account for anything. Reading and search are free; batch export and opening a second archive side by side are a one-time $19 license. Works on Mac, Windows, Linux and ChromeOS without Outlook installed.
   > _No-login task: Open a PST, OST, OLM, MBOX or EML archive from your disk, browse its folders, read and search every message_
 - **[MarkItDown Online](https://markitdownai.org/)** — Browser-based document-to-Markdown converter supporting PDF, DOCX, PPTX, XLSX, HTML, CSV, JSON, and XML.
@@ -640,6 +650,8 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Calculate concrete volume, bag counts, weight and cost for a slab, cylinder, curb or stairs without an account_
 - **[Stayput](https://stayput.dev)** ([Source](https://github.com/keenanlk/stayput) ⭐3) — Free, open-source file tools that process images, PDFs, and QR codes directly in your browser. Supports local compression, format conversion, and offline execution without file uploads.
   > _No-login task: Process files and generate QR codes_
+- **[Sunset Today](https://sunsettoday.app/)** — Clean sunrise, sunset, and daylight duration lookup tool by city and date with timezone-aware schedules, clipboard copy, and monthly print views.
+  > _No-login task: Search for a city, pick a date to view sunrise, sunset, and daylight hours, and copy or print the schedule._
 - **[SyncWhen](https://syncwhen.com)** — A free, no-signup meeting scheduling poll. Share a link, participants vote yes/maybe/no on proposed time slots, and results update in real time. No account needed for the organizer or voters, and no ads. Export the agreed time to Google Calendar or .ics. Available in 12 languages.
   > _No-login task: Create scheduling polls and collect group availability votes with live results_
 - **[Taimaa.net](https://taimaa.net/)** — Free, no-sign-up online timer for Japanese users.
@@ -864,6 +876,8 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Adjust password length, batch size, and character filters, then click Regenerate and Copy all to export passwords._
 - **[Security Headers](https://securityheaders.com)** — Analyze HTTP security headers of any website. Get a grade and recommendations for CSP, HSTS, X-Frame-Options, and more.
   > _No-login task: Analyze HTTP security headers_
+- **[Spare.Email 🛡️](https://spare.email/)** — Free receive-only temporary email service that automatically provisions @sparemail.link inboxes with custom expiry, attachment support, and credential restore.
+  > _No-login task: Open the page to receive a temporary @sparemail.link address, copy it, and refresh the inbox to view incoming messages._
 - **[Temp Mail](https://temp-mail.org)** — Disposable temporary email service. Get an instant anonymous email address to receive emails without revealing your real address. Auto-deletes after a period.
   > _No-login task: Generate disposable email addresses for anonymous sign-ups_
 - **[VirusTotal](https://virustotal.com)** — Scan files and URLs for malware using 70+ antivirus engines. Google-owned comprehensive threat detection service.
@@ -1024,6 +1038,8 @@ banner ads — no popups, no paywalled features.
 
 - **[Amortio](https://www.amortio.com/)** — Free loan amortization calculator for mortgages, auto loans, and personal loans, with instant payment schedules and principal/interest breakdowns.
   > _No-login task: Calculate loan payments and amortization schedules without logging in._
+- **[BankrateToday Coast FIRE Calculator 🛡️](https://bankratetoday.xyz/coast-fire-calculator/)** — Free Coast FIRE retirement calculator for Canada and the US that models CPP/OAS or Social Security start-age gaps, couple scenarios, and portfolio growth projections.
+  > _No-login task: Enter age, retirement spending, current assets, and benefit estimates to compute your Coast FIRE number, target age, and shareable projection._
 - **[BatchQuote Lab](https://batchquotelab.com)** — In-browser 3D print cost calculator for comparing single-color vs. multicolor slicer estimates, planning batch production, and exporting CSV/PDF quotes locally.
   > _No-login task: Configure filament and production assumptions or load a slicer file, compare plate costs, and export a quote CSV._
 - **[Billsmith 🛡️](https://billsmith.app/)** ([Source](https://github.com/JOrdaN-Labs005/free-invoice-templates) ⭐0) — Free client-side invoice, quote, and receipt generator supporting UK/US tax rules, custom logos, and watermark-free PDF and Word (.docx) export without sign-up.
@@ -1090,6 +1106,8 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Explore savings assumptions with an interactive calculator_
 - **[Thexly ROAS Calculator](https://thexly.com/tools/roas-calculator)** — Free browser-based ROAS (Return on Ad Spend) calculator that computes multiplier and percentage returns live and adjusts interpretation notes by revenue source without sign-up.
   > _No-login task: Enter ad spend and revenue and choose the revenue source to calculate ROAS as a multiplier and percentage in-browser without signing in._
+- **[TimeHalf Overtime Pay Calculator 🛡️](https://timehalf.com/)** — US FLSA overtime and double-time pay calculator with scenario comparison, 2026 OT tax deduction estimates, and paystub export without registration.
+  > _No-login task: Enter hourly rate and regular/overtime/double-time hours to compute itemized gross pay, compare scenarios, and copy or print a paystub summary._
 - **[Tools Berry](https://tools-berry.com)** — Tools Berry is a free collection of fast, no-login online tools — paycheck and take-home-pay calculators for all 50 US states, plus image resizing and compression, QR and password generators, invoice and word-count tools, and dozens of everyday calculators. Everything runs in your browser — no signup, no uploads.
   > _No-login task: Calculate take-home pay for any US state, count words, and generate QR codes, invoices, and passwords — all in the browser, no account._
 - **[US Law Explained Substantial Presence Test](https://uslawexplained.com/tools/substantial_presence_test)** — Interactive calculator and travel planner evaluating IRS 183-day substantial presence tax residency status with downloadable worksheets.
