@@ -348,6 +348,18 @@
     "githubStars": null
   },
   {
+    "slug": "bankratetoday-xyz-coast-fire-calculator",
+    "name": "BankrateToday Coast FIRE Calculator",
+    "url": "https://bankratetoday.xyz/coast-fire-calculator/",
+    "description": "Free Coast FIRE retirement calculator for Canada and the US that models CPP/OAS or Social Security start-age gaps, couple scenarios, and portfolio growth projections.",
+    "coreTask": "Enter age, retirement spending, current assets, and benefit estimates to compute your Coast FIRE number, target age, and shareable projection.",
+    "category": "Finance",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "batchquotelab-com",
     "name": "BatchQuote Lab",
     "url": "https://batchquotelab.com",
@@ -549,7 +561,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/pastelsky/bundlephobia",
-    "githubStars": 9630
+    "githubStars": 9631
   },
   {
     "slug": "bunengchi-com",
@@ -681,7 +693,19 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/fyrd/caniuse",
-    "githubStars": 5884
+    "githubStars": 5886
+  },
+  {
+    "slug": "candidtools-com",
+    "name": "Candid Tools",
+    "url": "https://candidtools.com/",
+    "description": "Suite of 170+ browser-based image, PDF, audio, and file utilities such as Image Compressor and EXIF stripping that process files locally without registration.",
+    "coreTask": "Pick a file tool, drop in a local image, PDF, or audio file, adjust settings, and download the processed result.",
+    "category": "Productivity",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
   },
   {
     "slug": "www-markstudios-com-tools-caption-checker",
@@ -1197,7 +1221,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/cronitorio/cronitor-cli",
-    "githubStars": 562
+    "githubStars": 561
   },
   {
     "slug": "flukeout-github-io",
@@ -1305,7 +1329,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/gchq/CyberChef",
-    "githubStars": 36594
+    "githubStars": 36624
   },
   {
     "slug": "dataformatkit-com",
@@ -1425,7 +1449,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/freeCodeCamp/devdocs",
-    "githubStars": 39667
+    "githubStars": 39678
   },
   {
     "slug": "devtoolry-com",
@@ -1449,7 +1473,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/jgraph/drawio",
-    "githubStars": 9625
+    "githubStars": 9657
   },
   {
     "slug": "diagrflow-com",
@@ -1485,7 +1509,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/joemccann/dillinger",
-    "githubStars": 8300
+    "githubStars": 8299
   },
   {
     "slug": "discrete-logarithm-tomasz-slapinski-pl",
@@ -1544,6 +1568,18 @@
     "category": "AI",
     "featured": true,
     "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "ductcfm-com",
+    "name": "DuctCFM",
+    "url": "https://ductcfm.com/",
+    "description": "ASHRAE equal-friction HVAC duct size calculator for round and Huebscher-equivalent rectangular ducts with material roughness comparison, multi-run schedules, and spec export.",
+    "coreTask": "Enter airflow CFM, friction rate, and duct material to size round and rectangular ducts, build a run schedule, and copy the spec summary.",
+    "category": "Productivity",
+    "featured": false,
+    "badge": "explicit",
     "repoUrl": null,
     "githubStars": null
   },
@@ -1653,7 +1689,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/excalidraw/excalidraw",
-    "githubStars": 136421
+    "githubStars": 136568
   },
   {
     "slug": "excelcraft-app",
@@ -1677,7 +1713,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/idank/explainshell",
-    "githubStars": 14361
+    "githubStars": 14364
   },
   {
     "slug": "extract-express",
@@ -1977,7 +2013,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/Jack000/fontjoy",
-    "githubStars": 1445
+    "githubStars": 1446
   },
   {
     "slug": "kitelabs-netlify-app-kitchen",
@@ -2700,6 +2736,18 @@
     "githubStars": null
   },
   {
+    "slug": "ishortn-ink-fd-nologin-qr",
+    "name": "iShortn QR Code Generator",
+    "url": "https://ishortn.ink/fd-nologin-qr",
+    "description": "Free static QR code generator by iShortn that updates live as you type a URL and exports watermark-free PNG and SVG files without an account.",
+    "coreTask": "Enter a URL to preview a static QR code live and download it as PNG or SVG.",
+    "category": "Productivity",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "aiexpert-fun-iskraai-en-tools-proofreader",
     "name": "Iskra AI Proofreader",
     "url": "https://aiexpert.fun/iskraai/en/tools/proofreader/",
@@ -2721,7 +2769,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/CorentinTh/it-tools",
-    "githubStars": 41382
+    "githubStars": 41395
   },
   {
     "slug": "meet-jit-si",
@@ -2913,7 +2961,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/languagetool-org/languagetool",
-    "githubStars": 15314
+    "githubStars": 15317
   },
   {
     "slug": "lanternpathbooks-com-free-tools",
@@ -3012,6 +3060,18 @@
     "githubStars": null
   },
   {
+    "slug": "llmpricecalc-com",
+    "name": "LLM Price Calc",
+    "url": "https://llmpricecalc.com/",
+    "description": "Browser-based LLM API pricing calculator for modeling per-request and monthly token costs across prompt-length tiers, caching, and batch options.",
+    "coreTask": "Enter input tokens, output tokens, cached reads, and monthly request volume to compute per-request and monthly API costs.",
+    "category": "AI",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "joysky77-github-io-csv-cleanup-services-csv-encoding-checker-html",
     "name": "Local CSV Encoding Checker",
     "url": "https://joysky77.github.io/csv-cleanup-services/csv-encoding-checker.html",
@@ -3042,6 +3102,18 @@
     "description": "Browser-based crochet pattern generator that converts photos into yarn-matched stitch charts with row numbers and printable grids without registration.",
     "coreTask": "Convert uploaded photos into crochet charts for C2C, tapestry, or filet crochet.",
     "category": "Design",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "ltlfreightcalc-com",
+    "name": "LTLFreightCalc",
+    "url": "https://ltlfreightcalc.com/",
+    "description": "US LTL freight class and PCF density calculator supporting FCDC 18-tier and NMFTA Docket 2025-1 13-sub scales with an isometric trailer visualizer and BOL export.",
+    "coreTask": "Enter pallet dimensions, weight, and quantity to compute PCF density, freight class, and trailer utilization, then copy or print the BOL summary.",
+    "category": "Productivity",
     "featured": false,
     "badge": "explicit",
     "repoUrl": null,
@@ -3357,7 +3429,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/monkeytypegame/monkeytype",
-    "githubStars": 21095
+    "githubStars": 21110
   },
   {
     "slug": "morsecodetranslator-tools",
@@ -3537,7 +3609,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/adamgiebl/neumorphism",
-    "githubStars": 6192
+    "githubStars": 6196
   },
   {
     "slug": "next-tools-dev",
@@ -3573,7 +3645,7 @@
     "featured": false,
     "badge": "explicit",
     "repoUrl": "https://github.com/nitroideofficial/nitroide",
-    "githubStars": 27
+    "githubStars": 23
   },
   {
     "slug": "nologin-tools",
@@ -4005,7 +4077,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/photopea/photopea",
-    "githubStars": 8544
+    "githubStars": 8541
   },
   {
     "slug": "photoready-app",
@@ -4629,7 +4701,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/rust-lang/rust-playground",
-    "githubStars": 1441
+    "githubStars": 1444
   },
   {
     "slug": "rvstopguide-com",
@@ -4920,6 +4992,18 @@
     "githubStars": 158
   },
   {
+    "slug": "spare-email",
+    "name": "Spare.Email",
+    "url": "https://spare.email/",
+    "description": "Free receive-only temporary email service that automatically provisions @sparemail.link inboxes with custom expiry, attachment support, and credential restore.",
+    "coreTask": "Open the page to receive a temporary @sparemail.link address, copy it, and refresh the inbox to view incoming messages.",
+    "category": "Privacy",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "getspellgenie-com",
     "name": "SpellGenie",
     "url": "https://getspellgenie.com/",
@@ -4989,7 +5073,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/benweet/stackedit",
-    "githubStars": 23105
+    "githubStars": 23109
   },
   {
     "slug": "newellabs-com-tools-bank-statement-converter",
@@ -5082,6 +5166,18 @@
     "description": "Convert normal text into copy-and-paste Unicode superscript or subscript. Formula mode keeps ordinary text readable while shifting exponents, indices, and scientific notation; tiny-text mode converts every supported character. Includes live previews, character tables, worked examples, and one-click copying.",
     "coreTask": "Type or paste text, choose superscript or subscript and a use-case mode, preview the Unicode result, and copy it without signing in.",
     "category": "Writing",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "sunsettoday-app",
+    "name": "Sunset Today",
+    "url": "https://sunsettoday.app/",
+    "description": "Clean sunrise, sunset, and daylight duration lookup tool by city and date with timezone-aware schedules, clipboard copy, and monthly print views.",
+    "coreTask": "Search for a city, pick a date to view sunrise, sunset, and daylight hours, and copy or print the schedule.",
+    "category": "Productivity",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -5472,6 +5568,18 @@
     "githubStars": null
   },
   {
+    "slug": "timehalf-com",
+    "name": "TimeHalf Overtime Pay Calculator",
+    "url": "https://timehalf.com/",
+    "description": "US FLSA overtime and double-time pay calculator with scenario comparison, 2026 OT tax deduction estimates, and paystub export without registration.",
+    "coreTask": "Enter hourly rate and regular/overtime/double-time hours to compute itemized gross pay, compare scenarios, and copy or print a paystub summary.",
+    "category": "Finance",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "itimelines-date",
     "name": "Timeline",
     "url": "https://itimelines.date/",
@@ -5709,7 +5817,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/microsoft/TypeScript",
-    "githubStars": 111925
+    "githubStars": 111947
   },
   {
     "slug": "u2c-app",
@@ -5973,7 +6081,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/webhooksite/webhook.site",
-    "githubStars": 6819
+    "githubStars": 6820
   },
   {
     "slug": "webutilslab-com-tools",
