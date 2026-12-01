@@ -1,7 +1,7 @@
 # Awesome NoLogin Tools
 
 [![Awesome](https://img.shields.io/badge/Awesome-fc60a8?logo=awesomelists&logoColor=white)](https://github.com/nologin-tools/awesome-nologin-tools)
-[![Tools](https://img.shields.io/badge/Tools-526-4c1)](https://nologin.tools)
+[![Tools](https://img.shields.io/badge/Tools-534-4c1)](https://nologin.tools)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![Website](https://img.shields.io/badge/nologin.tools-Visit-blue)](https://nologin.tools)
 [![Submit a Tool](https://img.shields.io/badge/Submit_a_Tool-orange)](https://nologin.tools/submit)
@@ -92,7 +92,7 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Create flowcharts and diagrams_
 - **[Excalidraw ★](https://excalidraw.com)** ([Source](https://github.com/excalidraw/excalidraw) ⭐136568) — Virtual whiteboard for sketching hand-drawn like diagrams. Supports real-time collaboration, export to PNG/SVG, and has a library of shapes and icons.
   > _No-login task: Create hand-drawn style diagrams and sketches collaboratively_
-- **[Favicon.io](https://favicon.io)** ([Source](https://github.com/twitter/twemoji) ⭐17827) — Generate favicons from text, images, or emojis. Download in multiple sizes and formats for your website.
+- **[Favicon.io](https://favicon.io)** ([Source](https://github.com/twitter/twemoji) ⭐17830) — Generate favicons from text, images, or emojis. Download in multiple sizes and formats for your website.
   > _No-login task: Generate website favicons_
 - **[Fffuel](https://fffuel.co)** — A collection of 40+ free, browser-based color tools and SVG generators for creating backgrounds, patterns, textures, gradients, and shapes. Each tool works directly in the browser with zero signup required. Perfect for web designers and developers who need custom visuals without opening heavy design software.
   > _No-login task: Generate custom SVG backgrounds, patterns, gradients, and textures for web design projects_
@@ -108,6 +108,8 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Generate SVG background patterns_
 - **[Happy Hues](https://happyhues.co)** — Color palette inspiration with real-world context. See how color schemes look applied to an actual website layout, not just swatches.
   > _No-login task: Preview color palettes in context_
+- **[Image Color Remover](https://imagecolorremover.com/)** — Browser-based image color remover and replacer with live before/after comparison and transparent PNG export.
+  > _No-login task: Upload an image, remove or replace a target color with tolerance adjustment, and download a transparent PNG without login._
 - **[ImageConvertLab Background Remover 🛡️](https://www.imageconvertlab.com/tools/remove-image-background.html)** — Browser-based AI image background remover that processes photos locally and exports transparent PNGs without account creation.
   > _No-login task: Remove image backgrounds locally with in-browser AI and download transparent PNGs._
 - **[ImageSplit](https://www.imagesplit.online/)** — Free online image splitter to slice pictures into grids, carousels, custom pixel coordinates, and fixed-size tiles directly in browser with ZIP download.
@@ -144,7 +146,7 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Configure custom graph paper grid parameters and export a print-ready PDF_
 - **[Rasterbator](https://rasterbator.org)** — Free 6-step halftone wall poster generator converting photos into printable multi-page posters with style, color, and paper controls.
   > _No-login task: Load an image, configure paper size, halftone style, and color options, and generate a printable poster without signing in._
-- **[Realtime Colors](https://realtimecolors.com)** ([Source](https://github.com/juxtopposed/realtimecolors) ⭐936) — Preview color palettes on a real page layout in real time. See exactly how your colors look on text, buttons, and backgrounds.
+- **[Realtime Colors](https://realtimecolors.com)** ([Source](https://github.com/juxtopposed/realtimecolors) ⭐937) — Preview color palettes on a real page layout in real time. See exactly how your colors look on text, buttons, and backgrounds.
   > _No-login task: Preview color schemes on real layouts_
 - **[remove.bg](https://remove.bg)** — AI-powered tool that automatically removes backgrounds from photos in seconds. Upload an image and get a transparent PNG instantly.
   > _No-login task: Remove image backgrounds automatically using AI_
@@ -154,7 +156,7 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Upload a photo, select a local sketch style (pencil, charcoal, line art, or watercolor), and download the resulting PNG without signing in_
 - **[SpriteFuse Sprite Sheet Cutter](https://spritefuse.com/sprite-sheet-cutter)** — Browser-based sprite sheet cutter to split images into individual PNG frames with live animation preview and ZIP download.
   > _No-login task: Slice sprite sheets into individual PNG frames and export them as a ZIP archive without signing up._
-- **[Squoosh](https://squoosh.app)** ([Source](https://github.com/GoogleChromeLabs/squoosh) ⭐26239) — Google-built image compression tool that runs entirely in the browser. Compare original vs compressed side-by-side, supports WebP, AVIF, MozJPEG, and more.
+- **[Squoosh](https://squoosh.app)** ([Source](https://github.com/GoogleChromeLabs/squoosh) ⭐26243) — Google-built image compression tool that runs entirely in the browser. Compare original vs compressed side-by-side, supports WebP, AVIF, MozJPEG, and more.
   > _No-login task: Compress and optimize images with visual quality comparison_
 - **[Stencil My Tattoo Simulator](https://stencilmytattoo.com/try-on-tattoo)** — In-browser tattoo simulator that overlays uploaded tattoo designs onto body presets or custom photos with on-device segmentation and unwatermarked PNG export.
   > _No-login task: Upload a tattoo design image, adjust placement and scale on a body photo, and download a composited preview PNG._
@@ -164,7 +166,7 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Inspect SVG markup locally for cutting-machine issues across 9 diagnostic checks_
 - **[SVG Viewer](https://svgviewer.app/)** — SVG Viewer is a free online toolkit designed to help designers, developers, and creators view, edit, optimize, and convert SVG files directly in their web browser. Instead of installing dedicated graphics software, users can upload an SVG file or paste SVG code and immediately see a real-time visual preview. The platform requires no sign-up, making it a convenient solution for quickly working with vector graphics.
   > _No-login task: View & edit SVG files with real-time preview_
-- **[SVGOMG](https://jakearchibald.github.io/svgomg/)** ([Source](https://github.com/svg/svgo) ⭐22845) — Optimize and compress SVG files with a visual interface. Built by Jake Archibald, powered by SVGO.
+- **[SVGOMG](https://jakearchibald.github.io/svgomg/)** ([Source](https://github.com/svg/svgo) ⭐22851) — Optimize and compress SVG files with a visual interface. Built by Jake Archibald, powered by SVGO.
   > _No-login task: Optimize and compress SVG files_
 - **[Tattoo Font Generator](https://tattoofontgen.com/)** — Real-size tattoo lettering previewer and stencil generator with body-placement sizing, blur-risk checks, and 300 dpi PNG or SVG export.
   > _No-login task: Preview custom tattoo lettering at exact physical dimensions and export print-ready PNG or SVG stencils_
@@ -180,7 +182,7 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Load local images in the browser, organize them across custom tiers, brackets, or charts, and export a high-resolution PNG without signing in._
 - **[TinyPNG](https://tinypng.com)** ([Source](https://github.com/tinify/iMessage-Panda-sticker) ⭐86) — Smart lossy compression for PNG, JPEG, and WebP images. Reduce file sizes while preserving visual quality.
   > _No-login task: Compress PNG, JPEG, and WebP images_
-- **[tldraw](https://tldraw.com)** ([Source](https://github.com/tldraw/tldraw) ⭐51651) — A collaborative digital whiteboard with a clean, minimal interface. Draw freehand, add shapes, arrows, text, and sticky notes to create diagrams and visual notes.
+- **[tldraw](https://tldraw.com)** ([Source](https://github.com/tldraw/tldraw) ⭐51681) — A collaborative digital whiteboard with a clean, minimal interface. Draw freehand, add shapes, arrows, text, and sticky notes to create diagrams and visual notes.
   > _No-login task: Draw diagrams and visual notes on an infinite canvas_
 - **[TryInk](https://tryink.me/)** — TryInk is a tattoo try-on tool: upload a body photo, place a design, and preview size and placement on your own skin before an appointment.
   > _No-login task: upload a body photo, place a design, and preview size and placement on your own skin_
@@ -207,6 +209,8 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Draft an SOP, add or remove procedure steps, preview the generated Markdown, copy it, and download an .md file._
 - **[CareJobs Healthcare Cover Letter Generator](https://carejobs.now/tools/healthcare-cover-letter-generator)** — Free AI cover letter generator tailored to 20 healthcare clinical roles with license, specialty, and tone controls.
   > _No-login task: Generate tailored healthcare job-application cover letters for nurses, CNAs, therapists, and technicians without signing up._
+- **[Chinese Female Name Generator](https://chinese-name-generator.com/chinese-female-name-generator)** — Chinese female name generator with pinyin, character radical meanings, tone harmony checks, and Simplified/Traditional options.
+  > _No-login task: Enter an English name, traits, and style to generate a Chinese female name with linguistic breakdown without login._
 - **[CiteFetch](https://citefetch.com)** — CiteFetch verifies academic references against CrossRef and OpenAlex, flags fabricated or mistyped sources, and generates citations in major styles. It is free to use with no account and no ads.
   > _No-login task: Check references, look up real database records, and generate formatted citations without creating an account._
 - **[Contador de Palabras](https://contadordepalabras.app/)** — Count words, characters, sentences, paragraphs and reading time in Spanish in real time as you type. Includes readability analysis and keyword density. No registration, works entirely in your browser, and keeps your text private on your own device. A fast, accurate tool for writers, students and content creators.
@@ -288,7 +292,7 @@ https://textkit.tech
   > _No-login task: Analyze npm package bundle size_
 - **[BytePane](https://bytepane.com/)** — Free browser-based developer utilities for JSON formatting, Base64 encoding, regex testing, UUID generation, color conversion, and everyday coding tasks.
   > _No-login task: Format JSON, encode Base64, test regex, generate UUIDs, and use browser developer utilities._
-- **[Can I Email](https://caniemail.com)** ([Source](https://github.com/HTeuMeuLeu/caniemail) ⭐950) — Check HTML and CSS support across email clients. Like Can I Use, but for email — know what works in Gmail, Outlook, Apple Mail, and more.
+- **[Can I Email](https://caniemail.com)** ([Source](https://github.com/HTeuMeuLeu/caniemail) ⭐954) — Check HTML and CSS support across email clients. Like Can I Use, but for email — know what works in Gmail, Outlook, Apple Mail, and more.
   > _No-login task: Check email client HTML/CSS support_
 - **[Can I Use](https://caniuse.com)** ([Source](https://github.com/fyrd/caniuse) ⭐5886) — Up-to-date browser support tables for web technologies including HTML5, CSS3, SVG, and JavaScript APIs. Essential reference for web developers.
   > _No-login task: Check browser compatibility for web technologies_
@@ -342,13 +346,13 @@ https://textkit.tech
   > _No-login task: Select a local repository folder and get a private AI-agent readiness report._
 - **[HeyUtils](https://heyutils.com/)** — Comprehensive collection of 300+ free client-side developer utilities across formatting, conversion, cryptography, and network calculations.
   > _No-login task: Access over 300 in-browser developer utilities such as JSON formatting, JWT decoding, and regex testing with instant file export._
-- **[Hoppscotch](https://hoppscotch.io)** ([Source](https://github.com/hoppscotch/hoppscotch) ⭐81003) — Open-source API development ecosystem. Test REST, GraphQL, WebSocket, and more — a lightweight Postman alternative.
+- **[Hoppscotch](https://hoppscotch.io)** ([Source](https://github.com/hoppscotch/hoppscotch) ⭐81029) — Open-source API development ecosystem. Test REST, GraphQL, WebSocket, and more — a lightweight Postman alternative.
   > _No-login task: Test and debug APIs_
 - **[Host HTML File](https://hosthtmlfile.com/)** — Zero-configuration static HTML and ZIP bundle hosting service that generates instant temporary public preview links without an account.
   > _No-login task: Upload a single HTML file or project ZIP bundle to generate and copy a temporary public preview URL._
 - **[HostingCompass](https://hostingcompass.com)** — Interactive hosting and VPS price comparison workbench comparing server specifications, renewal terms, and multi-year ownership costs.
   > _No-login task: Filter and compare VPS hosting plans side-by-side by CPU, memory, and renewal pricing without signing up._
-- **[httpbin](https://httpbin.org)** ([Source](https://github.com/requests/httpbin) ⭐13637) — Simple HTTP request and response service for testing. Inspect headers, cookies, auth, redirects, and response formats.
+- **[httpbin](https://httpbin.org)** ([Source](https://github.com/requests/httpbin) ⭐13639) — Simple HTTP request and response service for testing. Inspect headers, cookies, auth, redirects, and response formats.
   > _No-login task: Test HTTP requests and responses_
 - **[iFormat.io](https://iformat.io)** — iFormat.io is a free online file converter that supports over 500 format conversions. The tool works directly in your browser—no installation or registration required. Users can quickly and securely convert images, PDFs, audio and video files, as well as Office documents.
 
@@ -377,7 +381,7 @@ Supported Categories:
   > _No-login task: Format, validate, and manipulate JSON and daily data locally in the browser._
 - **[Medleads Clinic Website Opportunity Scanner](https://medleads.io/tools/clinic-website-scanner/)** — Free public clinic website auditor that crawls up to 20 same-site HTML pages across 26 specialty-specific patient-information checks and exports a Markdown developer checklist.
   > _No-login task: Enter a public clinic website URL and specialty to run a 20-page audit and download a developer checklist._
-- **[Mermaid Live Editor](https://mermaid.live)** ([Source](https://github.com/mermaid-js/mermaid-live-editor) ⭐6928) — Create flowcharts, sequence diagrams, Gantt charts, and more using simple text syntax. Live preview with export to SVG/PNG.
+- **[Mermaid Live Editor](https://mermaid.live)** ([Source](https://github.com/mermaid-js/mermaid-live-editor) ⭐6930) — Create flowcharts, sequence diagrams, Gantt charts, and more using simple text syntax. Live preview with export to SVG/PNG.
   > _No-login task: Create diagrams with text syntax_
 - **[Metatags.io](https://metatags.io)** — Preview and generate social media meta tags. See how your page looks on Google, Facebook, Twitter, LinkedIn, and more.
   > _No-login task: Preview and generate meta tags_
@@ -395,7 +399,7 @@ Supported Categories:
   > _No-login task: Convert cURL commands to code in 23 languages and copy the result without an account._
 - **[PDFtoMDConverter](https://pdftomdconverter.app/)** — Convert text PDFs and clear English scans to editable Markdown in your browser, free with no sign-up.
   > _No-login task: Use PDFtoMDConverter directly in the browser without creating an account or logging in._
-- **[Prettier Playground](https://prettier.io/playground)** ([Source](https://github.com/prettier/prettier) ⭐52461) — Preview Prettier code formatting results online. Experiment with options and see formatted output for JavaScript, TypeScript, CSS, and more.
+- **[Prettier Playground](https://prettier.io/playground)** ([Source](https://github.com/prettier/prettier) ⭐52481) — Preview Prettier code formatting results online. Experiment with options and see formatted output for JavaScript, TypeScript, CSS, and more.
   > _No-login task: Preview Prettier code formatting_
 - **[Ray.so](https://ray.so)** — Create beautiful code screenshots with customizable themes, backgrounds, and padding. By Raycast.
   > _No-login task: Generate beautiful code screenshots_
@@ -409,7 +413,7 @@ Supported Categories:
   > _No-login task: View Gerber, ODB++ and IPC-2581 files, run a DRC, diff two layers, and see a pick-and-place view, all in the browser with nothing to install and no upload._
 - **[Seonix llms.txt Generator](https://seonix.ai/tools/llms-txt-generator)** — Free client-side llms.txt generator to create standard Markdown site descriptions and link sections for AI crawler discovery without an account.
   > _No-login task: Describe website and documentation links to generate and export valid llms.txt markdown._
-- **[Shields.io](https://shields.io)** ([Source](https://github.com/badges/shields) ⭐27447) — Generate quality badges for your README and documentation. Hundreds of integrations for build status, coverage, version, and more.
+- **[Shields.io](https://shields.io)** ([Source](https://github.com/badges/shields) ⭐27460) — Generate quality badges for your README and documentation. Hundreds of integrations for build status, coverage, version, and more.
   > _No-login task: Generate README status badges_
 - **[Sitelemetry Launch Readiness](https://sitelemetry.com/launch-readiness)** — Free website launch readiness checker auditing DNS, mail policies, TLS certificates, and HTTP security headers without requiring an account.
   > _No-login task: Audit domain DNS, TLS, mail, and security headers and export high-resolution PNG score cards._
@@ -450,6 +454,8 @@ Supported Categories:
   > _No-login task: Search and filter the 209-pet database, inspect spawn clusters on the interactive map, and track farming targets and collection progress in browser storage without an account._
 - **[All2URL](https://all2url.com/)** — Convert and share HTML files, ZIP projects, PDFs, images, and documents as live URLs without an account.
   > _No-login task: Upload files or paste HTML to instantly generate a shareable web URL without registration._
+- **[AprireP7M](https://aprirep7m.com/)** — Client-side CAdES .p7m digital signature inspector, document previewer, and PDF extractor.
+  > _No-login task: Open a .p7m signed file in the browser, inspect CAdES signature details, and extract the embedded PDF without login._
 - **[Archive.today](https://archive.ph/)** — Save permanent snapshots of web pages. Archive any URL to preserve its content — useful for citations, research, and bypassing paywalls.
   > _No-login task: Archive web page snapshots_
 - **[Audiobook Speed Calculator for Libby Due Dates](https://playbacktimer.com/audiobook-speed-calculator)** — Calculate audiobook remaining time, Libby due-date pace, daily listening targets, and safe playback-speed changes directly in the browser without creating an account.
@@ -612,6 +618,8 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Calculate peptide reconstitution volume, concentration, and syringe units._
 - **[Pixeltools](https://pixeltools.io)** — A free, 100% browser-based suite of image, PDF, audio and video tools (resize, compress, convert, merge PDFs, background removal, and more). Everything runs client-side via Canvas API, ffmpeg.wasm, pdf-lib and TensorFlow.js -- no upload to a server, no account needed.
   > _No-login task: Resize, compress, and convert images, PDFs, audio and video entirely in your browser -- no sign-up, no upload._
+- **[PokéBonk Move Fusion Finder](https://pokebonk.co/tools/fusion-finder)** — Interactive PokéBonk move fusion pair calculator and searchable recipe index.
+  > _No-login task: Pair two moves or search 165 fusion recipes in the browser to inspect resulting fused moves and requirements without login._
 - **[Pomofocus](https://pomofocus.io)** — Customizable Pomodoro timer that works on desktop and mobile. Track your focus sessions, set custom durations, and manage tasks with a clean interface.
   > _No-login task: Time your work sessions using the Pomodoro technique_
 - **[Pool Care Calculators](https://poolcarecalculators.com/)** — Free suite of nine browser-based pool care calculators for salt, chlorine, pH, volume, pump sizing, shock dosing, and heating cost without registration.
@@ -690,6 +698,8 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Calculate paintable room surface area, required gallons or liters, optimal can purchases, and print or share the shopping list._
 - **[when2meet](https://www.when2meet.com)** — A free group scheduling tool that lets anyone create a meeting availability poll and collect responses without accounts or signups. Participants mark their available times on a shared visual grid, and the best meeting window emerges as a color-coded heat map. No login required for organizers or participants.
   > _No-login task: Find the best group meeting time by collecting participants availability on a shared grid_
+- **[WireCalcs 🛡️](https://wirecalcs.com/)** ([Source](https://github.com/lizhengwei2026-blip/nec-voltage-drop-conduit-formulas) ⭐0) — NEC 2026 voltage drop, conduit fill, and wire sizing calculator with copper-vs-aluminum comparison and CSV schedule export.
+  > _No-login task: Calculate NEC voltage drop, compare copper vs. aluminum conductor sizes, and export circuit schedules as CSV without login._
 - **[WorldTimeBuddy](https://worldtimebuddy.com)** — Visual time zone converter for scheduling across time zones. Compare multiple cities side by side to find the best meeting time.
   > _No-login task: Compare and convert time zones_
 - **[yhile.com](https://www.yhile.com)** — Website that has a bunch of free tools with no watermark, no ads and files stay on your device using local processing.(100% free)
@@ -727,6 +737,8 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Convert files between 300+ formats with drag and drop_
 - **[Convertlo](https://convertlo.pro/)** — Convert images, documents, audio, and video directly in the browser with no file uploads and configurable quality settings.
   > _No-login task: Convert file formats locally in the browser_
+- **[Convierte JPG](https://convertirpngajpg.com/)** — Browser-based batch image-to-JPG converter with quality, resize, and transparency background controls.
+  > _No-login task: Convert PNG, WebP, HEIC, AVIF, SVG, or TIFF images to JPG locally and download converted files without login._
 - **[Cutwisp 🛡️](https://cutwisp.com/)** — Browser-based video and audio editing suite to trim, compress, rotate, resize, and convert videos to MP4, MP3, or GIF without uploading files or signing in.
   > _No-login task: Trim, compress, and convert local video and audio files directly in the browser with clean MP4/MP3/GIF downloads and no account required._
 - **[EarChord](https://earchord.com/)** — Free browser-based chord finder that reads chord progressions, song key and tempo from audio files. Processing runs locally on the user's device; audio is not uploaded, and no account is required.
@@ -767,7 +779,7 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Drop or choose images, adjust Fine-tune or format settings, compare before/after output, and download compressed images._
 - **[imgrove](https://imgrove.com/)** — A collection of free browser image tools for conversion, compression, resizing, editing, metadata inspection, and export. Images remain on-device and there is no signup or watermark.
   > _No-login task: Free private image conversion, compression, editing, and inspection_
-- **[led.run](https://led.run)** ([Source](https://github.com/led-run/led.run) ⭐102) — A browser-based display toolkit that turns any screen into a LED sign, light effect, sound visualizer, clock, QR code, or camera filter. Supports dozens of themes and modes — no app, no account, just a URL.
+- **[led.run 🛡️](https://led.run)** ([Source](https://github.com/led-run/led.run) ⭐102) — A browser-based display toolkit that turns any screen into a LED sign, light effect, sound visualizer, clock, QR code, or camera filter. Supports dozens of themes and modes — no app, no account, just a URL.
   > _No-login task: Display scrolling text, light effects, sound visualizers, clocks, and QR codes in your browser_
 - **[MagicRemover](https://magicremover.org/)** — AI photo object, person, text, and watermark remover with interactive brush masking, before/after comparison, and 2 free unauthenticated edits per day.
   > _No-login task: Paint a brush mask on an uploaded photo to erase objects and download an unwatermarked JPEG_
@@ -850,7 +862,7 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Inspect browser fingerprint signals and IP information_
 - **[CAA Record Generator](https://nutilz.com/caa-record-generator)** — Generate and validate CAA (Certificate Authority Authorization) DNS records. Pick allowed CAs, add wildcard rules and iodef violation reporting, plus a raw-record parser/validator. Runs entirely in your browser, no signup.
   > _No-login task: Build and validate CAA DNS records to control which certificate authorities can issue SSL/TLS certs for your domain_
-- **[Cover Your Tracks](https://coveryourtracks.eff.org)** ([Source](https://github.com/EFForg/cover-your-tracks) ⭐288) — Test how well your browser protects you from tracking. By the Electronic Frontier Foundation (EFF).
+- **[Cover Your Tracks](https://coveryourtracks.eff.org)** ([Source](https://github.com/EFForg/cover-your-tracks) ⭐287) — Test how well your browser protects you from tracking. By the Electronic Frontier Foundation (EFF).
   > _No-login task: Test browser tracking protection_
 - **[DNS Leak Test](https://dnsleaktest.com)** — Check if your DNS requests are leaking outside your VPN tunnel. Run standard or extended tests to verify DNS privacy.
   > _No-login task: Detect DNS leaks_
@@ -868,6 +880,8 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Generate temporary disposable email inboxes with custom aliases._
 - **[ODLUCK Password Generator](https://odluck.com/en/password-generator-12-characters)** — Browser-based random password generator with editable character pools (lowercase, uppercase, digits, symbols) and configurable length.
   > _No-login task: Customize character sets and length to generate a random password in the browser_
+- **[PDF Metadata Remover](https://pdfmetadataremover.com/)** — Browser-based PDF metadata viewer and batch remover with single PDF and ZIP export.
+  > _No-login task: Inspect and strip PDF metadata fields in batch and download cleaned PDFs or a ZIP archive without login._
 - **[privacy.sexy ★](https://privacy.sexy)** ([Source](https://github.com/undergroundwires/privacy.sexy) ⭐6193) — Open-source browser tool that generates customizable privacy hardening scripts for Windows, macOS, and Linux. Browse 900+ organized tweaks — disable telemetry, advertising IDs, data collection services, and more — select what you want, and download a ready-to-run script. All script generation runs client-side: no account, no uploads, nothing leaves your browser.
   > _No-login task: Generate OS privacy hardening scripts for Windows, macOS, or Linux directly in your browser — select the tweaks you want and download a ready-to-run script._
 - **[PrivacyTests](https://privacytests.org)** ([Source](https://github.com/privacytests/privacytests.org) ⭐1248) — Open-source tests of web browser privacy. Compares tracking protection, fingerprinting resistance, and other privacy features across major browsers.
@@ -897,7 +911,7 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Convert between CSV, JSON, and SQL data formats_
 - **[DataFormatKit](https://dataformatkit.com/)** — DataFormatKit offers free tools to convert text to CSV, XML to CSV, JSON to CSV or Excel, and CSV to Excel. Preview rows and columns, check CSV structure, and download the results. Source files are processed locally in your browser, and the core tools require no account.
   > _No-login task: Convert data between text, XML, JSON, and CSV formats with spreadsheet preview_
-- **[Datasette Lite ★](https://lite.datasette.io)** ([Source](https://github.com/simonw/datasette-lite) ⭐419) — Datasette running entirely in your browser via WebAssembly (Pyodide). Upload SQLite databases or CSV files and explore them with a full SQL interface — no server, no account, and your data never leaves your device. Built on the popular Datasette data exploration framework by Simon Willison.
+- **[Datasette Lite ★](https://lite.datasette.io)** ([Source](https://github.com/simonw/datasette-lite) ⭐420) — Datasette running entirely in your browser via WebAssembly (Pyodide). Upload SQLite databases or CSV files and explore them with a full SQL interface — no server, no account, and your data never leaves your device. Built on the popular Datasette data exploration framework by Simon Willison.
   > _No-login task: Explore and query SQLite databases and CSV files directly in your browser using SQL, with no installation or account needed._
 - **[DB Fiddle](https://www.db-fiddle.com)** — Run SQL queries online against MySQL, PostgreSQL, and SQLite. Test schemas and queries without installing a database.
   > _No-login task: Run SQL queries online_
@@ -934,7 +948,7 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Create and host AMA sessions, share links, ask and answer questions_
 - **[IcyZip](https://icyzip.com/)** — IcyZip pairs exactly two open browsers by QR code or short private link. Current v4 clients exchange P-256 ECDH public keys after pairing and derive separate text and file keys with HKDF-SHA-256; no encryption key is embedded in the QR code or link. The relay sees ciphertext plus necessary connection data and file name, type and size. No account or app is required; both browsers stay open and online. The hosted service is proprietary; its isolated E2EE component and tests are Apache-2.0.
   > _No-login task: Pair two browsers, move live text, and send one file by QR code or link._
-- **[Jitsi Meet](https://meet.jit.si)** ([Source](https://github.com/jitsi/jitsi-meet) ⭐30318) — Free, open-source video conferencing that works directly in your browser. Create a room and share the link — no account, download, or plugin needed.
+- **[Jitsi Meet](https://meet.jit.si)** ([Source](https://github.com/jitsi/jitsi-meet) ⭐30333) — Free, open-source video conferencing that works directly in your browser. Create a room and share the link — no account, download, or plugin needed.
   > _No-login task: Start instant video calls without accounts or downloads_
 - **[MatchMyType 🛡️](https://matchmytype.org/)** — Interactive MBTI personality compatibility matrix analyzing 136 pairings across romantic relationships, workplace collaboration, and friendship.
   > _No-login task: Select two MBTI personality types to instantly view multi-dimensional relationship scores, dynamic compatibility breakdowns, and communication advice._
@@ -942,13 +956,13 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Translate text and Morse code in either direction without creating an account._
 - **[Morsecove 🛡️](https://morsecove.com/)** — Bidirectional Morse code translator with adjustable WPM speed, Hz tone synthesis, character pulse visualization, and clean WAV audio download.
   > _No-login task: Translate text to or from Morse code, synthesize adjustable audio signals in the browser, and export a WAV audio file._
-- **[PairDrop ★](https://pairdrop.net)** ([Source](https://github.com/schlagmichdoch/pairdrop) ⭐11918) — Share files and text between browser peers without an account. Nearby discovery and temporary rooms help peers find one another; receivers can choose whether to accept a file.
+- **[PairDrop ★](https://pairdrop.net)** ([Source](https://github.com/schlagmichdoch/pairdrop) ⭐11936) — Share files and text between browser peers without an account. Nearby discovery and temporary rooms help peers find one another; receivers can choose whether to accept a file.
   > _No-login task: Send files between browser peers without an account_
 - **[PrivNote](https://privnote.com)** — Send self-destructing encrypted notes. The message is automatically deleted after being read — perfect for sharing sensitive information.
   > _No-login task: Send self-destructing encrypted notes_
 - **[Questions Generator](https://questionsgenerator.com)** — Free question generator with 3,750+ conversation starters across 34 categories: deep talk, funny, dating, party games (Would You Rather, Truth or Dare, Never Have I Ever), team building, and more. Pick a category and generate random questions instantly, no signup.
   > _No-login task: Pick a category and generate random questions instantly, fully client-side, nothing to sign up for_
-- **[ShareDrop](https://sharedrop.io)** ([Source](https://github.com/ShareDropio/sharedrop) ⭐10767) — P2P file sharing in your browser. Like Apple AirDrop but works across all platforms — no app installation needed.
+- **[ShareDrop](https://sharedrop.io)** ([Source](https://github.com/ShareDropio/sharedrop) ⭐10766) — P2P file sharing in your browser. Like Apple AirDrop but works across all platforms — no app installation needed.
   > _No-login task: P2P file sharing across devices_
 - **[Wormhole](https://wormhole.app)** — End-to-end encrypted file transfer up to 10 GB. Files are encrypted in the browser before upload — no one else can read them.
   > _No-login task: Transfer files with E2E encryption_
@@ -971,7 +985,7 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Play ready-made voice acting scenes, listen to reference dialogue, record a performance in the browser, compare timing and delivery, and use free practice and export options._
 - **[ClassNoise 🛡️](https://classnoise.com/)** — Animated classroom noise meter with shy wildlife feedback, countdown timer, noise presets, and editable instruction banner without login.
   > _No-login task: Monitor simulated or microphone noise levels against classroom thresholds with a countdown timer and on-screen note_
-- **[CSS Diner](https://flukeout.github.io)** ([Source](https://github.com/flukeout/css-diner) ⭐2867) — Learn CSS selectors by playing a dinner-themed game. Complete 32 levels from basic selectors to advanced pseudo-classes.
+- **[CSS Diner](https://flukeout.github.io)** ([Source](https://github.com/flukeout/css-diner) ⭐2868) — Learn CSS selectors by playing a dinner-themed game. Complete 32 levels from basic selectors to advanced pseudo-classes.
   > _No-login task: Learn CSS selectors through a game_
 - **[CSS Grid Garden](https://cssgridgarden.com)** ([Source](https://github.com/thomaspark/gridgarden) ⭐3398) — Learn CSS Grid layout by tending a virtual garden. Water your carrots through 28 progressively challenging levels.
   > _No-login task: Learn CSS Grid through a game_
@@ -985,9 +999,9 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Paste or import a speech script, set a target deadline, and practice sections locally using progressive recall drills without creating an account._
 - **[English to Somali Translator](https://www.englishtosomali.org/)** — Free English-to-Somali and Somali-to-English translator with Standard, AI polish, and Formal tone modes, audio playback, phrase saving, and text download without sign-up.
   > _No-login task: Translate English and Somali text across tone presets, listen to pronunciation, save phrases locally, and download translation output._
-- **[Flexbox Froggy](https://flexboxfroggy.com)** ([Source](https://github.com/thomaspark/flexboxfroggy) ⭐7383) — Learn CSS Flexbox through a fun frog-themed game. Complete 24 levels to master flexbox properties like justify-content and align-items.
+- **[Flexbox Froggy](https://flexboxfroggy.com)** ([Source](https://github.com/thomaspark/flexboxfroggy) ⭐7384) — Learn CSS Flexbox through a fun frog-themed game. Complete 24 levels to master flexbox properties like justify-content and align-items.
   > _No-login task: Learn CSS Flexbox through a game_
-- **[GeoGebra](https://geogebra.org/calculator)** ([Source](https://github.com/geogebra/geogebra) ⭐2404) — Free dynamic mathematics software for all levels of education. Combine geometry, algebra, spreadsheets, graphing, statistics, and calculus in one interactive tool.
+- **[GeoGebra](https://geogebra.org/calculator)** ([Source](https://github.com/geogebra/geogebra) ⭐2408) — Free dynamic mathematics software for all levels of education. Combine geometry, algebra, spreadsheets, graphing, statistics, and calculus in one interactive tool.
   > _No-login task: Explore geometry, algebra, and calculus with interactive math tools_
 - **[Geometry Calculator](https://geometry-formulas.com/geometry-calculator/)** — Free browser-based geometry formulas and calculators for common 2D and 3D shapes. Includes area, perimeter, volume, surface area formulas, diagrams, worked examples, and step-by-step calculator outputs without requiring an account.
   > _No-login task: Calculate 2D and 3D geometry formulas, perimeters, areas, and volumes_
@@ -1007,7 +1021,7 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Generate custom name tracing sheets, handwriting worksheets, and planners, then download print-ready vector PDFs directly._
 - **[Python Tutor](https://pythontutor.com)** — Visualize code execution step by step. See variables, stack frames, and heap objects for Python, Java, C, C++, and JavaScript.
   > _No-login task: Visualize code execution step by step_
-- **[RegexLearn](https://regexlearn.com)** ([Source](https://github.com/aykutkardas/regexlearn.com) ⭐4126) — Interactive regex tutorial with step-by-step lessons. Learn regular expressions from basic patterns to advanced lookaheads.
+- **[RegexLearn](https://regexlearn.com)** ([Source](https://github.com/aykutkardas/regexlearn.com) ⭐4127) — Interactive regex tutorial with step-by-step lessons. Learn regular expressions from basic patterns to advanced lookaheads.
   > _No-login task: Learn regular expressions interactively_
 - **[Revision Garden](https://revpado.com/)** — Free exam revision planner and study timetable builder with daily minute limits, blocked dates, spaced review scheduling, practice timer, and CSV/.ics export.
   > _No-login task: Build a custom exam study timetable across topics and export it as CSV or .ics calendar_
@@ -1108,6 +1122,8 @@ banner ads — no popups, no paywalled features.
   > _No-login task: Enter ad spend and revenue and choose the revenue source to calculate ROAS as a multiplier and percentage in-browser without signing in._
 - **[TimeHalf Overtime Pay Calculator 🛡️](https://timehalf.com/)** — US FLSA overtime and double-time pay calculator with scenario comparison, 2026 OT tax deduction estimates, and paystub export without registration.
   > _No-login task: Enter hourly rate and regular/overtime/double-time hours to compute itemized gross pay, compare scenarios, and copy or print a paystub summary._
+- **[ToolboxQuote](https://appkitdemos.com/toolboxquote/)** — Local-first tradesperson toolkit for customer reply templates, itemized quotes, invoices, and payment history tracking.
+  > _No-login task: Create itemized quotes or invoices, reuse client reply templates, and export print-ready PDFs without login._
 - **[Tools Berry](https://tools-berry.com)** — Tools Berry is a free collection of fast, no-login online tools — paycheck and take-home-pay calculators for all 50 US states, plus image resizing and compression, QR and password generators, invoice and word-count tools, and dozens of everyday calculators. Everything runs in your browser — no signup, no uploads.
   > _No-login task: Calculate take-home pay for any US state, count words, and generate QR codes, invoices, and passwords — all in the browser, no account._
 - **[US Law Explained Substantial Presence Test](https://uslawexplained.com/tools/substantial_presence_test)** — Interactive calculator and travel planner evaluating IRS 183-day substantial presence tax residency status with downloadable worksheets.
