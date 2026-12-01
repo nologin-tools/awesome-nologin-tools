@@ -180,6 +180,18 @@
     "githubStars": null
   },
   {
+    "slug": "aprirep7m-com",
+    "name": "AprireP7M",
+    "url": "https://aprirep7m.com/",
+    "description": "Client-side CAdES .p7m digital signature inspector, document previewer, and PDF extractor.",
+    "coreTask": "Open a .p7m signed file in the browser, inspect CAdES signature details, and extract the embedded PDF without login.",
+    "category": "Productivity",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "archive-ph",
     "name": "Archive.today",
     "url": "https://archive.ph/",
@@ -681,7 +693,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/HTeuMeuLeu/caniemail",
-    "githubStars": 950
+    "githubStars": 954
   },
   {
     "slug": "caniuse-com",
@@ -786,6 +798,18 @@
     "description": "Free, no-login browser tool for checking the 18-character format and check digit of a mainland Chinese Unified Social Credit Code (USCI/USCC). It displays the code's structural components. The calculation keeps the entered code in the browser; anonymous usage counts contain no code. A passing result does not confirm company registration, ownership, manufacturing capability or payment safety. Optional company-record reports are separate paid services.",
     "coreTask": "Enter an 18-character Chinese unified social credit code to verify checksum validity and inspect its structural breakdown without login.",
     "category": "Data",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "chinese-name-generator-com-chinese-female-name-generator",
+    "name": "Chinese Female Name Generator",
+    "url": "https://chinese-name-generator.com/chinese-female-name-generator",
+    "description": "Chinese female name generator with pinyin, character radical meanings, tone harmony checks, and Simplified/Traditional options.",
+    "coreTask": "Enter an English name, traits, and style to generate a Chinese female name with linguistic breakdown without login.",
+    "category": "Writing",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -1116,6 +1140,18 @@
     "githubStars": null
   },
   {
+    "slug": "convertirpngajpg-com",
+    "name": "Convierte JPG",
+    "url": "https://convertirpngajpg.com/",
+    "description": "Browser-based batch image-to-JPG converter with quality, resize, and transparency background controls.",
+    "coreTask": "Convert PNG, WebP, HEIC, AVIF, SVG, or TIFF images to JPG locally and download converted files without login.",
+    "category": "Media",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "cookies-extractor-chekun-me",
     "name": "Cookies Extractor",
     "url": "https://cookies-extractor.chekun.me/",
@@ -1173,7 +1209,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/EFForg/cover-your-tracks",
-    "githubStars": 288
+    "githubStars": 287
   },
   {
     "slug": "craiyon-com",
@@ -1233,7 +1269,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/flukeout/css-diner",
-    "githubStars": 2867
+    "githubStars": 2868
   },
   {
     "slug": "cssgradient-io",
@@ -1353,7 +1389,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/simonw/datasette-lite",
-    "githubStars": 419
+    "githubStars": 420
   },
   {
     "slug": "db-fiddle-com",
@@ -1797,7 +1833,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/twitter/twemoji",
-    "githubStars": 17827
+    "githubStars": 17830
   },
   {
     "slug": "fee-lantern-netlify-app-reconcile-etsy-deposits",
@@ -1953,7 +1989,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/thomaspark/flexboxfroggy",
-    "githubStars": 7383
+    "githubStars": 7384
   },
   {
     "slug": "flipaview-com",
@@ -2145,7 +2181,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/geogebra/geogebra",
-    "githubStars": 2404
+    "githubStars": 2408
   },
   {
     "slug": "geojson-io",
@@ -2469,7 +2505,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/hoppscotch/hoppscotch",
-    "githubStars": 81003
+    "githubStars": 81029
   },
   {
     "slug": "hosthtmlfile-com",
@@ -2517,7 +2553,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/requests/httpbin",
-    "githubStars": 13637
+    "githubStars": 13639
   },
   {
     "slug": "humanizeink-com",
@@ -2562,6 +2598,18 @@
     "description": "A free collection of 14 browser-based web tools for developers and designers: batch image converter & optimizer, CSS and SVG generators, QR code generator, data extractor, email template tester, agile boards and more. Every tool runs 100% client-side.",
     "coreTask": "Convert and optimize images, generate CSS/SVG effects, create QR codes, extract data from text, and more - every tool's full functionality is usable with no account.",
     "category": "Development",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "imagecolorremover-com",
+    "name": "Image Color Remover",
+    "url": "https://imagecolorremover.com/",
+    "description": "Browser-based image color remover and replacer with live before/after comparison and transparent PNG export.",
+    "coreTask": "Upload an image, remove or replace a target color with tolerance adjustment, and download a transparent PNG without login.",
+    "category": "Design",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -2781,7 +2829,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/jitsi/jitsi-meet",
-    "githubStars": 30318
+    "githubStars": 30333
   },
   {
     "slug": "jottools-com",
@@ -2983,7 +3031,7 @@
     "coreTask": "Display scrolling text, light effects, sound visualizers, clocks, and QR codes in your browser",
     "category": "Media",
     "featured": false,
-    "badge": "implicit",
+    "badge": "explicit",
     "repoUrl": "https://github.com/led-run/led.run",
     "githubStars": 102
   },
@@ -3345,7 +3393,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/mermaid-js/mermaid-live-editor",
-    "githubStars": 6928
+    "githubStars": 6930
   },
   {
     "slug": "metadataremover-ai",
@@ -3837,7 +3885,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/schlagmichdoch/pairdrop",
-    "githubStars": 11918
+    "githubStars": 11936
   },
   {
     "slug": "parsebloom-com",
@@ -3918,6 +3966,18 @@
     "description": "Browser-based PDF and JPG conversion tool for quick file conversion without account signup. It also covers JPG to PDF and related image-document workflows.",
     "coreTask": "Convert PDF files to JPG images and combine JPG files into PDF directly in the browser.",
     "category": "Productivity",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "pdfmetadataremover-com",
+    "name": "PDF Metadata Remover",
+    "url": "https://pdfmetadataremover.com/",
+    "description": "Browser-based PDF metadata viewer and batch remover with single PDF and ZIP export.",
+    "coreTask": "Inspect and strip PDF metadata fields in batch and download cleaned PDFs or a ZIP archive without login.",
+    "category": "Privacy",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -4152,6 +4212,18 @@
     "githubStars": null
   },
   {
+    "slug": "pokebonk-co-tools-fusion-finder",
+    "name": "PokéBonk Move Fusion Finder",
+    "url": "https://pokebonk.co/tools/fusion-finder",
+    "description": "Interactive PokéBonk move fusion pair calculator and searchable recipe index.",
+    "coreTask": "Pair two moves or search 165 fusion recipes in the browser to inspect resulting fused moves and requirements without login.",
+    "category": "Productivity",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "polymarketscan-org",
     "name": "PolymarketScan",
     "url": "https://polymarketscan.org",
@@ -4197,7 +4269,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/prettier/prettier",
-    "githubStars": 52461
+    "githubStars": 52481
   },
   {
     "slug": "preuveenmain-ca-app",
@@ -4545,7 +4617,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/juxtopposed/realtimecolors",
-    "githubStars": 936
+    "githubStars": 937
   },
   {
     "slug": "recipeagents-usestarbase-com",
@@ -4605,7 +4677,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/aykutkardas/regexlearn.com",
-    "githubStars": 4126
+    "githubStars": 4127
   },
   {
     "slug": "remove-bg",
@@ -4821,7 +4893,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/ShareDropio/sharedrop",
-    "githubStars": 10767
+    "githubStars": 10766
   },
   {
     "slug": "shields-io",
@@ -4833,7 +4905,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/badges/shields",
-    "githubStars": 27447
+    "githubStars": 27460
   },
   {
     "slug": "shotmelo-com",
@@ -5061,7 +5133,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/GoogleChromeLabs/squoosh",
-    "githubStars": 26239
+    "githubStars": 26243
   },
   {
     "slug": "stackedit-io",
@@ -5229,7 +5301,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/svg/svgo",
-    "githubStars": 22845
+    "githubStars": 22851
   },
   {
     "slug": "www-sxuan-com-90507-html",
@@ -5649,7 +5721,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/tldraw/tldraw",
-    "githubStars": 51651
+    "githubStars": 51681
   },
   {
     "slug": "tmp-tf",
@@ -5660,6 +5732,18 @@
     "category": "Productivity",
     "featured": false,
     "badge": "implicit",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "appkitdemos-com-toolboxquote",
+    "name": "ToolboxQuote",
+    "url": "https://appkitdemos.com/toolboxquote/",
+    "description": "Local-first tradesperson toolkit for customer reply templates, itemized quotes, invoices, and payment history tracking.",
+    "coreTask": "Create itemized quotes or invoices, reuse client reply templates, and export print-ready PDFs without login.",
+    "category": "Finance",
+    "featured": false,
+    "badge": "none",
     "repoUrl": null,
     "githubStars": null
   },
@@ -6142,6 +6226,18 @@
     "badge": "none",
     "repoUrl": null,
     "githubStars": null
+  },
+  {
+    "slug": "wirecalcs-com",
+    "name": "WireCalcs",
+    "url": "https://wirecalcs.com/",
+    "description": "NEC 2026 voltage drop, conduit fill, and wire sizing calculator with copper-vs-aluminum comparison and CSV schedule export.",
+    "coreTask": "Calculate NEC voltage drop, compare copper vs. aluminum conductor sizes, and export circuit schedules as CSV without login.",
+    "category": "Productivity",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": "https://github.com/lizhengwei2026-blip/nec-voltage-drop-conduit-formulas",
+    "githubStars": 0
   },
   {
     "slug": "wise-com-gb-currency-converter",
