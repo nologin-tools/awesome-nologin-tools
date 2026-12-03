@@ -12,6 +12,18 @@
     "githubStars": null
   },
   {
+    "slug": "3dconverter-org",
+    "name": "3D Converter",
+    "url": "https://3dconverter.org/",
+    "description": "Browser-local 3D model converter and WebGL viewer supporting STL, OBJ, GLB, PLY, 3MF, and FBX meshes up to 100 MB with split-screen output validation, triangle/bounds verification, and normal diagnostics without sign-up.",
+    "coreTask": "Upload a 3D mesh file (such as STL, OBJ, or GLB), inspect it in the WebGL viewer, convert it locally to another mesh format with automated validation, and download the output without an account.",
+    "category": "Design",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "t-8ma-co",
     "name": "8ma Quick Transfer",
     "url": "https://t.8ma.co/",
@@ -835,7 +847,7 @@
     "coreTask": "Detect chords from audio files and view playable guitar and piano voicings.",
     "category": "Media",
     "featured": false,
-    "badge": "explicit",
+    "badge": "none",
     "repoUrl": null,
     "githubStars": null
   },
@@ -1005,7 +1017,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/compiler-explorer/compiler-explorer",
-    "githubStars": 19204
+    "githubStars": 19211
   },
   {
     "slug": "investor-gov-financial-tools-calculators-calculators-compound-interest-calculator",
@@ -1293,7 +1305,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/thomaspark/gridgarden",
-    "githubStars": 3398
+    "githubStars": 3400
   },
   {
     "slug": "csv-safecheck-pages-dev",
@@ -2049,7 +2061,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/Jack000/fontjoy",
-    "githubStars": 1446
+    "githubStars": 1448
   },
   {
     "slug": "kitelabs-netlify-app-kitchen",
@@ -2193,7 +2205,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/mapbox/geojson.io",
-    "githubStars": 2285
+    "githubStars": 2286
   },
   {
     "slug": "geometry-formulas-com-geometry-calculator",
@@ -2310,6 +2322,18 @@
     "description": "Free browser-based GPU stress test for checking sustained graphics performance without installing software. Run WebGL workloads and monitor average FPS, 1% lows, frame-time stability, dropped frames, and performance changes over time.",
     "coreTask": "Run GPU stress tests, WebGL capability checks, and performance benchmarks directly in the browser.",
     "category": "Development",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "gradebooktools-com",
+    "name": "Gradebook Tools",
+    "url": "https://gradebooktools.com/",
+    "description": "Ad-free browser weighted grade calculator and teacher utility suite supporting dynamic assignment rows, extra-credit scoring, customizable letter-grade scales, local browser persistence, and CSV export without an account.",
+    "coreTask": "Enter weighted assignments, earned and possible points, adjust grading scales, save the gradebook locally, and export results to CSV without signing in.",
+    "category": "Education",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -2528,6 +2552,18 @@
     "category": "Development",
     "featured": false,
     "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "howattractiveami-org",
+    "name": "How Attractive Am I",
+    "url": "https://howattractiveami.org/",
+    "description": "On-device browser facial proportion and attractiveness analyzer that measures 478 facial landmarks across five proportion categories, golden ratio match, and PSL scale without requiring an account.",
+    "coreTask": "Upload a portrait photo or use the webcam to run an on-device 478-point facial proportion and symmetry reading.",
+    "category": "AI",
+    "featured": false,
+    "badge": "explicit",
     "repoUrl": null,
     "githubStars": null
   },
@@ -3096,6 +3132,18 @@
     "githubStars": null
   },
   {
+    "slug": "littlesuite-app-photo-gps-extractor",
+    "name": "Little Suite Photo GPS Extractor",
+    "url": "https://littlesuite.app/photo-gps-extractor",
+    "description": "Ad-free browser EXIF GPS extractor that reads embedded latitude and longitude from JPEG, PNG, TIFF, HEIC, or AVIF photos locally with optional OpenStreetMap pin preview and one-click coordinate copy without sign-up.",
+    "coreTask": "Choose a local photo or direct image URL to extract its embedded EXIF GPS coordinates locally, optionally preview the location on OpenStreetMap, and copy the coordinates.",
+    "category": "Media",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "livnaro-cc",
     "name": "Livnaro",
     "url": "https://livnaro.cc/",
@@ -3285,7 +3333,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/markmap/markmap",
-    "githubStars": 13308
+    "githubStars": 13324
   },
   {
     "slug": "matchmytype-org",
@@ -3477,7 +3525,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/monkeytypegame/monkeytype",
-    "githubStars": 21110
+    "githubStars": 21122
   },
   {
     "slug": "morsecodetranslator-tools",
@@ -3657,7 +3705,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/adamgiebl/neumorphism",
-    "githubStars": 6196
+    "githubStars": 6197
   },
   {
     "slug": "next-tools-dev",
@@ -3706,6 +3754,18 @@
     "badge": "explicit",
     "repoUrl": "https://github.com/nologin-tools/nologin.tools",
     "githubStars": 0
+  },
+  {
+    "slug": "www-nolyn-ai-tools-roas-calculator",
+    "name": "Nolyn ROAS Calculator",
+    "url": "https://www.nolyn.ai/tools/roas-calculator",
+    "description": "Ad-free browser ROAS calculator that computes return on ad spend, percentage ROAS, ACOS, cost per order (CPA), break-even ROAS, and net profit after ad spend in real time without sign-up.",
+    "coreTask": "Enter attributed ad revenue, ad spend, order count, and pre-ad profit margin to calculate live ROAS, ACOS, CPA, break-even ROAS, and profit after ads.",
+    "category": "Finance",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
   },
   {
     "slug": "npmtrends-com",
@@ -4341,7 +4401,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/undergroundwires/privacy.sexy",
-    "githubStars": 6193
+    "githubStars": 6191
   },
   {
     "slug": "privacytests-org",
@@ -4519,7 +4579,7 @@
     "coreTask": "Use every fast calculator on site",
     "category": "Productivity",
     "featured": false,
-    "badge": "explicit",
+    "badge": "none",
     "repoUrl": null,
     "githubStars": null
   },
@@ -4773,7 +4833,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/rust-lang/rust-playground",
-    "githubStars": 1444
+    "githubStars": 1443
   },
   {
     "slug": "rvstopguide-com",
@@ -5121,7 +5181,19 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/NUKnightLab/sql-mysteries",
-    "githubStars": 2259
+    "githubStars": 2264
+  },
+  {
+    "slug": "squareimage-dev",
+    "name": "SquareImage.dev",
+    "url": "https://squareimage.dev/",
+    "description": "Client-side Canvas image squaring utility that converts photos to 1:1 squares using blurred padding, solid-color fill, resizing, or manual cropping with custom pixel dimensions and PNG, JPEG, or WebP export without sign-up.",
+    "coreTask": "Upload or paste a photo, choose blur, solid color, resize, or crop squaring mode with output dimensions and format, and download a watermark-free 1:1 image locally.",
+    "category": "Design",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
   },
   {
     "slug": "squoosh-app",
@@ -5397,7 +5469,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/googlecreativelab/teachablemachine-community",
-    "githubStars": 1753
+    "githubStars": 1755
   },
   {
     "slug": "telemetry-sh-sql-playground",
@@ -5445,7 +5517,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/tensorflow/playground",
-    "githubStars": 13125
+    "githubStars": 13128
   },
   {
     "slug": "teslawrapgenerator-com-tesla-wrap-3d-preview",
@@ -5676,6 +5748,18 @@
     "githubStars": null
   },
   {
+    "slug": "timelinevisualizer-co",
+    "name": "Timeline Visualizer",
+    "url": "https://timelinevisualizer.co/",
+    "description": "Privacy-first browser video renderer that converts Google Maps Timeline JSON exports or geotagged trip photos into animated 720p/1080p H.264 MP4 travel videos and PNG route overviews locally without an account.",
+    "coreTask": "Load a Google Maps Timeline JSON file or geotagged photos, configure dates, ratio, and privacy masks, and render a watermark-free H.264 MP4 travel video locally.",
+    "category": "Media",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "tinhgpa-com",
     "name": "TinhGPA",
     "url": "https://tinhgpa.com/",
@@ -5731,7 +5815,7 @@
     "coreTask": "Open a channel and sync text across devices in real time",
     "category": "Productivity",
     "featured": false,
-    "badge": "implicit",
+    "badge": "explicit",
     "repoUrl": null,
     "githubStars": null
   },
@@ -5817,7 +5901,19 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/ritz078/transform",
-    "githubStars": 9260
+    "githubStars": 9261
+  },
+  {
+    "slug": "www-transposeany-com",
+    "name": "TransposeAny",
+    "url": "https://www.transposeany.com/",
+    "description": "Free Chrome and Microsoft Edge browser extension that adds a music practice side panel to YouTube, Instagram Reels, and Spotify for real-time pitch shifting, tempo control, A-B looping, live chord detection, and EQ without an account.",
+    "coreTask": "Install the free Chromium browser extension to transpose pitch, slow down playback, loop sections, and detect chords directly alongside streaming music videos without signing in.",
+    "category": "Media",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
   },
   {
     "slug": "treadmillpace-com",
@@ -6120,6 +6216,18 @@
     "githubStars": null
   },
   {
+    "slug": "washcalculator-com-pressure-washing-profit-calculator",
+    "name": "WashCalc Profitability Calculator",
+    "url": "https://washcalculator.com/pressure-washing-profit-calculator/",
+    "description": "Ad-free browser profitability calculator for pressure washing jobs that computes total cost, gross profit, gross margin, profit per labor hour, and break-even price across seven expense fields without an account.",
+    "coreTask": "Enter customer price, person-hours, loaded labor rate, and material or travel expenses to calculate live pressure washing job cost, gross profit, margin, and break-even price.",
+    "category": "Finance",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "watermarklift-com",
     "name": "WatermarkLift",
     "url": "https://watermarklift.com/",
@@ -6321,7 +6429,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/writefreely/writefreely",
-    "githubStars": 5299
+    "githubStars": 5300
   },
   {
     "slug": "xe-com-currencyconverter",
@@ -6357,7 +6465,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/jhaals/yopass",
-    "githubStars": 3258
+    "githubStars": 3261
   },
   {
     "slug": "z-ai",
