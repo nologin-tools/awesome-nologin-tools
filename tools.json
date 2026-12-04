@@ -717,7 +717,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/fyrd/caniuse",
-    "githubStars": 5886
+    "githubStars": 5888
   },
   {
     "slug": "candidtools-com",
@@ -1224,6 +1224,18 @@
     "githubStars": 287
   },
   {
+    "slug": "www-cpm-calculator-xyz",
+    "name": "CPM.calc",
+    "url": "https://www.cpm-calculator.xyz/",
+    "description": "Tracker-free browser CPM calculator for computing cost per thousand impressions, total ad budget, or target impressions with live formula display, clipboard copy, and campaign planner inputs.",
+    "coreTask": "Choose CPM, Budget, or Impressions mode, enter two campaign figures, inspect the live formula result, and copy the summary to the clipboard.",
+    "category": "Finance",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "craiyon-com",
     "name": "Craiyon",
     "url": "https://craiyon.com",
@@ -1269,7 +1281,19 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/cronitorio/cronitor-cli",
-    "githubStars": 561
+    "githubStars": 560
+  },
+  {
+    "slug": "crossstitchtool-com",
+    "name": "Cross Stitch Tool",
+    "url": "https://crossstitchtool.com/",
+    "description": "Free client-side photo and text to cross-stitch pattern maker with Aida sizing, confetti cleanup, dithering, color/symbol canvas previews, and watermark-free PDF/PNG export.",
+    "coreTask": "Upload a photo or enter text, configure stitch width, fabric count, color limit, and cleanup options, inspect color/symbol chart previews, and download a printable PDF or PNG pattern.",
+    "category": "Design",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
   },
   {
     "slug": "flukeout-github-io",
@@ -1281,7 +1305,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/flukeout/css-diner",
-    "githubStars": 2868
+    "githubStars": 2870
   },
   {
     "slug": "cssgradient-io",
@@ -1341,7 +1365,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/LeaVerou/cubic-bezier",
-    "githubStars": 185
+    "githubStars": 184
   },
   {
     "slug": "cutefontgen-com-upside-down-text",
@@ -1377,7 +1401,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/gchq/CyberChef",
-    "githubStars": 36624
+    "githubStars": 36652
   },
   {
     "slug": "dataformatkit-com",
@@ -1497,7 +1521,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/freeCodeCamp/devdocs",
-    "githubStars": 39678
+    "githubStars": 39689
   },
   {
     "slug": "devtoolry-com",
@@ -1521,7 +1545,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/jgraph/drawio",
-    "githubStars": 9657
+    "githubStars": 9716
   },
   {
     "slug": "diagrflow-com",
@@ -1592,6 +1616,30 @@
     "category": "Development",
     "featured": false,
     "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "dopic-app",
+    "name": "Dopic",
+    "url": "https://dopic.app/",
+    "description": "Passport, visa, and official ID photo maker with preset country specifications, interactive alignment cropping, server-side AI background matting, and unwatermarked PNG downloads without signup.",
+    "coreTask": "Choose an official ID or passport photo specification, upload and align a photo in the crop guide, generate the formatted image, and download the unwatermarked PNG.",
+    "category": "Media",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "draftlikeyou-com",
+    "name": "DraftLikeYou",
+    "url": "https://draftlikeyou.com/",
+    "description": "Free AI email and text humanizer with writing-sample voice matching, text locking, date/commitment preservation checks, and inline change diffs without sign-up.",
+    "coreTask": "Paste a draft email or paragraph, optionally lock phrases or add a writing sample, rewrite it to sound natural, review word-level changes, and copy the result.",
+    "category": "Writing",
+    "featured": false,
+    "badge": "explicit",
     "repoUrl": null,
     "githubStars": null
   },
@@ -1737,7 +1785,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/excalidraw/excalidraw",
-    "githubStars": 136568
+    "githubStars": 136787
   },
   {
     "slug": "excelcraft-app",
@@ -1761,19 +1809,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/idank/explainshell",
-    "githubStars": 14364
-  },
-  {
-    "slug": "extract-express",
-    "name": "Extractor",
-    "url": "https://extract.express/",
-    "description": "A browser-based tool to download video or audio from supported websites and direct media links. Choose a compatible MP4 or the maximum quality the source offers, up to 4K — no account required.",
-    "coreTask": "Paste any supported media link and download the full result",
-    "category": "Media",
-    "featured": false,
-    "badge": "none",
-    "repoUrl": null,
-    "githubStars": null
+    "githubStars": 14370
   },
   {
     "slug": "ezgif-com",
@@ -2529,7 +2565,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/hoppscotch/hoppscotch",
-    "githubStars": 81029
+    "githubStars": 81035
   },
   {
     "slug": "hosthtmlfile-com",
@@ -2589,7 +2625,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/requests/httpbin",
-    "githubStars": 13639
+    "githubStars": 13640
   },
   {
     "slug": "humanizeink-com",
@@ -2634,6 +2670,18 @@
     "description": "A free collection of 14 browser-based web tools for developers and designers: batch image converter & optimizer, CSS and SVG generators, QR code generator, data extractor, email template tester, agile boards and more. Every tool runs 100% client-side.",
     "coreTask": "Convert and optimize images, generate CSS/SVG effects, create QR codes, extract data from text, and more - every tool's full functionality is usable with no account.",
     "category": "Development",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "iiptv-app",
+    "name": "iiPTV Web Player",
+    "url": "https://iiptv.app/",
+    "description": "Free browser-based IPTV and M3U/M3U8 web player with local playlist storage, channel search and pinning, PiP/caption playback controls, and a 10-tool M3U/HLS utility suite.",
+    "coreTask": "Paste an M3U/M3U8 playlist URL or upload a local playlist file (up to 5 MiB), browse or pin channels, and stream HLS video directly in the browser without an account.",
+    "category": "Media",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -2853,7 +2901,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/CorentinTh/it-tools",
-    "githubStars": 41395
+    "githubStars": 41414
   },
   {
     "slug": "meet-jit-si",
@@ -3045,7 +3093,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/languagetool-org/languagetool",
-    "githubStars": 15317
+    "githubStars": 15322
   },
   {
     "slug": "lanternpathbooks-com-free-tools",
@@ -3200,6 +3248,18 @@
     "category": "Design",
     "featured": false,
     "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "lrcworkbench-com",
+    "name": "LRC Workbench",
+    "url": "https://lrcworkbench.com/",
+    "description": "Tracker-free browser LRC to SRT subtitle converter supporting .lrc file upload or paste, LRC offset tags, millisecond shifting, last-line duration control, and direct .srt export.",
+    "coreTask": "Upload or paste timed LRC lyrics, configure optional millisecond shift and last-line duration, convert to SRT cues, and download the .srt file or copy the text.",
+    "category": "Media",
+    "featured": false,
+    "badge": "none",
     "repoUrl": null,
     "githubStars": null
   },
@@ -3360,6 +3420,18 @@
     "githubStars": null
   },
   {
+    "slug": "mb-to-kb-com",
+    "name": "MB to KB Converter",
+    "url": "https://mb-to-kb.com/",
+    "description": "Free browser-based MB-to-KB image compressor targeting exact KB ceilings (20KB, 50KB, 100KB, 200KB, or custom) with batch ZIP export and before/after previews.",
+    "coreTask": "Upload up to 20 JPG, PNG, or WebP photos, set a strict target KB limit, compress locally with adaptive quality/sizing, and download the verified image or ZIP.",
+    "category": "Media",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "mdformats-com",
     "name": "MDFormats",
     "url": "https://mdformats.com/",
@@ -3441,7 +3513,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/mermaid-js/mermaid-live-editor",
-    "githubStars": 6930
+    "githubStars": 6938
   },
   {
     "slug": "metadataremover-ai",
@@ -3498,6 +3570,18 @@
     "description": "Mojisuu counts Japanese characters, lines, paragraphs, manuscript pages and byte length in real time. Designed for Japanese writers and editors, supports full-width characters. No signup, works in your browser, keeps your text private on your device.",
     "coreTask": "Count Japanese characters and manuscript pages in real time",
     "category": "Writing",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "monitortester-com",
+    "name": "MonitorTester",
+    "url": "https://monitortester.com/",
+    "description": "Free browser-based monitor diagnostic suite for dead pixel checks, custom hex fullscreen patterns, D50–D75 color calibration, burn-in inspection, and live refresh-rate frame timing.",
+    "coreTask": "Inspect detected screen resolution and refresh rate, pick preset or custom hex colors for fullscreen dead-pixel/uniformity tests, and run color calibration or Hz frame-time checks.",
+    "category": "Productivity",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -3924,6 +4008,18 @@
     "githubStars": null
   },
   {
+    "slug": "imagepdf-me",
+    "name": "Page Nimble",
+    "url": "https://imagepdf.me/",
+    "description": "On-device JPG and PNG to PDF converter with auto-cropping, page reordering, live readability preview, and target KB/MB file-size limits, requiring no signup.",
+    "coreTask": "Upload JPG or PNG images, optionally auto-crop and set a target PDF file-size limit, inspect the live compressed preview, and download the generated PDF.",
+    "category": "Productivity",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "getestimatedesk-com-tools-painting-estimate-follow-up",
     "name": "Painting Estimate Follow-Up Builder",
     "url": "https://getestimatedesk.com/tools/painting-estimate-follow-up",
@@ -4197,7 +4293,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/photopea/photopea",
-    "githubStars": 8541
+    "githubStars": 8549
   },
   {
     "slug": "photoready-app",
@@ -4254,6 +4350,18 @@
     "description": "All-in-one browser image optimizer. Chain compress, resize, convert, crop, remove background, and watermark in a single pipeline — no upload wait, no signup. Everything runs client-side via WebAssembly. 15+ formats, batch processing, instant results.",
     "coreTask": "Compress, resize, convert, crop, remove backgrounds, and watermark images — all in one step, right in the browser",
     "category": "Media",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "plainraster-com",
+    "name": "PlainRaster",
+    "url": "https://plainraster.com/",
+    "description": "Local-first SVG to PNG converter supporting file upload or XML paste, 1x/2x/3x scaling up to 8,192 px, transparent or solid backgrounds, and zero trackers.",
+    "coreTask": "Upload an SVG file or paste SVG markup, set exact pixel dimensions or scale multiplier and background mode, generate the raster preview, and download the PNG.",
+    "category": "Design",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -4329,7 +4437,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/prettier/prettier",
-    "githubStars": 52481
+    "githubStars": 52491
   },
   {
     "slug": "preuveenmain-ca-app",
@@ -4524,6 +4632,18 @@
     "githubStars": null
   },
   {
+    "slug": "qrstatic-app",
+    "name": "QRNoExpire (QRStatic)",
+    "url": "https://qrstatic.app/",
+    "description": "Ad-supported browser static QR code generator for URL, text, WiFi, email, and phone payloads with size, error-correction, and color controls plus PNG/SVG export without login.",
+    "coreTask": "Choose a payload type (URL, Text, WiFi, Email, or Phone), enter content and styling options, generate the static QR code, and download PNG or SVG.",
+    "category": "Productivity",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "questionsgenerator-com",
     "name": "Questions Generator",
     "url": "https://questionsgenerator.com",
@@ -4677,7 +4797,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/juxtopposed/realtimecolors",
-    "githubStars": 937
+    "githubStars": 938
   },
   {
     "slug": "recipeagents-usestarbase-com",
@@ -4725,7 +4845,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/firasdib/Regex101",
-    "githubStars": 3531
+    "githubStars": 3530
   },
   {
     "slug": "regexlearn-com",
@@ -4737,7 +4857,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/aykutkardas/regexlearn.com",
-    "githubStars": 4127
+    "githubStars": 4128
   },
   {
     "slug": "remove-bg",
@@ -4965,7 +5085,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/badges/shields",
-    "githubStars": 27460
+    "githubStars": 27470
   },
   {
     "slug": "shotmelo-com",
@@ -5094,6 +5214,18 @@
     "description": "Free speech-language pathology chronological age calculator in Y;M;D protocol format with calendar or 30-day borrowing, batch caseload input, and companion SLP tools.",
     "coreTask": "Calculate exact chronological age in years, months, and days from birth and test dates and copy the result",
     "category": "Education",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "minitextgenerator-com",
+    "name": "Small Text Generator (MiniTextGenerator)",
+    "url": "https://minitextgenerator.com/",
+    "description": "Free instant Unicode small text generator converting plain text into small caps, superscript, subscript, strikethrough, and underline styles with light/dark themes.",
+    "coreTask": "Enter or paste text into the editor to generate Unicode small caps, tiny superscript, subscript, and styled variants live, then copy any output style.",
+    "category": "Writing",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -5322,6 +5454,18 @@
     "description": "Clean sunrise, sunset, and daylight duration lookup tool by city and date with timezone-aware schedules, clipboard copy, and monthly print views.",
     "coreTask": "Search for a city, pick a date to view sunrise, sunset, and daylight hours, and copy or print the schedule.",
     "category": "Productivity",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "svgbuddy-net",
+    "name": "SVG Buddy",
+    "url": "https://svgbuddy.net/",
+    "description": "Free client-side batch converter for SVG, PNG, JPG, and WebP with in-browser raster-to-SVG vectorization, 1x–8x DPI scaling, SVG code sanitization, and ZIP download.",
+    "coreTask": "Drop or paste SVG, PNG, JPG, or WebP files, tune vectorization palette, raster DPI multiplier, or SVG cleanup options, and save converted files individually or as a ZIP.",
+    "category": "Design",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -5772,6 +5916,18 @@
     "githubStars": null
   },
   {
+    "slug": "tinyaudiokit-com",
+    "name": "Tiny Audio Kit",
+    "url": "https://tinyaudiokit.com/",
+    "description": "Tracker-free browser audio reverser that flips MP3, WAV, or M4A clips up to 12 MiB / 60 seconds locally for instant preview and 16-bit PCM WAV download without login.",
+    "coreTask": "Choose an MP3, WAV, or M4A audio clip, preview the reversed playback in the inline player, and download the reversed 16-bit PCM WAV file.",
+    "category": "Media",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "tinypng-com",
     "name": "TinyPNG",
     "url": "https://tinypng.com",
@@ -5928,6 +6084,18 @@
     "githubStars": null
   },
   {
+    "slug": "trellis2-com-glb-to-stl",
+    "name": "TRELLIS 2 GLB to STL Converter",
+    "url": "https://trellis2.com/glb-to-stl",
+    "description": "Browser-based GLB to STL 3D mesh converter with WebGL preview and Binary or ASCII STL export up to 50 MB, requiring no signup.",
+    "coreTask": "Upload a GLB 3D model, preview its geometry in WebGL, choose Binary or ASCII STL output, and download the converted STL file.",
+    "category": "Design",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "tryink-me",
     "name": "TryInk",
     "url": "https://tryink.me/",
@@ -5997,7 +6165,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/microsoft/TypeScript",
-    "githubStars": 111947
+    "githubStars": 111981
   },
   {
     "slug": "u2c-app",
@@ -6180,6 +6348,18 @@
     "githubStars": null
   },
   {
+    "slug": "vocalseparator-com",
+    "name": "VocalSeparator",
+    "url": "https://vocalseparator.com/",
+    "description": "Free vocal and instrumental separator supporting both cloud processing (2 free jobs/day) and unlimited local browser GPU/CPU separation via UVR-MDX-NET with lossless WAV downloads.",
+    "coreTask": "Load an audio file (up to 10 min / 100 MB), separate vocals and instrumental via cloud or the no-upload local browser engine, preview stems, and save 44.1 kHz 16-bit WAV files.",
+    "category": "Media",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "voltagedropcalculator-net",
     "name": "Voltage Drop Calculator",
     "url": "https://voltagedropcalculator.net/",
@@ -6273,7 +6453,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/webhooksite/webhook.site",
-    "githubStars": 6820
+    "githubStars": 6821
   },
   {
     "slug": "webutilslab-com-tools",
@@ -6438,6 +6618,18 @@
     "description": "World-trusted currency converter with live exchange rates. Convert between 300+ currencies and precious metals with mid-market rates updated every minute.",
     "coreTask": "Convert currencies with live mid-market exchange rates",
     "category": "Finance",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "xiaohongshudownloader-com",
+    "name": "XHS Downloader",
+    "url": "https://xiaohongshudownloader.com/",
+    "description": "Web downloader for public Xiaohongshu (RedNote) videos, photo albums, and Live Photos supporting batch URL paste, slide selection, and ZIP export without signup.",
+    "coreTask": "Paste a public Xiaohongshu or RedNote share link, preview the parsed video or photo album slides, select desired items, and download individual files or a ZIP archive.",
+    "category": "Media",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
