@@ -333,7 +333,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/pkalogiros/AudioMass",
-    "githubStars": 3062
+    "githubStars": 3064
   },
   {
     "slug": "www-autobracketmaker-com",
@@ -414,6 +414,18 @@
     "description": "Free, no-signup habit tracker built for developers",
     "coreTask": "Track your habits in browser",
     "category": "Productivity",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "billpad-cc",
+    "name": "Billpad",
+    "url": "https://billpad.cc/",
+    "description": "Browser-based invoice, quote, and receipt generator with direct on-paper editing, per-line tax, 40+ currencies, and watermark-free selectable-text vector PDF export.",
+    "coreTask": "Edit invoice fields, line items, and templates directly on the page and download a clean vector PDF locally without creating an account.",
+    "category": "Finance",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -534,6 +546,18 @@
     "description": "Suite of developer security tools for auditing JWTs, diffing SBOMs and lockfiles, and inspecting CI configs.",
     "coreTask": "Inspect JWT claims, compare dependency lockfiles, and review build configurations locally without an account.",
     "category": "Privacy",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "briskatlas-com",
+    "name": "Brisk Atlas",
+    "url": "https://briskatlas.com/",
+    "description": "Browser-based weighted supplier scorecard and vendor comparison matrix with Pass/Unknown/Fail must-have gates, localStorage persistence, and CSV, JSON, and print exports.",
+    "coreTask": "Configure weighted vendor criteria and must-have gates, score suppliers for live ranking breakdowns, and export CSV, JSON, or printable decision records without an account.",
+    "category": "Productivity",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -717,7 +741,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/fyrd/caniuse",
-    "githubStars": 5888
+    "githubStars": 5887
   },
   {
     "slug": "candidtools-com",
@@ -753,7 +777,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/carbon-app/carbon",
-    "githubStars": 36153
+    "githubStars": 36159
   },
   {
     "slug": "carejobs-now-tools-healthcare-cover-letter-generator",
@@ -1017,7 +1041,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/compiler-explorer/compiler-explorer",
-    "githubStars": 19211
+    "githubStars": 19216
   },
   {
     "slug": "investor-gov-financial-tools-calculators-calculators-compound-interest-calculator",
@@ -1221,7 +1245,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/EFForg/cover-your-tracks",
-    "githubStars": 287
+    "githubStars": 288
   },
   {
     "slug": "www-cpm-calculator-xyz",
@@ -1281,7 +1305,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/cronitorio/cronitor-cli",
-    "githubStars": 560
+    "githubStars": 561
   },
   {
     "slug": "crossstitchtool-com",
@@ -1298,7 +1322,7 @@
   {
     "slug": "flukeout-github-io",
     "name": "CSS Diner",
-    "url": "https://flukeout.github.io",
+    "url": "https://cssdiner.com/",
     "description": "Learn CSS selectors by playing a dinner-themed game. Complete 32 levels from basic selectors to advanced pseudo-classes.",
     "coreTask": "Learn CSS selectors through a game",
     "category": "Education",
@@ -1401,7 +1425,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/gchq/CyberChef",
-    "githubStars": 36652
+    "githubStars": 36664
   },
   {
     "slug": "dataformatkit-com",
@@ -1521,7 +1545,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/freeCodeCamp/devdocs",
-    "githubStars": 39689
+    "githubStars": 39700
   },
   {
     "slug": "devtoolry-com",
@@ -1545,7 +1569,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/jgraph/drawio",
-    "githubStars": 9716
+    "githubStars": 9746
   },
   {
     "slug": "diagrflow-com",
@@ -1785,7 +1809,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/excalidraw/excalidraw",
-    "githubStars": 136787
+    "githubStars": 136920
   },
   {
     "slug": "excelcraft-app",
@@ -1809,7 +1833,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/idank/explainshell",
-    "githubStars": 14370
+    "githubStars": 14373
   },
   {
     "slug": "ezgif-com",
@@ -1881,7 +1905,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/twitter/twemoji",
-    "githubStars": 17830
+    "githubStars": 17831
   },
   {
     "slug": "fee-lantern-netlify-app-reconcile-etsy-deposits",
@@ -2004,6 +2028,18 @@
     "githubStars": null
   },
   {
+    "slug": "fixailabel-com",
+    "name": "Fix AI Label",
+    "url": "https://fixailabel.com/",
+    "description": "Browser-based metadata stripper that detects and losslessly removes C2PA, IPTC, XMP, EXIF, and PNG text AI labels from photos and videos without uploading files.",
+    "coreTask": "Upload photos or videos to inspect detected AI metadata fields and download lossless cleaned copies in the browser without signing up.",
+    "category": "Privacy",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "flagmakerfree-com",
     "name": "Flag Maker Free",
     "url": "https://flagmakerfree.com/",
@@ -2037,7 +2073,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/thomaspark/flexboxfroggy",
-    "githubStars": 7384
+    "githubStars": 7387
   },
   {
     "slug": "flipaview-com",
@@ -2229,7 +2265,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/geogebra/geogebra",
-    "githubStars": 2408
+    "githubStars": 2410
   },
   {
     "slug": "geojson-io",
@@ -2241,7 +2277,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/mapbox/geojson.io",
-    "githubStars": 2286
+    "githubStars": 2288
   },
   {
     "slug": "geometry-formulas-com-geometry-calculator",
@@ -2346,6 +2382,18 @@
     "description": "Free in-browser golf club swing weight calculator on the 14-inch Lorythmic scale with live weight-change simulation.",
     "coreTask": "Calculate golf club swing weight and balance",
     "category": "Productivity",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "gptskin-app",
+    "name": "GPT Skin",
+    "url": "https://gptskin.app/",
+    "description": "Local browser theme builder that previews custom backgrounds, veil opacity, blur, and accent colors and packages a reversible macOS installer ZIP for Codex and Claude desktop workspaces.",
+    "coreTask": "Upload a background image, tune theme colors and blur in the live preview, and download an installable macOS skin ZIP locally without an account.",
+    "category": "Design",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -2901,7 +2949,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/CorentinTh/it-tools",
-    "githubStars": 41414
+    "githubStars": 41431
   },
   {
     "slug": "meet-jit-si",
@@ -2913,7 +2961,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/jitsi/jitsi-meet",
-    "githubStars": 30333
+    "githubStars": 30348
   },
   {
     "slug": "jottools-com",
@@ -2937,7 +2985,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/AykutSarac/jsoncrack.com",
-    "githubStars": 44633
+    "githubStars": 44688
   },
   {
     "slug": "jsonformatter-org",
@@ -3079,7 +3127,7 @@
     "coreTask": "Draw or fill a knitting colorwork/stitch chart on the canvas grid and export an unwatermarked PNG, PDF, or written row-by-row instructions without signing in.",
     "category": "Design",
     "featured": false,
-    "badge": "explicit",
+    "badge": "none",
     "repoUrl": null,
     "githubStars": null
   },
@@ -3093,7 +3141,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/languagetool-org/languagetool",
-    "githubStars": 15322
+    "githubStars": 15330
   },
   {
     "slug": "lanternpathbooks-com-free-tools",
@@ -3393,7 +3441,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/markmap/markmap",
-    "githubStars": 13324
+    "githubStars": 13332
   },
   {
     "slug": "matchmytype-org",
@@ -3552,6 +3600,18 @@
     "githubStars": null
   },
   {
+    "slug": "mintquiet-com",
+    "name": "Mintquiet",
+    "url": "https://mintquiet.com/",
+    "description": "Local-storage weekly meal planner that builds categorized, serving-scaled grocery lists from planned meals with print, text, clipboard, and JSON backup exports.",
+    "coreTask": "Schedule weekly meals, adjust portion sizes to live-aggregate grocery quantities, and copy, print, or export the list and JSON backup without signing up.",
+    "category": "Productivity",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "mockaroo-com",
     "name": "Mockaroo",
     "url": "https://mockaroo.com",
@@ -3609,7 +3669,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/monkeytypegame/monkeytype",
-    "githubStars": 21122
+    "githubStars": 21137
   },
   {
     "slug": "morsecodetranslator-tools",
@@ -3789,7 +3849,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/adamgiebl/neumorphism",
-    "githubStars": 6197
+    "githubStars": 6196
   },
   {
     "slug": "next-tools-dev",
@@ -3825,7 +3885,7 @@
     "featured": false,
     "badge": "explicit",
     "repoUrl": "https://github.com/nitroideofficial/nitroide",
-    "githubStars": 23
+    "githubStars": 22
   },
   {
     "slug": "nologin-tools",
@@ -4041,7 +4101,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/schlagmichdoch/pairdrop",
-    "githubStars": 11936
+    "githubStars": 11969
   },
   {
     "slug": "parsebloom-com",
@@ -4085,6 +4145,18 @@
     "url": "https://jobinterviewat.com/pay-raise-calculator/",
     "description": "Pay raise calculator converting hourly or salary raises into updated pay-period tables while comparing against CPI inflation and raise benchmarks.",
     "coreTask": "Enter current hourly or annual pay and a raise percentage or amount, click Calculate, and review updated pay periods and inflation margin.",
+    "category": "Finance",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "www-paycheckscalculator-org",
+    "name": "Paycheck Atlas",
+    "url": "https://www.paycheckscalculator.org/",
+    "description": "US paycheck and payroll tax estimator covering all 52 state and district tax engines with real-time employee net pay breakdowns and employer FICA, FUTA, and SUTA cost calculations.",
+    "coreTask": "Select a US state, enter gross salary, filing status, pay frequency, and pre-tax deductions to calculate instant take-home pay and employer payroll taxes without signing up.",
     "category": "Finance",
     "featured": false,
     "badge": "none",
@@ -4212,6 +4284,18 @@
     "githubStars": null
   },
   {
+    "slug": "peptide-calculator-uk",
+    "name": "PeptideCalc",
+    "url": "https://peptide-calculator.uk/",
+    "description": "Browser-based peptide reconstitution calculator displaying concentration, injection volume, doses per vial, a live U-100 syringe scale visual, localStorage history, and Excel (.xlsx) export.",
+    "coreTask": "Enter vial peptide amount, solvent volume, and target dose to view U-100 syringe units and concentration, save results locally, and export an Excel spreadsheet without signing up.",
+    "category": "Education",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "peptidetracks-com",
     "name": "PepVault",
     "url": "https://peptidetracks.com/",
@@ -4293,7 +4377,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/photopea/photopea",
-    "githubStars": 8549
+    "githubStars": 8550
   },
   {
     "slug": "photoready-app",
@@ -4509,7 +4593,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/undergroundwires/privacy.sexy",
-    "githubStars": 6191
+    "githubStars": 6195
   },
   {
     "slug": "privacytests-org",
@@ -4521,7 +4605,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/privacytests/privacytests.org",
-    "githubStars": 1248
+    "githubStars": 1249
   },
   {
     "slug": "privatevideotools-com",
@@ -4749,7 +4833,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/rawgraphs/rawgraphs-app",
-    "githubStars": 9066
+    "githubStars": 9068
   },
   {
     "slug": "ray-so",
@@ -4783,7 +4867,7 @@
     "coreTask": "Search and compare online tool alternatives side by side, inspect exported image or DOCX artifacts locally in the browser, and surface benchmark facts via a browser extension",
     "category": "Productivity",
     "featured": false,
-    "badge": "explicit",
+    "badge": "none",
     "repoUrl": null,
     "githubStars": null
   },
@@ -4845,7 +4929,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/firasdib/Regex101",
-    "githubStars": 3530
+    "githubStars": 3531
   },
   {
     "slug": "regexlearn-com",
@@ -4953,7 +5037,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/rust-lang/rust-playground",
-    "githubStars": 1443
+    "githubStars": 1446
   },
   {
     "slug": "rvstopguide-com",
@@ -5073,7 +5157,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/ShareDropio/sharedrop",
-    "githubStars": 10766
+    "githubStars": 10769
   },
   {
     "slug": "shields-io",
@@ -5313,7 +5397,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/NUKnightLab/sql-mysteries",
-    "githubStars": 2264
+    "githubStars": 2265
   },
   {
     "slug": "squareimage-dev",
@@ -5337,7 +5421,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/GoogleChromeLabs/squoosh",
-    "githubStars": 26243
+    "githubStars": 26262
   },
   {
     "slug": "stackedit-io",
@@ -5517,7 +5601,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/svg/svgo",
-    "githubStars": 22851
+    "githubStars": 22859
   },
   {
     "slug": "www-sxuan-com-90507-html",
@@ -5661,7 +5745,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/tensorflow/playground",
-    "githubStars": 13128
+    "githubStars": 13131
   },
   {
     "slug": "teslawrapgenerator-com-tesla-wrap-3d-preview",
@@ -5961,7 +6045,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/tldraw/tldraw",
-    "githubStars": 51681
+    "githubStars": 51719
   },
   {
     "slug": "tmp-tf",
@@ -6057,7 +6141,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/ritz078/transform",
-    "githubStars": 9261
+    "githubStars": 9258
   },
   {
     "slug": "www-transposeany-com",
@@ -6165,7 +6249,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/microsoft/TypeScript",
-    "githubStars": 111981
+    "githubStars": 111997
   },
   {
     "slug": "u2c-app",
@@ -6453,7 +6537,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/webhooksite/webhook.site",
-    "githubStars": 6821
+    "githubStars": 6822
   },
   {
     "slug": "webutilslab-com-tools",
@@ -6609,7 +6693,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/writefreely/writefreely",
-    "githubStars": 5300
+    "githubStars": 5302
   },
   {
     "slug": "xe-com-currencyconverter",
@@ -6657,7 +6741,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/jhaals/yopass",
-    "githubStars": 3261
+    "githubStars": 3260
   },
   {
     "slug": "z-ai",
