@@ -187,7 +187,7 @@
     "coreTask": "Parse Apple Health XML/ZIP exports locally and download selected health metrics as an Excel spreadsheet",
     "category": "Data",
     "featured": false,
-    "badge": "explicit",
+    "badge": "implicit",
     "repoUrl": null,
     "githubStars": null
   },
@@ -285,7 +285,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/fkling/astexplorer",
-    "githubStars": 6544
+    "githubStars": 6545
   },
   {
     "slug": "audiotrimmer-com",
@@ -777,7 +777,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/carbon-app/carbon",
-    "githubStars": 36159
+    "githubStars": 36161
   },
   {
     "slug": "carejobs-now-tools-healthcare-cover-letter-generator",
@@ -1161,7 +1161,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/convertio/convertio-php",
-    "githubStars": 275
+    "githubStars": 274
   },
   {
     "slug": "convertlo-pro",
@@ -1449,7 +1449,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/simonw/datasette-lite",
-    "githubStars": 420
+    "githubStars": 422
   },
   {
     "slug": "db-fiddle-com",
@@ -1555,7 +1555,7 @@
     "coreTask": "Format, validate, inspect, and convert JSON, Base64, JWT, PDF, and image inputs directly in the browser without creating an account.",
     "category": "Development",
     "featured": false,
-    "badge": "explicit",
+    "badge": "none",
     "repoUrl": null,
     "githubStars": null
   },
@@ -1644,6 +1644,18 @@
     "githubStars": null
   },
   {
+    "slug": "doctomd-com",
+    "name": "DocToMD",
+    "url": "https://doctomd.com/",
+    "description": "Multi-format document-to-Markdown converter supporting Word (.doc/.docx), PDF, EPUB, Office files, and public URLs with 3 free no-login conversions per day.",
+    "coreTask": "Upload a document or paste a webpage URL to convert it into clean, downloadable Markdown (.md/.txt) without an account.",
+    "category": "Writing",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "dopic-app",
     "name": "Dopic",
     "url": "https://dopic.app/",
@@ -1704,6 +1716,18 @@
     "githubStars": null
   },
   {
+    "slug": "dynamicposes-art",
+    "name": "DynamicPoses.art",
+    "url": "https://dynamicposes.art/",
+    "description": "Free gesture drawing timer and searchable library of 383 pose references with theme/viewpoint filters, horizontal flip, and grayscale value study mode without login.",
+    "coreTask": "Filter drawing pose references and run timed gesture practice sessions with flip and grayscale study tools.",
+    "category": "Design",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "earchord-com",
     "name": "EarChord",
     "url": "https://earchord.com/",
@@ -1722,6 +1746,18 @@
     "description": "Free browser-based speech memorizer that turns pasted or TXT scripts into structured practice plans with seven active recall drills including fill-in-the-gaps, first-letter hints, cue cards, and typed recall without login.",
     "coreTask": "Paste or import a speech script, set a target deadline, and practice sections locally using progressive recall drills without creating an account.",
     "category": "Education",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "editaha-com",
+    "name": "Editaha",
+    "url": "https://editaha.com/",
+    "description": "Free no-login web portal hosting 12 open-source ArtCraft browser editors (PhotoCraft, VectorCraft, PdfCraft, CADCraft, DeckCraft, video, and audio) with local file-header routing and clean client-side exports.",
+    "coreTask": "Drop a file to match an editor or launch PhotoCraft, VectorCraft, PdfCraft, and other ArtCraft web workstations directly in the browser.",
+    "category": "Design",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -1905,7 +1941,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/twitter/twemoji",
-    "githubStars": 17831
+    "githubStars": 17834
   },
   {
     "slug": "fee-lantern-netlify-app-reconcile-etsy-deposits",
@@ -2265,7 +2301,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/geogebra/geogebra",
-    "githubStars": 2410
+    "githubStars": 2413
   },
   {
     "slug": "geojson-io",
@@ -2613,7 +2649,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/hoppscotch/hoppscotch",
-    "githubStars": 81035
+    "githubStars": 81051
   },
   {
     "slug": "hosthtmlfile-com",
@@ -2961,7 +2997,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/jitsi/jitsi-meet",
-    "githubStars": 30348
+    "githubStars": 30363
   },
   {
     "slug": "jottools-com",
@@ -2985,7 +3021,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/AykutSarac/jsoncrack.com",
-    "githubStars": 44688
+    "githubStars": 44696
   },
   {
     "slug": "jsonformatter-org",
@@ -3288,6 +3324,18 @@
     "githubStars": null
   },
   {
+    "slug": "loopengineering-app",
+    "name": "Loop Engineering",
+    "url": "https://loopengineering.app/",
+    "description": "Free browser-only toolkit for generating structured AI coding-agent loop specifications (Claude /goal, Codex, RALPH.md, GitHub Actions) and estimating iterative token budgets without sign-up.",
+    "coreTask": "Define hypothesis, objective, validation commands, and human approval gates to generate copyable agent specs and calculate loop token costs.",
+    "category": "AI",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "looprel-com",
     "name": "Looprel",
     "url": "https://looprel.com/",
@@ -3405,7 +3453,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/ovasendin/markdown_preview_editor",
-    "githubStars": 35
+    "githubStars": 36
   },
   {
     "slug": "mdconvert-net-zh-markdown-to-word",
@@ -3561,7 +3609,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/mermaid-js/mermaid-live-editor",
-    "githubStars": 6938
+    "githubStars": 6942
   },
   {
     "slug": "metadataremover-ai",
@@ -3888,6 +3936,18 @@
     "githubStars": 22
   },
   {
+    "slug": "nivparo-com",
+    "name": "Nivparo",
+    "url": "https://nivparo.com/",
+    "description": "Free batch certificate maker that turns pasted name lists or CSV files into print-ready certificates across 24 templates with combined PDF, per-name ZIP, and PNG export.",
+    "coreTask": "Paste a recipient list, customize wording and template design, verify line fit, and export clean multi-page PDF, ZIP, or PNG certificates.",
+    "category": "Design",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "nologin-tools",
     "name": "nologin.tools",
     "url": "https://nologin.tools",
@@ -4101,7 +4161,19 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/schlagmichdoch/pairdrop",
-    "githubStars": 11969
+    "githubStars": 11981
+  },
+  {
+    "slug": "parosmediahub-com-tools",
+    "name": "PAROS Free Tools",
+    "url": "https://parosmediahub.com/tools",
+    "description": "Free 28-tool browser suite offering client-side image editing, transparent signature and stamp creation, PDF/text utilities, and Korean freelance tax calculators without login.",
+    "coreTask": "Convert, resize, and edit images, draw transparent signatures, or run business calculators locally in the browser.",
+    "category": "Productivity",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
   },
   {
     "slug": "parsebloom-com",
@@ -4512,6 +4584,18 @@
     "githubStars": null
   },
   {
+    "slug": "postrai-app",
+    "name": "Postrai",
+    "url": "https://postrai.app/",
+    "description": "Marketing flyer and social poster generator offering a free, no-login Quick Generator with structured promotion fields, 7 aspect-ratio presets, and unwatermarked 1080x1080 PNG export alongside paid AI modes.",
+    "coreTask": "Enter business and offer details, pick a flyer template and size, preview in-browser, and download an unwatermarked PNG without signing up.",
+    "category": "Design",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "prettier-io-playground",
     "name": "Prettier Playground",
     "url": "https://prettier.io/playground",
@@ -4521,7 +4605,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/prettier/prettier",
-    "githubStars": 52491
+    "githubStars": 52499
   },
   {
     "slug": "preuveenmain-ca-app",
@@ -4941,7 +5025,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/aykutkardas/regexlearn.com",
-    "githubStars": 4128
+    "githubStars": 4131
   },
   {
     "slug": "remove-bg",
@@ -5064,6 +5148,18 @@
     "githubStars": null
   },
   {
+    "slug": "scormmaker-com",
+    "name": "ScormMaker",
+    "url": "https://scormmaker.com/",
+    "description": "Free client-side PowerPoint (.pptx) to SCORM 1.2 converter that previews slides in the browser and packages LMS-ready SCORM ZIP archives without uploading files or signing up.",
+    "coreTask": "Drop a .pptx presentation, preview slides in the browser, and export a watermark-free SCORM 1.2 ZIP package.",
+    "category": "Education",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "seatsolver-com",
     "name": "SeatSolver",
     "url": "https://seatsolver.com/",
@@ -5157,7 +5253,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/ShareDropio/sharedrop",
-    "githubStars": 10769
+    "githubStars": 10771
   },
   {
     "slug": "shields-io",
@@ -5169,7 +5265,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/badges/shields",
-    "githubStars": 27470
+    "githubStars": 27480
   },
   {
     "slug": "shotmelo-com",
@@ -5323,7 +5419,7 @@
     "coreTask": "Tap the beat pad or press Space repeatedly to measure BPM and calculate quarter, eighth, dotted, triplet, and sixteenth delay times in milliseconds.",
     "category": "Media",
     "featured": false,
-    "badge": "explicit",
+    "badge": "none",
     "repoUrl": null,
     "githubStars": null
   },
@@ -5347,7 +5443,7 @@
     "coreTask": "Open the page to receive a temporary @sparemail.link address, copy it, and refresh the inbox to view incoming messages.",
     "category": "Privacy",
     "featured": false,
-    "badge": "explicit",
+    "badge": "implicit",
     "repoUrl": null,
     "githubStars": null
   },
@@ -5421,7 +5517,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/GoogleChromeLabs/squoosh",
-    "githubStars": 26262
+    "githubStars": 26271
   },
   {
     "slug": "stackedit-io",
@@ -5839,7 +5935,7 @@
     "coreTask": "Upload a photo, adjust stitch width, color count, and fabric count, and export a printable DMC symbol cross-stitch PDF without signing in.",
     "category": "Design",
     "featured": false,
-    "badge": "explicit",
+    "badge": "none",
     "repoUrl": null,
     "githubStars": null
   },
@@ -6045,7 +6141,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/tldraw/tldraw",
-    "githubStars": 51719
+    "githubStars": 51745
   },
   {
     "slug": "tmp-tf",
