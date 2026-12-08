@@ -1,7 +1,7 @@
 # Awesome NoLogin Tools
 
 [![Awesome](https://img.shields.io/badge/Awesome-fc60a8?logo=awesomelists&logoColor=white)](https://github.com/nologin-tools/awesome-nologin-tools)
-[![Tools](https://img.shields.io/badge/Tools-582-4c1)](https://nologin.tools)
+[![Tools](https://img.shields.io/badge/Tools-589-4c1)](https://nologin.tools)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![Website](https://img.shields.io/badge/nologin.tools-Visit-blue)](https://nologin.tools)
 [![Submit a Tool](https://img.shields.io/badge/Submit_a_Tool-orange)](https://nologin.tools/submit)
@@ -75,7 +75,7 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
 
 ## Design
 
-> Browse all 78 verified Design tools & CADES scores → **[nologin.tools/category/design](https://nologin.tools/category/design)**
+> Browse all 81 verified Design tools & CADES scores → **[nologin.tools/category/design](https://nologin.tools/category/design)**
 
 - **[3D Converter](https://3dconverter.org/)** — Browser-local 3D model converter and WebGL viewer supporting STL, OBJ, GLB, PLY, 3MF, and FBX meshes up to 100 MB with split-screen output validation, triangle/bounds verification, and normal diagnostics without sign-up. · [Lab Review](https://nologin.tools/tool/3dconverter-org)
   > _No-login task: Upload a 3D mesh file (such as STL, OBJ, or GLB), inspect it in the WebGL viewer, convert it locally to another mesh format with automated validation, and download the output without an account._
@@ -107,13 +107,13 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Generate CSS gradient code visually_
 - **[Cubic Bezier](https://cubic-bezier.com)** ([Source](https://github.com/LeaVerou/cubic-bezier) ⭐184) — Visual CSS cubic-bezier timing function editor. Drag control points to create custom easing curves and compare with presets. · [Lab Review](https://nologin.tools/tool/cubic-bezier-com)
   > _No-login task: Edit CSS bezier easing curves_
-- **[Diagrams.net](https://app.diagrams.net)** ([Source](https://github.com/jgraph/drawio) ⭐9746) — Create flowcharts, UML diagrams, network diagrams, and more. Formerly draw.io, the most powerful free online diagramming tool. · [Lab Review](https://nologin.tools/tool/app-diagrams-net)
+- **[Diagrams.net](https://app.diagrams.net)** ([Source](https://github.com/jgraph/drawio) ⭐9796) — Create flowcharts, UML diagrams, network diagrams, and more. Formerly draw.io, the most powerful free online diagramming tool. · [Lab Review](https://nologin.tools/tool/app-diagrams-net)
   > _No-login task: Create flowcharts and diagrams_
-- **[DynamicPoses.art 🛡️](https://dynamicposes.art/)** — Free gesture drawing timer and searchable library of 383 pose references with theme/viewpoint filters, horizontal flip, and grayscale value study mode without login. · [Lab Review](https://nologin.tools/tool/dynamicposes-art)
+- **[DynamicPoses.art](https://dynamicposes.art/)** — Free gesture drawing timer and searchable library of 383 pose references with theme/viewpoint filters, horizontal flip, and grayscale value study mode without login. · [Lab Review](https://nologin.tools/tool/dynamicposes-art)
   > _No-login task: Filter drawing pose references and run timed gesture practice sessions with flip and grayscale study tools._
 - **[Editaha](https://editaha.com/)** — Free no-login web portal hosting 12 open-source ArtCraft browser editors (PhotoCraft, VectorCraft, PdfCraft, CADCraft, DeckCraft, video, and audio) with local file-header routing and clean client-side exports. · [Lab Review](https://nologin.tools/tool/editaha-com)
   > _No-login task: Drop a file to match an editor or launch PhotoCraft, VectorCraft, PdfCraft, and other ArtCraft web workstations directly in the browser._
-- **[Excalidraw ★](https://excalidraw.com)** ([Source](https://github.com/excalidraw/excalidraw) ⭐136920) — Virtual whiteboard for sketching hand-drawn like diagrams. Supports real-time collaboration, export to PNG/SVG, and has a library of shapes and icons. · [Lab Review](https://nologin.tools/tool/excalidraw-com)
+- **[Excalidraw ★](https://excalidraw.com)** ([Source](https://github.com/excalidraw/excalidraw) ⭐137079) — Virtual whiteboard for sketching hand-drawn like diagrams. Supports real-time collaboration, export to PNG/SVG, and has a library of shapes and icons. · [Lab Review](https://nologin.tools/tool/excalidraw-com)
   > _No-login task: Create hand-drawn style diagrams and sketches collaboratively_
 - **[Favicon.io](https://favicon.io)** ([Source](https://github.com/twitter/twemoji) ⭐17834) — Generate favicons from text, images, or emojis. Download in multiple sizes and formats for your website. · [Lab Review](https://nologin.tools/tool/favicon-io)
   > _No-login task: Generate website favicons_
@@ -129,6 +129,8 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Generate SVG wave dividers_
 - **[GPT Skin](https://gptskin.app/)** — Local browser theme builder that previews custom backgrounds, veil opacity, blur, and accent colors and packages a reversible macOS installer ZIP for Codex and Claude desktop workspaces. · [Lab Review](https://nologin.tools/tool/gptskin-app)
   > _No-login task: Upload a background image, tune theme colors and blur in the live preview, and download an installable macOS skin ZIP locally without an account._
+- **[Gridpad](https://gridpad.cc/)** — True-to-scale browser graph paper generator supporting 13 grid, dot, isometric, hex, polar, semi-log, writing, and music staff layouts with vector PDF, SVG, and 300 dpi PNG exports. · [Lab Review](https://nologin.tools/tool/gridpad-cc)
+  > _No-login task: Configure printable graph, dot, ruled, or music paper dimensions, spacing, margins, and line styling, then download true-size vector PDF, SVG, or 300 dpi PNG sheets._
 - **[Haikei](https://haikei.app)** — Generate unique SVG background shapes — waves, blobs, gradients, stacks, and more. Export as SVG or PNG for your designs. · [Lab Review](https://nologin.tools/tool/haikei-app)
   > _No-login task: Generate SVG background patterns_
 - **[Happy Hues](https://happyhues.co)** — Color palette inspiration with real-world context. See how color schemes look applied to an actual website layout, not just swatches. · [Lab Review](https://nologin.tools/tool/happyhues-co)
@@ -165,12 +167,14 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Edit raster graphics and export multi-layer PSD files locally in the browser without an account._
 - **[PhotoCraft PSD & PSB Header Inspector](https://photocraft.sailtoworld.com/psd-inspector/)** — Browser-based PSD and PSB header inspector for extracting Photoshop dimensions, color modes, and bit depths without uploading files. · [Lab Review](https://nologin.tools/tool/photocraft-sailtoworld-com-psd-inspector)
   > _No-login task: Drop a PSD or PSB file to inspect dimensions, channels, and color mode in memory, then download the structured JSON report._
-- **[Photopea](https://photopea.com)** ([Source](https://github.com/photopea/photopea) ⭐8550) — Advanced online image editor that supports PSD, XCF, Sketch, XD, and CDR formats. Works like Photoshop directly in your browser with layers, filters, and advanced editing tools. · [Lab Review](https://nologin.tools/tool/photopea-com)
+- **[Photopea](https://photopea.com)** ([Source](https://github.com/photopea/photopea) ⭐8553) — Advanced online image editor that supports PSD, XCF, Sketch, XD, and CDR formats. Works like Photoshop directly in your browser with layers, filters, and advanced editing tools. · [Lab Review](https://nologin.tools/tool/photopea-com)
   > _No-login task: Edit photos and design graphics in a Photoshop-like browser editor_
 - **[Pipe Cut Templates](https://pipecuttemplates.com/)** — Pipe and tube notching template generator computing unwrapped cut lines, printable 1:1 PDFs, and DXF profiles. · [Lab Review](https://nologin.tools/tool/pipecuttemplates-com)
   > _No-login task: Enter cut tube diameter, mating tube diameter, and included angle to generate a 1:1 printable PDF or DXF pipe notching template._
 - **[PlainRaster](https://plainraster.com/)** — Local-first SVG to PNG converter supporting file upload or XML paste, 1x/2x/3x scaling up to 8,192 px, transparent or solid backgrounds, and zero trackers. · [Lab Review](https://nologin.tools/tool/plainraster-com)
   > _No-login task: Upload an SVG file or paste SVG markup, set exact pixel dimensions or scale multiplier and background mode, generate the raster preview, and download the PNG._
+- **[PlasticCard.nz Artwork Checker](https://plasticcard.nz/tools/card-artwork-checker/)** — Browser-based CR80 plastic card print preflight checker and blank template generator verifying 300 DPI resolution, bleed boundaries, safe margins, and chip/stripe keep-clear zones. · [Lab Review](https://nologin.tools/tool/plasticcard-nz-tools-card-artwork-checker)
+  > _No-login task: Inspect CR80 card artwork for print bleed, safe area, DPI, and hardware keep-clear zones, then download a PDF check report or layered PSD/SVG/PDF/PNG templates._
 - **[Postrai](https://postrai.app/)** — Marketing flyer and social poster generator offering a free, no-login Quick Generator with structured promotion fields, 7 aspect-ratio presets, and unwatermarked 1080x1080 PNG export alongside paid AI modes. · [Lab Review](https://nologin.tools/tool/postrai-app)
   > _No-login task: Enter business and offer details, pick a flyer template and size, preview in-browser, and download an unwatermarked PNG without signing up._
 - **[PrintableGrid Graph Paper Generator](https://printablegrid.com/graph-paper)** — Browser-based graph paper generator with configurable MM/INCH units, paper sizes, margins, cell dimensions, line styles, weights, and unwatermarked PDF export. · [Lab Review](https://nologin.tools/tool/printablegrid-com-graph-paper)
@@ -179,6 +183,8 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Load an image, configure paper size, halftone style, and color options, and generate a printable poster without signing in._
 - **[Realtime Colors](https://realtimecolors.com)** ([Source](https://github.com/juxtopposed/realtimecolors) ⭐938) — Preview color palettes on a real page layout in real time. See exactly how your colors look on text, buttons, and backgrounds. · [Lab Review](https://nologin.tools/tool/realtimecolors-com)
   > _No-login task: Preview color schemes on real layouts_
+- **[Recessed Light Calculator](https://canlightcalculator.com/)** — Browser-based recessed ceiling lighting layout and spacing calculator with live 2D floorplans, illuminance heatmaps, beam coverage guides, and PNG/CSV export. · [Lab Review](https://nologin.tools/tool/canlightcalculator-com)
+  > _No-login task: Calculate recessed can light grid layouts, spacing dimensions, and estimated illuminance, then export a 2D PNG plan or CSV coordinates._
 - **[remove.bg](https://remove.bg)** — AI-powered tool that automatically removes backgrounds from photos in seconds. Upload an image and get a transparent PNG instantly. · [Lab Review](https://nologin.tools/tool/remove-bg)
   > _No-login task: Remove image backgrounds automatically using AI_
 - **[Signature Font](https://signaturefont.net/)** — Create and preview signature-style fonts for names, branding and personal design without creating an account. · [Lab Review](https://nologin.tools/tool/signaturefont-net)
@@ -274,7 +280,7 @@ Know a great tool that works without login? **[Submit it here](https://nologin.t
   > _No-login task: Rewrite English text into natural phrasing_
 - **[Iskra AI Proofreader](https://aiexpert.fun/iskraai/en/tools/proofreader/)** — AI-powered proofreading tool that corrects spelling, punctuation, and grammar while preserving author tone without registration. · [Lab Review](https://nologin.tools/tool/aiexpert-fun-iskraai-en-tools-proofreader)
   > _No-login task: Proofread and correct grammar, spelling, and style in text with direct TXT export._
-- **[LanguageTool](https://languagetool.org)** ([Source](https://github.com/languagetool-org/languagetool) ⭐15330) — Multilingual grammar, style, and spell checker that supports over 30 languages. Detects errors that simple spell checkers cannot find. · [Lab Review](https://nologin.tools/tool/languagetool-org)
+- **[LanguageTool](https://languagetool.org)** ([Source](https://github.com/languagetool-org/languagetool) ⭐15340) — Multilingual grammar, style, and spell checker that supports over 30 languages. Detects errors that simple spell checkers cannot find. · [Lab Review](https://nologin.tools/tool/languagetool-org)
   > _No-login task: Check grammar, spelling, and style in 30+ languages_
 - **[Leet Speak Translator](https://leettranslator.com/)** — A client-side text converter that transforms plain English into 1337 leet speak and decodes leet representations back into standard text with customizable mapping modes. · [Lab Review](https://nologin.tools/tool/leettranslator-com)
   > _No-login task: Convert English text to leet speak or decode 1337 back to plain English in real time without creating an account._
@@ -329,21 +335,21 @@ https://textkit.tech · [Lab Review](https://nologin.tools/tool/textkit-tech)
 
 ## Development
 
-> Browse all 78 verified Development tools & CADES scores → **[nologin.tools/category/development](https://nologin.tools/category/development)**
+> Browse all 79 verified Development tools & CADES scores → **[nologin.tools/category/development](https://nologin.tools/category/development)**
 
-- **[AST Explorer](https://astexplorer.net)** ([Source](https://github.com/fkling/astexplorer) ⭐6545) — Visualize and explore Abstract Syntax Trees for many languages and parsers. Essential tool for compiler and tooling development. · [Lab Review](https://nologin.tools/tool/astexplorer-net)
+- **[AST Explorer](https://astexplorer.net)** ([Source](https://github.com/fkling/astexplorer) ⭐6544) — Visualize and explore Abstract Syntax Trees for many languages and parsers. Essential tool for compiler and tooling development. · [Lab Review](https://nologin.tools/tool/astexplorer-net)
   > _No-login task: Explore code abstract syntax trees_
 - **[Binary Translator](https://binarytranslator.dev/)** — Fast bidirectional binary-to-text and text-to-binary translator running client-side with plain text download. · [Lab Review](https://nologin.tools/tool/binarytranslator-dev)
   > _No-login task: Translate between binary code and ASCII/UTF-8 plain text with instant copy and text file download._
 - **[BiznTools JSON to CSV](https://bizntools.com/data/json-to-csv-converter)** — Convert JSON arrays and nested object hierarchies into flat CSV spreadsheets in your browser. Features live tabular preview, custom delimiters, and local file export without server uploads. · [Lab Review](https://nologin.tools/tool/bizntools-com-data-json-to-csv-converter)
   > _No-login task: Convert JSON to CSV_
-- **[Bundlephobia](https://bundlephobia.com)** ([Source](https://github.com/pastelsky/bundlephobia) ⭐9631) — Find the cost of adding an npm package to your bundle. View size, download time, and composition of any package. · [Lab Review](https://nologin.tools/tool/bundlephobia-com)
+- **[Bundlephobia](https://bundlephobia.com)** ([Source](https://github.com/pastelsky/bundlephobia) ⭐9634) — Find the cost of adding an npm package to your bundle. View size, download time, and composition of any package. · [Lab Review](https://nologin.tools/tool/bundlephobia-com)
   > _No-login task: Analyze npm package bundle size_
 - **[BytePane](https://bytepane.com/)** — Free browser-based developer utilities for JSON formatting, Base64 encoding, regex testing, UUID generation, color conversion, and everyday coding tasks. · [Lab Review](https://nologin.tools/tool/bytepane-com)
   > _No-login task: Format JSON, encode Base64, test regex, generate UUIDs, and use browser developer utilities._
-- **[Can I Email](https://caniemail.com)** ([Source](https://github.com/HTeuMeuLeu/caniemail) ⭐954) — Check HTML and CSS support across email clients. Like Can I Use, but for email — know what works in Gmail, Outlook, Apple Mail, and more. · [Lab Review](https://nologin.tools/tool/caniemail-com)
+- **[Can I Email](https://caniemail.com)** ([Source](https://github.com/HTeuMeuLeu/caniemail) ⭐955) — Check HTML and CSS support across email clients. Like Can I Use, but for email — know what works in Gmail, Outlook, Apple Mail, and more. · [Lab Review](https://nologin.tools/tool/caniemail-com)
   > _No-login task: Check email client HTML/CSS support_
-- **[Can I Use](https://caniuse.com)** ([Source](https://github.com/fyrd/caniuse) ⭐5887) — Up-to-date browser support tables for web technologies including HTML5, CSS3, SVG, and JavaScript APIs. Essential reference for web developers. · [Lab Review](https://nologin.tools/tool/caniuse-com)
+- **[Can I Use](https://caniuse.com)** ([Source](https://github.com/fyrd/caniuse) ⭐5886) — Up-to-date browser support tables for web technologies including HTML5, CSS3, SVG, and JavaScript APIs. Essential reference for web developers. · [Lab Review](https://nologin.tools/tool/caniuse-com)
   > _No-login task: Check browser compatibility for web technologies_
 - **[Carbon](https://carbon.now.sh)** ([Source](https://github.com/carbon-app/carbon) ⭐36161) — Create and share beautiful images of your source code. Choose from dozens of syntax themes, languages, and export to PNG or SVG. · [Lab Review](https://nologin.tools/tool/carbon-now-sh)
   > _No-login task: Generate beautiful images of source code snippets_
@@ -365,15 +371,15 @@ https://textkit.tech · [Lab Review](https://nologin.tools/tool/textkit-tech)
   > _No-login task: Test any game controller — buttons, sticks, triggers, rumble — and get a pass/fail stick-drift verdict, all in the browser._
 - **[Cookies Extractor](https://cookies-extractor.chekun.me/)** ([Source](https://github.com/chekun/cookies-extractor) ⭐1) — A simple yet powerful Chrome extension that helps you extract and export cookies from any website with just one click. · [Lab Review](https://nologin.tools/tool/cookies-extractor-chekun-me)
   > _No-login task: Extract Cookies_
-- **[Crontab Guru](https://crontab.guru)** ([Source](https://github.com/cronitorio/cronitor-cli) ⭐561) — Visual cron expression editor with human-readable explanations. Quickly build and validate cron schedules. · [Lab Review](https://nologin.tools/tool/crontab-guru)
+- **[Crontab Guru](https://crontab.guru)** ([Source](https://github.com/cronitorio/cronitor-cli) ⭐560) — Visual cron expression editor with human-readable explanations. Quickly build and validate cron schedules. · [Lab Review](https://nologin.tools/tool/crontab-guru)
   > _No-login task: Edit and understand cron expressions_
 - **[CSV SafeCheck](https://csv-safecheck.pages.dev/)** ([Source](https://github.com/ReconcileKit/csv-safecheck) ⭐0) — Check Shopify product CSVs before import. CSV SafeCheck flags missing required columns, invalid values, duplicate handles, option and SKU risks, and formula-like cells. Deterministic safe fixes and reports are generated locally in your browser, with no upload, account, tracker, or cookie. · [Lab Review](https://nologin.tools/tool/csv-safecheck-pages-dev)
   > _No-login task: Validate Shopify product CSVs, review import risks, and download local reports or deterministic safe fixes._
-- **[CyberChef ★](https://gchq.github.io/CyberChef/)** ([Source](https://github.com/gchq/CyberChef) ⭐36664) — The Cyber Swiss Army Knife — encode, decode, encrypt, compress, and analyze data with a drag-and-drop recipe builder. · [Lab Review](https://nologin.tools/tool/gchq-github-io-cyberchef)
+- **[CyberChef ★](https://gchq.github.io/CyberChef/)** ([Source](https://github.com/gchq/CyberChef) ⭐36693) — The Cyber Swiss Army Knife — encode, decode, encrypt, compress, and analyze data with a drag-and-drop recipe builder. · [Lab Review](https://nologin.tools/tool/gchq-github-io-cyberchef)
   > _No-login task: Encode, decode, and transform data_
 - **[Decode Base64](https://decode-base64.com/)** — Decode Base64 to text or encode text to Base64, including URL-safe input, directly in the browser without an account. · [Lab Review](https://nologin.tools/tool/decode-base64-com)
   > _No-login task: Encode or decode Base64 text instantly in your browser._
-- **[DevDocs](https://devdocs.io)** ([Source](https://github.com/freeCodeCamp/devdocs) ⭐39700) — Combines multiple API documentations in a fast, organized, and searchable interface. Covers JavaScript, HTML, CSS, Node.js, Ruby, Python, and hundreds more. · [Lab Review](https://nologin.tools/tool/devdocs-io)
+- **[DevDocs](https://devdocs.io)** ([Source](https://github.com/freeCodeCamp/devdocs) ⭐39701) — Combines multiple API documentations in a fast, organized, and searchable interface. Covers JavaScript, HTML, CSS, Node.js, Ruby, Python, and hundreds more. · [Lab Review](https://nologin.tools/tool/devdocs-io)
   > _No-login task: Search and browse developer documentation for hundreds of APIs_
 - **[Devtoolry](https://devtoolry.com/)** — Free online suite of 284 developer, PDF, image, and SEO tools with 232 client-side utilities including JSON formatter, tree viewer, JWT/Base64 tools, and compilers without sign-up. · [Lab Review](https://nologin.tools/tool/devtoolry-com)
   > _No-login task: Format, validate, inspect, and convert JSON, Base64, JWT, PDF, and image inputs directly in the browser without creating an account._
@@ -381,7 +387,7 @@ https://textkit.tech · [Lab Review](https://nologin.tools/tool/textkit-tech)
   > _No-login task: Compare two texts or code snippets with word-level highlighting, syntax-aware diffing for ~17 languages, and export as .diff_
 - **[dochost](https://dochost.io)** — Paste HTML or Markdown and get a clean hosted URL you can share immediately. No account, no build step, with a live Markdown preview as you type. Also publishable straight from the command line. · [Lab Review](https://nologin.tools/tool/dochost-io)
   > _No-login task: Paste HTML or Markdown, preview it live, and publish it to a shareable hosted URL without creating an account._
-- **[ExplainShell](https://explainshell.com)** ([Source](https://github.com/idank/explainshell) ⭐14373) — Parse and explain shell commands. Paste any command line to get a detailed breakdown of each argument and flag. · [Lab Review](https://nologin.tools/tool/explainshell-com)
+- **[ExplainShell](https://explainshell.com)** ([Source](https://github.com/idank/explainshell) ⭐14378) — Parse and explain shell commands. Paste any command line to get a detailed breakdown of each argument and flag. · [Lab Review](https://nologin.tools/tool/explainshell-com)
   > _No-login task: Explain shell command syntax_
 - **[FlatNest](https://glyahh.top/flatnest/)** — Online JSON flattener and unflattener that converts nested JSON objects to dot-notation keys or restores nested structures with configurable separators and .json export. · [Lab Review](https://nologin.tools/tool/glyahh-top-flatnest)
   > _No-login task: Flatten nested JSON into dot-notation keys or unflatten a flat map and download the JSON result_
@@ -395,13 +401,13 @@ https://textkit.tech · [Lab Review](https://nologin.tools/tool/textkit-tech)
   > _No-login task: Select a local repository folder and get a private AI-agent readiness report._
 - **[HeyUtils](https://heyutils.com/)** — Comprehensive collection of 300+ free client-side developer utilities across formatting, conversion, cryptography, and network calculations. · [Lab Review](https://nologin.tools/tool/heyutils-com)
   > _No-login task: Access over 300 in-browser developer utilities such as JSON formatting, JWT decoding, and regex testing with instant file export._
-- **[Hoppscotch](https://hoppscotch.io)** ([Source](https://github.com/hoppscotch/hoppscotch) ⭐81051) — Open-source API development ecosystem. Test REST, GraphQL, WebSocket, and more — a lightweight Postman alternative. · [Lab Review](https://nologin.tools/tool/hoppscotch-io)
+- **[Hoppscotch](https://hoppscotch.io)** ([Source](https://github.com/hoppscotch/hoppscotch) ⭐81063) — Open-source API development ecosystem. Test REST, GraphQL, WebSocket, and more — a lightweight Postman alternative. · [Lab Review](https://nologin.tools/tool/hoppscotch-io)
   > _No-login task: Test and debug APIs_
 - **[Host HTML File](https://hosthtmlfile.com/)** — Zero-configuration static HTML and ZIP bundle hosting service that generates instant temporary public preview links without an account. · [Lab Review](https://nologin.tools/tool/hosthtmlfile-com)
   > _No-login task: Upload a single HTML file or project ZIP bundle to generate and copy a temporary public preview URL._
 - **[HostingCompass](https://hostingcompass.com)** — Interactive hosting and VPS price comparison workbench comparing server specifications, renewal terms, and multi-year ownership costs. · [Lab Review](https://nologin.tools/tool/hostingcompass-com)
   > _No-login task: Filter and compare VPS hosting plans side-by-side by CPU, memory, and renewal pricing without signing up._
-- **[httpbin](https://httpbin.org)** ([Source](https://github.com/requests/httpbin) ⭐13640) — Simple HTTP request and response service for testing. Inspect headers, cookies, auth, redirects, and response formats. · [Lab Review](https://nologin.tools/tool/httpbin-org)
+- **[httpbin](https://httpbin.org)** ([Source](https://github.com/requests/httpbin) ⭐13637) — Simple HTTP request and response service for testing. Inspect headers, cookies, auth, redirects, and response formats. · [Lab Review](https://nologin.tools/tool/httpbin-org)
   > _No-login task: Test HTTP requests and responses_
 - **[iFormat.io](https://iformat.io)** — iFormat.io is a free online file converter that supports over 500 format conversions. The tool works directly in your browser—no installation or registration required. Users can quickly and securely convert images, PDFs, audio and video files, as well as Office documents.
 
@@ -414,7 +420,7 @@ Supported Categories:
   > _No-login task: Convert files between 500+ formats across images, PDFs, audio, video, and documents_
 - **[IgnLab](https://ignlab.net/)** — A free collection of 14 browser-based web tools for developers and designers: batch image converter & optimizer, CSS and SVG generators, QR code generator, data extractor, email template tester, agile boards and more. Every tool runs 100% client-side. · [Lab Review](https://nologin.tools/tool/ignlab-net)
   > _No-login task: Convert and optimize images, generate CSS/SVG effects, create QR codes, extract data from text, and more - every tool's full functionality is usable with no account._
-- **[IT Tools](https://it-tools.tech)** ([Source](https://github.com/CorentinTh/it-tools) ⭐41431) — Collection of 70+ developer utilities: hash generators, encoders, converters, formatters, and more — all in one place. · [Lab Review](https://nologin.tools/tool/it-tools-tech)
+- **[IT Tools](https://it-tools.tech)** ([Source](https://github.com/CorentinTh/it-tools) ⭐41457) — Collection of 70+ developer utilities: hash generators, encoders, converters, formatters, and more — all in one place. · [Lab Review](https://nologin.tools/tool/it-tools-tech)
   > _No-login task: Access 70+ developer utilities_
 - **[JSON Formatter](https://jsonformatter.org)** — Online JSON formatter, validator, and viewer. Paste or upload JSON data to format, validate, minify, and convert between JSON and other formats. · [Lab Review](https://nologin.tools/tool/jsonformatter-org)
   > _No-login task: Format, validate, and beautify JSON data_
@@ -430,7 +436,7 @@ Supported Categories:
   > _No-login task: Format, validate, and manipulate JSON and daily data locally in the browser._
 - **[Medleads Clinic Website Opportunity Scanner](https://medleads.io/tools/clinic-website-scanner/)** — Free public clinic website auditor that crawls up to 20 same-site HTML pages across 26 specialty-specific patient-information checks and exports a Markdown developer checklist. · [Lab Review](https://nologin.tools/tool/medleads-io-tools-clinic-website-scanner)
   > _No-login task: Enter a public clinic website URL and specialty to run a 20-page audit and download a developer checklist._
-- **[Mermaid Live Editor](https://mermaid.live)** ([Source](https://github.com/mermaid-js/mermaid-live-editor) ⭐6942) — Create flowcharts, sequence diagrams, Gantt charts, and more using simple text syntax. Live preview with export to SVG/PNG. · [Lab Review](https://nologin.tools/tool/mermaid-live)
+- **[Mermaid Live Editor](https://mermaid.live)** ([Source](https://github.com/mermaid-js/mermaid-live-editor) ⭐6944) — Create flowcharts, sequence diagrams, Gantt charts, and more using simple text syntax. Live preview with export to SVG/PNG. · [Lab Review](https://nologin.tools/tool/mermaid-live)
   > _No-login task: Create diagrams with text syntax_
 - **[Metatags.io](https://metatags.io)** — Preview and generate social media meta tags. See how your page looks on Google, Facebook, Twitter, LinkedIn, and more. · [Lab Review](https://nologin.tools/tool/metatags-io)
   > _No-login task: Preview and generate meta tags_
@@ -448,13 +454,13 @@ Supported Categories:
   > _No-login task: Convert cURL commands to code in 23 languages and copy the result without an account._
 - **[PDFtoMDConverter](https://pdftomdconverter.app/)** — Convert text PDFs and clear English scans to editable Markdown in your browser, free with no sign-up. · [Lab Review](https://nologin.tools/tool/pdftomdconverter-app)
   > _No-login task: Use PDFtoMDConverter directly in the browser without creating an account or logging in._
-- **[Prettier Playground](https://prettier.io/playground)** ([Source](https://github.com/prettier/prettier) ⭐52499) — Preview Prettier code formatting results online. Experiment with options and see formatted output for JavaScript, TypeScript, CSS, and more. · [Lab Review](https://nologin.tools/tool/prettier-io-playground)
+- **[Prettier Playground](https://prettier.io/playground)** ([Source](https://github.com/prettier/prettier) ⭐52521) — Preview Prettier code formatting results online. Experiment with options and see formatted output for JavaScript, TypeScript, CSS, and more. · [Lab Review](https://nologin.tools/tool/prettier-io-playground)
   > _No-login task: Preview Prettier code formatting_
 - **[Ray.so](https://ray.so)** — Create beautiful code screenshots with customizable themes, backgrounds, and padding. By Raycast. · [Lab Review](https://nologin.tools/tool/ray-so)
   > _No-login task: Generate beautiful code screenshots_
 - **[RecipeAgents](https://recipeagents.usestarbase.com/)** — Empirical benchmark and retention ranking explorer for 45 n8n community nodes using npm downloads, 3- and 6-month retention, churn, and searchable AI workflow recipes without login. · [Lab Review](https://nologin.tools/tool/recipeagents-usestarbase-com)
   > _No-login task: Search, filter, and compare n8n community nodes by npm downloads, 3- and 6-month retention, and forum issue reports without creating an account._
-- **[Regex101](https://regex101.com)** ([Source](https://github.com/firasdib/Regex101) ⭐3531) — Online regex tester and debugger for PHP, PCRE, Python, Golang, and JavaScript. Build, test, and debug regex patterns with real-time explanation and match highlighting. · [Lab Review](https://nologin.tools/tool/regex101-com)
+- **[Regex101](https://regex101.com)** ([Source](https://github.com/firasdib/Regex101) ⭐3532) — Online regex tester and debugger for PHP, PCRE, Python, Golang, and JavaScript. Build, test, and debug regex patterns with real-time explanation and match highlighting. · [Lab Review](https://nologin.tools/tool/regex101-com)
   > _No-login task: Build, test, and debug regular expressions with real-time feedback_
 - **[Rust Playground](https://play.rust-lang.org)** ([Source](https://github.com/rust-lang/rust-playground) ⭐1446) — Official Rust online compiler and execution environment. Write, compile, and run Rust code directly in the browser. · [Lab Review](https://nologin.tools/tool/play-rust-lang-org)
   > _No-login task: Compile and run Rust code online_
@@ -462,12 +468,14 @@ Supported Categories:
   > _No-login task: View Gerber, ODB++ and IPC-2581 files, run a DRC, diff two layers, and see a pick-and-place view, all in the browser with nothing to install and no upload._
 - **[Seonix llms.txt Generator](https://seonix.ai/tools/llms-txt-generator)** — Free client-side llms.txt generator to create standard Markdown site descriptions and link sections for AI crawler discovery without an account. · [Lab Review](https://nologin.tools/tool/seonix-ai-tools-llms-txt-generator)
   > _No-login task: Describe website and documentation links to generate and export valid llms.txt markdown._
-- **[Shields.io](https://shields.io)** ([Source](https://github.com/badges/shields) ⭐27480) — Generate quality badges for your README and documentation. Hundreds of integrations for build status, coverage, version, and more. · [Lab Review](https://nologin.tools/tool/shields-io)
+- **[Shields.io](https://shields.io)** ([Source](https://github.com/badges/shields) ⭐27488) — Generate quality badges for your README and documentation. Hundreds of integrations for build status, coverage, version, and more. · [Lab Review](https://nologin.tools/tool/shields-io)
   > _No-login task: Generate README status badges_
 - **[Sitelemetry Launch Readiness](https://sitelemetry.com/launch-readiness)** — Free website launch readiness checker auditing DNS, mail policies, TLS certificates, and HTTP security headers without requiring an account. · [Lab Review](https://nologin.tools/tool/sitelemetry-com-launch-readiness)
   > _No-login task: Audit domain DNS, TLS, mail, and security headers and export high-resolution PNG score cards._
 - **[Sprite Sheet Tool](https://spritesheettool.com/)** — Free, sign-in-free browser tools for packing existing sprite frames, splitting sheets or GIFs, previewing animation and exporting assets locally. Separate AI RPG walk-pack generation uses cloud processing, sign-in and credits. · [Lab Review](https://nologin.tools/tool/spritesheettool-com)
   > _No-login task: Arrange existing sprite frames, split sprite sheets, preview animation and export assets with the free browser editor without an account._
+- **[Technolobia Tools 🛡️](https://technolobia-tools.pages.dev/)** — Arabic-localized collection of 60+ browser-based developer, crypto, encoding, QR code, PDF, and image utilities hosted on Cloudflare Pages without requiring sign-up. · [Lab Review](https://nologin.tools/tool/technolobia-tools-pages-dev)
+  > _No-login task: Run developer encoding, hashing, QR code generation, and format conversion utilities directly in the browser._
 - **[Telemetry SQL Playground](https://telemetry.sh/sql/playground?lang=zh)** — Telemetry 的免费 SQL 练习场：无需注册，即可在浏览器中对内置的模拟应用事件运行查询，查看错误率、请求量和延迟，练习如何验证一次发布后的结果。示例在浏览器内通过 DuckDB 执行，不代表真实客户数据或性能基准。此提交仅指公开练习场；接入自己的事件数据需要注册 Telemetry。由产品创建者 JR（@TheBuilderJR）提交，文案使用 AI 辅助整理。 · [Lab Review](https://nologin.tools/tool/telemetry-sh-sql-playground)
   > _No-login task: 选择内置的模拟事件示例，在浏览器中编辑并执行 SQL，查看请求量、错误率和延迟结果，无需账号。_
 - **[Text Compare](https://compare-text.org/)** — Free online diff checker to compare two texts, code snippets, or files locally in the browser with character-level highlights. · [Lab Review](https://nologin.tools/tool/compare-text-org)
@@ -478,7 +486,7 @@ Supported Categories:
   > _No-login task: Format, validate, sort keys, and export JSON or developer utility outputs directly in the browser_
 - **[TuskShift SQL Translator](https://tuskshift-schema-check.surge.sh/translate)** — In-browser MySQL-to-PostgreSQL SQL translator for raw queries and Laravel fragments, outputting converted Postgres SQL with per-change explanations. · [Lab Review](https://nologin.tools/tool/tuskshift-schema-check-surge-sh-translate)
   > _No-login task: Translate MySQL queries into PostgreSQL syntax with change-by-change notes in the browser_
-- **[TypeScript Playground](https://typescriptlang.org/play)** ([Source](https://github.com/microsoft/TypeScript) ⭐111997) — Write, compile, and run TypeScript code in the browser. Official Microsoft tool with full type checking and IntelliSense. · [Lab Review](https://nologin.tools/tool/typescriptlang-org-play)
+- **[TypeScript Playground](https://typescriptlang.org/play)** ([Source](https://github.com/microsoft/TypeScript) ⭐112028) — Write, compile, and run TypeScript code in the browser. Official Microsoft tool with full type checking and IntelliSense. · [Lab Review](https://nologin.tools/tool/typescriptlang-org-play)
   > _No-login task: Write and test TypeScript code online_
 - **[ubnas NAS & RAID Calculator](https://ubnas.com/en/)** — Free NAS and homelab calculator suite featuring a visual mixed-drive RAID, ZFS RAIDZ, Synology SHR, and Unraid capacity planner with shareable permalinks. · [Lab Review](https://nologin.tools/tool/ubnas-com-en)
   > _No-login task: Calculate usable NAS storage capacity across RAID, ZFS, SHR, and Unraid layouts with mixed drive sizes without login_
@@ -488,7 +496,7 @@ Supported Categories:
   > _No-login task: Configure electrical load, voltage, and conduit run to calculate voltage drop or find minimum wire size, then generate a PDF report._
 - **[WAVE](https://wave.webaim.org)** — Web accessibility evaluation tool by WebAIM. Enter any URL to get a detailed accessibility report with WCAG compliance checks. · [Lab Review](https://nologin.tools/tool/wave-webaim-org)
   > _No-login task: Evaluate web accessibility_
-- **[Webhook.site](https://webhook.site)** ([Source](https://github.com/webhooksite/webhook.site) ⭐6822) — Instantly test and debug webhooks and HTTP requests. Get a unique URL to inspect incoming requests in real time. · [Lab Review](https://nologin.tools/tool/webhook-site)
+- **[Webhook.site](https://webhook.site)** ([Source](https://github.com/webhooksite/webhook.site) ⭐6823) — Instantly test and debug webhooks and HTTP requests. Get a unique URL to inspect incoming requests in real time. · [Lab Review](https://nologin.tools/tool/webhook-site)
   > _No-login task: Test and debug webhooks_
 - **[WebUtilsLab](https://webutilslab.com/tools/)** — Local-first browser tools for developers: JSON formatting, JWT decoding, URL query parsing, chmod/umask calculators, cron helpers, timestamps, hashes, UUIDs, and more. No login required; tool inputs are processed in the browser where possible. · [Lab Review](https://nologin.tools/tool/webutilslab-com-tools)
   > _No-login task: Use browser-based developer tools such as JSON formatting, JWT decoding, URL query parsing, chmod/umask calculators, cron helpers, timestamp conversion, hash generation, and UUID generation without cr_
@@ -497,7 +505,7 @@ Supported Categories:
 
 ## Productivity
 
-> Browse all 133 verified Productivity tools & CADES scores → **[nologin.tools/category/productivity](https://nologin.tools/category/productivity)**
+> Browse all 135 verified Productivity tools & CADES scores → **[nologin.tools/category/productivity](https://nologin.tools/category/productivity)**
 
 - **[8ma Quick Transfer](https://t.8ma.co/)** — Transfert gratuit de fichiers volumineux entre ordinateurs et téléphones depuis le navigateur. Partage par lien, QR code ou code de retrait à 8 caractères, sans inscription ni installation. · [Lab Review](https://nologin.tools/tool/t-8ma-co)
   > _No-login task: Envoyer et recevoir gratuitement des fichiers volumineux par lien, QR code ou code de retrait, sans créer de compte ni installer de logiciel._
@@ -519,6 +527,8 @@ Supported Categories:
   > _No-login task: Measure five-round visual reaction time median, best latency, and spread locally without login_
 - **[BetterHabitsDaily](https://betterhabitsdaily.com/tracker)** — Free, no-signup habit tracker built for developers · [Lab Review](https://nologin.tools/tool/betterhabitsdaily-com-tracker)
   > _No-login task: Track your habits in browser_
+- **[Bisforge](https://bisforge.com/)** — Browser-based WoW Classic Plus / Forever talent calculator with 9-class trees, Classic Era diff overlays, URL build sharing, and a local dual-name reservation shortlist helper. · [Lab Review](https://nologin.tools/tool/bisforge-com)
+  > _No-login task: Allocate 51-point WoW Forever talent builds, compare changes against Classic Era trees, and copy shareable build links or name reservation shortlists._
 - **[Black Screen VIP](https://blackscreen.vip/)** — Blank dark fullscreen display and solid color background wallpaper generator with customizable dimensions and formats. · [Lab Review](https://nologin.tools/tool/blackscreen-vip)
   > _No-login task: Display a clean fullscreen black screen or export custom resolution solid color wallpapers._
 - **[Block Blast Solver](https://blockblast.co/solver)** — Free Block Blast 8x8 board solver supporting screenshot parsing, interactive crop adjustment, manual cell entry, and ranked 3-piece placement plans. · [Lab Review](https://nologin.tools/tool/blockblast-co-solver)
@@ -601,6 +611,8 @@ Supported Categories:
   > _No-login task: Enter a URL to preview a static QR code live and download it as PNG or SVG._
 - **[JotTools](https://jottools.com)** — JotTools is a free suite of 130+ online tools (PDF, image, text, color, calculators, and developer utilities) that run entirely in your browser. No login, no signup, and nothing is uploaded to a server, all processing happens client-side on your device. Available in 6 languages. · [Lab Review](https://nologin.tools/tool/jottools-com)
   > _No-login task: Convert HEIC, SVG and images, compress and crop photos, merge and compress PDFs, generate QR codes, pick colors and build CSS gradients, format JSON, and use 130+ other tools, all with no account._
+- **[JustGains TDEE Calculator](https://justgains.com/tools/tdee-calculator)** — Multi-formula TDEE and BMR calculator supporting five peer-reviewed equations, optional body-fat lean-mass calculations, activity multipliers, and cut/maintain/bulk macro targets. · [Lab Review](https://nologin.tools/tool/justgains-com-tools-tdee-calculator)
+  > _No-login task: Calculate daily calorie expenditure and macro targets across five BMR/TDEE formulas with metric or imperial inputs._
 - **[KeyboardAnalyzer](https://www.keyboardanalyzer.com/)** — Online keyboard testing utility to check key switches, rollover, latency, and layout mappings with exportable diagnostic reports. · [Lab Review](https://nologin.tools/tool/www-keyboardanalyzer-com)
   > _No-login task: Test physical keyboard switch responsiveness across full layouts and export text diagnostic reports._
 - **[Kindle Highlights Exporter](https://xueboyang1985.github.io/kindle-exporter/)** ([Source](https://github.com/xueboyang1985/kindle-exporter) ⭐0) — Export your Kindle highlights and notes to Markdown, CSV, or JSON. Drag and drop My Clippings.txt, preview all books, and export in your preferred format. 100% browser-based, no upload. · [Lab Review](https://nologin.tools/tool/xueboyang1985-github-io-kindle-exporter)
@@ -774,7 +786,7 @@ banner ads — no popups, no paywalled features. · [Lab Review](https://nologin
 
 ## Media
 
-> Browse all 83 verified Media tools & CADES scores → **[nologin.tools/category/media](https://nologin.tools/category/media)**
+> Browse all 84 verified Media tools & CADES scores → **[nologin.tools/category/media](https://nologin.tools/category/media)**
 
 - **[AllSubConverter](https://www.allsubconverter.com/)** — AllSubConverter is a free browser-based subtitle toolkit for converting, editing, cleaning, syncing, checking and exporting subtitle files. It supports SRT, VTT, ASS, SSA, LRC and more, with batch workflows and quality checks. · [Lab Review](https://nologin.tools/tool/www-allsubconverter-com)
   > _No-login task: Convert, edit, clean, sync, check, and export subtitle files directly in the browser without an account or upload._
@@ -920,6 +932,8 @@ banner ads — no popups, no paywalled features. · [Lab Review](https://nologin
   > _No-login task: Choose an MP3, WAV, or M4A audio clip, preview the reversed playback in the inline player, and download the reversed 16-bit PCM WAV file._
 - **[TransposeAny 🛡️](https://www.transposeany.com/)** — Free Chrome and Microsoft Edge browser extension that adds a music practice side panel to YouTube, Instagram Reels, and Spotify for real-time pitch shifting, tempo control, A-B looping, live chord detection, and EQ without an account. · [Lab Review](https://nologin.tools/tool/www-transposeany-com)
   > _No-login task: Install the free Chromium browser extension to transpose pitch, slow down playback, loop sections, and detect chords directly alongside streaming music videos without signing in._
+- **[Txtloom](https://txtloom.net/)** — Browser-based audio/video transcription, timed caption editor, multi-format subtitle converter (SRT/VTT/ASS/LRC/SBV/TTML), and timing shifter with reading-speed checks. · [Lab Review](https://nologin.tools/tool/txtloom-net)
+  > _No-login task: Transcribe recordings or edit speaker-labeled transcripts and timed captions in the browser, then export clean SRT, VTT, TXT, DOCX, or chapter lists._
 - **[VHS Filter](https://vhsfilter.com/)** — Browser-based retro VHS photo and short video filter with 16 analog tape presets, split before/after preview, scanline and color-bleed sliders, and watermark-free 720p PNG export. · [Lab Review](https://nologin.tools/tool/vhsfilter-com)
   > _No-login task: Apply customizable retro VHS tape effects to photos or videos and export watermark-free 720p results without login_
 - **[Video Audio Remover](https://videotextremover.net/remove-audio-from-video)** — Browser-based local video audio remover that strips audio tracks from MP4, MOV, or WebM clips up to 200 MiB without uploading. · [Lab Review](https://nologin.tools/tool/videotextremover-net-remove-audio-from-video)
@@ -1132,7 +1146,7 @@ banner ads — no popups, no paywalled features. · [Lab Review](https://nologin
   > _No-login task: Generate custom name tracing sheets, handwriting worksheets, and planners, then download print-ready vector PDFs directly._
 - **[Python Tutor](https://pythontutor.com)** — Visualize code execution step by step. See variables, stack frames, and heap objects for Python, Java, C, C++, and JavaScript. · [Lab Review](https://nologin.tools/tool/pythontutor-com)
   > _No-login task: Visualize code execution step by step_
-- **[RegexLearn](https://regexlearn.com)** ([Source](https://github.com/aykutkardas/regexlearn.com) ⭐4131) — Interactive regex tutorial with step-by-step lessons. Learn regular expressions from basic patterns to advanced lookaheads. · [Lab Review](https://nologin.tools/tool/regexlearn-com)
+- **[RegexLearn](https://regexlearn.com)** ([Source](https://github.com/aykutkardas/regexlearn.com) ⭐4132) — Interactive regex tutorial with step-by-step lessons. Learn regular expressions from basic patterns to advanced lookaheads. · [Lab Review](https://nologin.tools/tool/regexlearn-com)
   > _No-login task: Learn regular expressions interactively_
 - **[Revision Garden](https://revpado.com/)** — Free exam revision planner and study timetable builder with daily minute limits, blocked dates, spaced review scheduling, practice timer, and CSV/.ics export. · [Lab Review](https://nologin.tools/tool/revpado-com)
   > _No-login task: Build a custom exam study timetable across topics and export it as CSV or .ics calendar_
