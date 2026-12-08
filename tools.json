@@ -322,7 +322,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/fkling/astexplorer",
-    "githubStars": 6545
+    "githubStars": 6544
   },
   {
     "slug": "audiotrimmer-com",
@@ -546,6 +546,19 @@
     "githubStars": null
   },
   {
+    "slug": "bisforge-com",
+    "name": "Bisforge",
+    "url": "https://bisforge.com/",
+    "reviewUrl": "https://nologin.tools/tool/bisforge-com",
+    "description": "Browser-based WoW Classic Plus / Forever talent calculator with 9-class trees, Classic Era diff overlays, URL build sharing, and a local dual-name reservation shortlist helper.",
+    "coreTask": "Allocate 51-point WoW Forever talent builds, compare changes against Classic Era trees, and copy shareable build links or name reservation shortlists.",
+    "category": "Productivity",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "bizntools-com-data-json-to-csv-converter",
     "name": "BiznTools JSON to CSV",
     "url": "https://bizntools.com/data/json-to-csv-converter",
@@ -699,7 +712,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/pastelsky/bundlephobia",
-    "githubStars": 9631
+    "githubStars": 9634
   },
   {
     "slug": "bunengchi-com",
@@ -829,7 +842,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/HTeuMeuLeu/caniemail",
-    "githubStars": 954
+    "githubStars": 955
   },
   {
     "slug": "caniuse-com",
@@ -842,7 +855,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/fyrd/caniuse",
-    "githubStars": 5887
+    "githubStars": 5886
   },
   {
     "slug": "candidtools-com",
@@ -1453,7 +1466,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/cronitorio/cronitor-cli",
-    "githubStars": 561
+    "githubStars": 560
   },
   {
     "slug": "crossstitchtool-com",
@@ -1583,7 +1596,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/gchq/CyberChef",
-    "githubStars": 36664
+    "githubStars": 36693
   },
   {
     "slug": "dataformatkit-com",
@@ -1713,7 +1726,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/freeCodeCamp/devdocs",
-    "githubStars": 39700
+    "githubStars": 39701
   },
   {
     "slug": "devtoolry-com",
@@ -1739,7 +1752,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/jgraph/drawio",
-    "githubStars": 9746
+    "githubStars": 9796
   },
   {
     "slug": "diagrflow-com",
@@ -1906,7 +1919,7 @@
     "coreTask": "Filter drawing pose references and run timed gesture practice sessions with flip and grayscale study tools.",
     "category": "Design",
     "featured": false,
-    "badge": "explicit",
+    "badge": "none",
     "repoUrl": null,
     "githubStars": null
   },
@@ -2038,7 +2051,7 @@
     "featured": true,
     "badge": "none",
     "repoUrl": "https://github.com/excalidraw/excalidraw",
-    "githubStars": 136920
+    "githubStars": 137079
   },
   {
     "slug": "excelcraft-app",
@@ -2064,7 +2077,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/idank/explainshell",
-    "githubStars": 14373
+    "githubStars": 14378
   },
   {
     "slug": "ezgif-com",
@@ -2730,6 +2743,19 @@
     "githubStars": null
   },
   {
+    "slug": "gridpad-cc",
+    "name": "Gridpad",
+    "url": "https://gridpad.cc/",
+    "reviewUrl": "https://nologin.tools/tool/gridpad-cc",
+    "description": "True-to-scale browser graph paper generator supporting 13 grid, dot, isometric, hex, polar, semi-log, writing, and music staff layouts with vector PDF, SVG, and 300 dpi PNG exports.",
+    "coreTask": "Configure printable graph, dot, ruled, or music paper dimensions, spacing, margins, and line styling, then download true-size vector PDF, SVG, or 300 dpi PNG sheets.",
+    "category": "Design",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "www-gsortho-ma-outils-analyse-cephalometrique",
     "name": "GS Ortho Céphalométrie",
     "url": "https://www.gsortho.ma/outils/analyse-cephalometrique/",
@@ -2909,7 +2935,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/hoppscotch/hoppscotch",
-    "githubStars": 81051
+    "githubStars": 81063
   },
   {
     "slug": "hosthtmlfile-com",
@@ -2974,7 +3000,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/requests/httpbin",
-    "githubStars": 13640
+    "githubStars": 13637
   },
   {
     "slug": "humanizeink-com",
@@ -3273,7 +3299,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/CorentinTh/it-tools",
-    "githubStars": 41431
+    "githubStars": 41457
   },
   {
     "slug": "meet-jit-si",
@@ -3335,6 +3361,19 @@
     "description": "Format, validate, and beautify JSON instantly in your browser. Toggle between pretty-print (2-space indent) and minify. Syntax errors show exact line and column. Uses native JSON.parse() — no data is ever sent to a server. Free, no account needed.",
     "coreTask": "Format, validate, and beautify any JSON string. Switch between pretty-print and minify mode. See exact line and column for any syntax errors.",
     "category": "Development",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "justgains-com-tools-tdee-calculator",
+    "name": "JustGains TDEE Calculator",
+    "url": "https://justgains.com/tools/tdee-calculator",
+    "reviewUrl": "https://nologin.tools/tool/justgains-com-tools-tdee-calculator",
+    "description": "Multi-formula TDEE and BMR calculator supporting five peer-reviewed equations, optional body-fat lean-mass calculations, activity multipliers, and cut/maintain/bulk macro targets.",
+    "coreTask": "Calculate daily calorie expenditure and macro targets across five BMR/TDEE formulas with metric or imperial inputs.",
+    "category": "Productivity",
     "featured": false,
     "badge": "none",
     "repoUrl": null,
@@ -3494,7 +3533,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/languagetool-org/languagetool",
-    "githubStars": 15330
+    "githubStars": 15340
   },
   {
     "slug": "lanternpathbooks-com-free-tools",
@@ -3962,7 +4001,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/mermaid-js/mermaid-live-editor",
-    "githubStars": 6942
+    "githubStars": 6944
   },
   {
     "slug": "metadataremover-ai",
@@ -4872,7 +4911,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/photopea/photopea",
-    "githubStars": 8550
+    "githubStars": 8553
   },
   {
     "slug": "photoready-app",
@@ -4946,6 +4985,19 @@
     "reviewUrl": "https://nologin.tools/tool/plainraster-com",
     "description": "Local-first SVG to PNG converter supporting file upload or XML paste, 1x/2x/3x scaling up to 8,192 px, transparent or solid backgrounds, and zero trackers.",
     "coreTask": "Upload an SVG file or paste SVG markup, set exact pixel dimensions or scale multiplier and background mode, generate the raster preview, and download the PNG.",
+    "category": "Design",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
+    "slug": "plasticcard-nz-tools-card-artwork-checker",
+    "name": "PlasticCard.nz Artwork Checker",
+    "url": "https://plasticcard.nz/tools/card-artwork-checker/",
+    "reviewUrl": "https://nologin.tools/tool/plasticcard-nz-tools-card-artwork-checker",
+    "description": "Browser-based CR80 plastic card print preflight checker and blank template generator verifying 300 DPI resolution, bleed boundaries, safe margins, and chip/stripe keep-clear zones.",
+    "coreTask": "Inspect CR80 card artwork for print bleed, safe area, DPI, and hardware keep-clear zones, then download a PDF check report or layered PSD/SVG/PDF/PNG templates.",
     "category": "Design",
     "featured": false,
     "badge": "none",
@@ -5041,7 +5093,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/prettier/prettier",
-    "githubStars": 52499
+    "githubStars": 52521
   },
   {
     "slug": "preuveenmain-ca-app",
@@ -5434,6 +5486,19 @@
     "githubStars": 938
   },
   {
+    "slug": "canlightcalculator-com",
+    "name": "Recessed Light Calculator",
+    "url": "https://canlightcalculator.com/",
+    "reviewUrl": "https://nologin.tools/tool/canlightcalculator-com",
+    "description": "Browser-based recessed ceiling lighting layout and spacing calculator with live 2D floorplans, illuminance heatmaps, beam coverage guides, and PNG/CSV export.",
+    "coreTask": "Calculate recessed can light grid layouts, spacing dimensions, and estimated illuminance, then export a 2D PNG plan or CSV coordinates.",
+    "category": "Design",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "recipeagents-usestarbase-com",
     "name": "RecipeAgents",
     "url": "https://recipeagents.usestarbase.com/",
@@ -5483,7 +5548,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/firasdib/Regex101",
-    "githubStars": 3531
+    "githubStars": 3532
   },
   {
     "slug": "regexlearn-com",
@@ -5496,7 +5561,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/aykutkardas/regexlearn.com",
-    "githubStars": 4131
+    "githubStars": 4132
   },
   {
     "slug": "remove-bg",
@@ -5756,7 +5821,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/badges/shields",
-    "githubStars": 27480
+    "githubStars": 27488
   },
   {
     "slug": "shotmelo-com",
@@ -6331,6 +6396,19 @@
     "githubStars": 1757
   },
   {
+    "slug": "technolobia-tools-pages-dev",
+    "name": "Technolobia Tools",
+    "url": "https://technolobia-tools.pages.dev/",
+    "reviewUrl": "https://nologin.tools/tool/technolobia-tools-pages-dev",
+    "description": "Arabic-localized collection of 60+ browser-based developer, crypto, encoding, QR code, PDF, and image utilities hosted on Cloudflare Pages without requiring sign-up.",
+    "coreTask": "Run developer encoding, hashing, QR code generation, and format conversion utilities directly in the browser.",
+    "category": "Development",
+    "featured": false,
+    "badge": "explicit",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "telemetry-sh-sql-playground",
     "name": "Telemetry SQL Playground",
     "url": "https://telemetry.sh/sql/playground?lang=zh",
@@ -6903,6 +6981,19 @@
     "githubStars": null
   },
   {
+    "slug": "txtloom-net",
+    "name": "Txtloom",
+    "url": "https://txtloom.net/",
+    "reviewUrl": "https://nologin.tools/tool/txtloom-net",
+    "description": "Browser-based audio/video transcription, timed caption editor, multi-format subtitle converter (SRT/VTT/ASS/LRC/SBV/TTML), and timing shifter with reading-speed checks.",
+    "coreTask": "Transcribe recordings or edit speaker-labeled transcripts and timed captions in the browser, then export clean SRT, VTT, TXT, DOCX, or chapter lists.",
+    "category": "Media",
+    "featured": false,
+    "badge": "none",
+    "repoUrl": null,
+    "githubStars": null
+  },
+  {
     "slug": "tymepath-com-excel-to-powerpoint-gantt",
     "name": "Tymepath Gantt",
     "url": "https://tymepath.com/excel-to-powerpoint-gantt",
@@ -6952,7 +7043,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/microsoft/TypeScript",
-    "githubStars": 111997
+    "githubStars": 112028
   },
   {
     "slug": "u2c-app",
@@ -7290,7 +7381,7 @@
     "featured": false,
     "badge": "none",
     "repoUrl": "https://github.com/webhooksite/webhook.site",
-    "githubStars": 6822
+    "githubStars": 6823
   },
   {
     "slug": "webutilslab-com-tools",
